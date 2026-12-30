@@ -41,27 +41,28 @@ a.dug{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;bo
 <script>
 const $=s=>document.querySelector(s),M=$('#m');
 let S,Q,cur,T,pos=0,t0=0,busy=Promise.resolve(),tick;
-const DERS=['Türkçe','Matematik','Fen Bilimleri','Sosyal Bilgiler','İngilizce'];
-// Ocak 2027 yazılı haftası. konular: MEB'in 7. sınıf 1. dönem 2. yazılı konu soru dağılım tablolarında sorusu olan konular.
+const DERS=['Türkçe','Matematik','Fen Bilimleri','Sosyal Bilgiler','İngilizce','Din Kültürü'];
+// Ocak 2027 yazılı haftası. konular: öğrencinin sınıf listesi (29 Aralık 2026). ek: listede yok ama MEB'in 2. yazılı konu soru
+// dağılım tablolarında sorusu var, "Vakit kalırsa" bölümünde durur. tahmin: okuldan kesin konu bilgisi gelmedi, MEB tablosu kullanıldı.
 const SINAVLAR=[
- {d:'Matematik',gun:'2027-01-04',konular:['mat-rasyonel','mat-gorunum','mat-yuzey','mat-hacim','mat-problem','mat-arastirma','mat-veri']},
+ {d:'Matematik',gun:'2027-01-04',konular:['mat-gorunum','mat-acinim','mat-yuzey','mat-hacim','mat-problem'],ek:['mat-rasyonel','mat-arastirma','mat-veri']},
+ // Ülke geneli ortak yazılı: ilk yedi konu MEB kılavuzundaki tablodan (Ek-1), diğerleri sınıf listesinden.
  {d:'Türkçe',gun:'2027-01-05',ac:'7 açık uçlu soru · 40 dakika',prova:'prova-turkce-1',
-  // MEB kılavuzundaki konu soru dağılım tablosu (Ek-1)
-  konular:['tur-kelime','tur-cikarim','tur-anahtar','tur-dusunce','tur-sanat','tur-ikna','tur-yazma']},
- {d:'Din Kültürü',gun:'2027-01-06'},
- {d:'Fen Bilimleri',gun:'2027-01-07',konular:['fen-uzay','fen-is','fen-enerji','fen-sindirim','fen-dolasim','fen-solunum']},
+  konular:['tur-kelime','tur-cikarim','tur-anahtar','tur-dusunce','tur-sanat','tur-ikna','tur-yazma','tur-yorum','tur-anlatim','tur-islev','tur-baglanti','tur-kavram','tur-anlam']},
+ {d:'Din Kültürü',gun:'2027-01-06',tahmin:true,konular:['din-melek','din-ahiret','din-kazanim','din-nas','din-hac','din-kurban','din-kultur','din-kafirun','din-yorum']},
+ {d:'Fen Bilimleri',gun:'2027-01-07',konular:['fen-sindirim','fen-dolasim','fen-solunum','fen-bosaltim','fen-organ'],ek:['fen-uzay','fen-is','fen-enerji']},
  {d:'İngilizce',gun:'2027-01-11',konular:['ing-appearance','ing-sports','ing-past','ing-animals','ing-tv']},
- {d:'Sosyal Bilgiler',gun:'2027-01-12',konular:['sos-iletisim','sos-firsat','sos-milli','sos-kuresel','sos-cihan','sos-yenilik']}];
+ {d:'Sosyal Bilgiler',gun:'2027-01-12',tahmin:true,konular:['sos-iletisim','sos-firsat','sos-milli','sos-kuresel','sos-cihan','sos-yenilik']}];
 // Hangi gün hangi derse ne kadar yer var. Sayı: o günün konu payı. t: 15 soruluk ders denemesi, c: çıkmış sorular, p: yazılı provası.
 const PLAN={
- '2026-12-30':{'Matematik':2,'Türkçe':1},
- '2026-12-31':{'Matematik':2,'Türkçe':1,'Fen Bilimleri':1},
- '2027-01-01':{'Matematik':1,'Türkçe':2,'Fen Bilimleri':1,'Din Kültürü':1},
- '2027-01-02':{'Matematik':2,'Türkçe':1,'Fen Bilimleri':1,'Din Kültürü':1},
- '2027-01-03':{'Matematik':'tc','Türkçe':1,'Din Kültürü':2},
+ '2026-12-30':{'Matematik':2,'Türkçe':2},
+ '2026-12-31':{'Matematik':1,'Türkçe':2,'Fen Bilimleri':1},
+ '2027-01-01':{'Matematik':1,'Türkçe':3,'Fen Bilimleri':1},
+ '2027-01-02':{'Matematik':1,'Türkçe':3,'Din Kültürü':1},
+ '2027-01-03':{'Matematik':'t','Türkçe':2,'Din Kültürü':2},
  '2027-01-04':{'Türkçe':'1p','Din Kültürü':3},
- '2027-01-05':{'Din Kültürü':'2tc','Fen Bilimleri':1},
- '2027-01-06':{'Fen Bilimleri':'2tc'},
+ '2027-01-05':{'Din Kültürü':'3tc','Fen Bilimleri':1},
+ '2027-01-06':{'Fen Bilimleri':'2t'},
  '2027-01-07':{'İngilizce':1,'Sosyal Bilgiler':1},
  '2027-01-08':{'İngilizce':1,'Sosyal Bilgiler':1},
  '2027-01-09':{'İngilizce':2,'Sosyal Bilgiler':2},
@@ -233,23 +234,27 @@ const kalanYazi=n=>n<0?'Bitti':n===0?'Bugün':n===1?'Yarın':n+' gün kaldı';
 const gunAdi=g=>new Date(g+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'});
 // Önce yanlış yapılan, sonra hiç görülmemiş, sonra diğer sorular. Konular arasında sırayla dolaşır.
 function dersDenemesi(ks){const L=lastAnswers(),p=ks.map(k=>test(k.testId).sorular.map(q=>({id:q.id,s:(L[q.id]===false?0:q.id in L?2:1)+Math.random()*.9})).sort((a,b)=>a.s-b.s)),out=[];for(let i=0;out.length<15&&p.some(x=>x.length);i=(i+1)%p.length)if(p[i].length)out.push(p[i].shift().id);return out}
+// Bir yazılının konularından en çok soru içeren çıkmış sınav.
+function cikmisIsi(d,ids){const c=S.testler.filter(y=>y.tur==='cikmis').map(y=>({t:y,q:y.sorular.filter(q=>ids.includes(q.k))})).sort((a,b)=>b.q.length-a.q.length)[0];
+ return{ders:d,ad:`${c.t.baslik}: ${d}`,ac:`Gerçek sınavdan, bu konularla ilgili ${c.q.length} soru`,bitti:done().some(a=>a.testId===c.t.id&&(!bolum(a)||bolum(a)===d)),on:()=>{const op=S.attempts.findLast(a=>a.testId===c.t.id&&!a.finishedAt&&bolum(a)===d);resume(op||fresh(c.t.id,{qids:c.q.map(q=>q.id),sure:Math.round(c.q.length*1.5)}))}}}
+const konuIsi=(k,L)=>{const st=topicState(k,L);return{ders:k.ders,ad:k.baslik,ac:`Konu ve ${st.N} soru`,bitti:st.n===st.N,on:()=>topic(k)}};
 // Planı üretir. Konular o dersin günlerine sırayla dağıtılır, bitenler çözülen testlerden anlaşılır.
 function sinavPlani(){const L=lastAnswers(),bas=Object.keys(PLAN)[0],gunler=Object.keys(PLAN).map(gun=>({gun,is:[]})),biten=done();
  for(const s of SINAVLAR){if(!DERS.includes(s.d))continue;const ks=S.konular.filter(k=>k.ders===s.d&&s.konular.includes(k.id)),pay=gunler.map(g=>parseInt(PLAN[g.gun][s.d])||0),N=pay.reduce((a,b)=>a+b,0);let t=0,i=0;
   gunler.forEach((g,j)=>{const x=String(PLAN[g.gun][s.d]||''),ekle=o=>g.is.push({ders:s.d,sinav:s.gun,...o});t+=pay[j];
-   for(const son=Math.round(ks.length*t/N);i<son;i++){const k=ks[i],st=topicState(k,L);ekle({ad:k.baslik,ac:`Konu ve ${st.N} soru`,bitti:st.n===st.N,on:()=>topic(k)})}
+   for(const son=Math.round(ks.length*t/N);i<son;i++)ekle(konuIsi(ks[i],L));
    if(x.includes('t'))ekle({ad:s.d+' denemesi',ac:'Sınav konularından 15 soru, önce yanlışların',bitti:biten.some(a=>a.testId==='deneme'&&tekDers(a)===s.d&&dkey(a.finishedAt)>=bas),on:()=>{const op=S.attempts.findLast(a=>a.testId==='deneme'&&!a.finishedAt&&tekDers(a)===s.d);resume(op||fresh('deneme',{qids:dersDenemesi(ks),sure:25}))}});
    if(x.includes('p')){const p=test(s.prova);ekle({ad:p.baslik,ac:s.ac,bitti:biten.some(a=>a.testId===p.id&&dkey(a.finishedAt)>=bas),on:()=>start(p)})}
-   if(x.includes('c')){const c=S.testler.filter(y=>y.tur==='cikmis').map(y=>({t:y,q:y.sorular.filter(q=>q.k&&ks.some(k=>k.id===q.k))})).sort((a,b)=>b.q.length-a.q.length)[0];
-    if(c?.q.length)ekle({ad:`${c.t.baslik}: ${s.d}`,ac:`Gerçek sınavdan, bu yazılının konularıyla ilgili ${c.q.length} soru`,bitti:biten.some(a=>a.testId===c.t.id&&(!bolum(a)||bolum(a)===s.d)),on:()=>{const op=S.attempts.findLast(a=>a.testId===c.t.id&&!a.finishedAt&&bolum(a)===s.d);resume(op||fresh(c.t.id,{qids:c.q.map(q=>q.id),sure:Math.round(c.q.length*1.5)}))}})}})}
+   if(x.includes('c'))ekle(cikmisIsi(s.d,s.konular))})}
  return gunler}
 const takvim=()=>el('div',{class:'c'},el('table',{},SINAVLAR.map(s=>{const n=kalanGun(s.gun);return el('tr',{},el('td',{},el('b',{},s.d),el('div',{class:'m s'},gunAdi(s.gun)+(s.ac?' · '+s.ac:''))),el('td',{},el('span',{class:'t'+(n<0?' ok':n<3?' mid':'')},kalanYazi(n))))})));
-async function planPage(){if(!await load())return;const bugun=dkey(Date.now()),kart=g=>{const sn=SINAVLAR.filter(s=>s.gun===g.gun),b=g.is.filter(x=>x.bitti).length;return[el('h2',{},(g.gun===bugun?'Bugün, ':'')+gunAdi(g.gun)),sn.map(s=>el('div',{class:'a warn'},el('b',{},s.d+' sınavı'),s.ac?' · '+s.ac:'')),g.is.map(x=>el('div',{class:'c r',style:'padding:13px 18px'},el('div',{class:'g'},el('b',{},x.ad),el('div',{class:'m s'},x.ders+' · '+x.ac)),x.bitti?el('span',{class:'t ok'},'Tamam'):S.takip?el('span',{class:'t'},g.gun<bugun?'Yapılmadı':'Bekliyor'):null,S.takip?null:btn('Aç',x.on,!x.bitti&&g.gun===bugun?'p':'')))]};
- const p=sinavPlani(),hep=p.flatMap(g=>g.is),n=hep.filter(x=>x.bitti).length,gec=p.filter(g=>g.gun<bugun);
+const planSatiri=(x,gun)=>el('div',{class:'c r',style:'padding:13px 18px'},el('div',{class:'g'},el('b',{},x.ad),el('div',{class:'m s'},x.ders+' · '+x.ac)),x.bitti?el('span',{class:'t ok'},'Tamam'):S.takip?el('span',{class:'t'},gun<dkey(Date.now())?'Yapılmadı':'Bekliyor'):null,S.takip?null:btn('Aç',x.on,!x.bitti&&gun===dkey(Date.now())?'p':''));
+async function planPage(){if(!await load())return;const bugun=dkey(Date.now()),kart=g=>{const sn=SINAVLAR.filter(s=>s.gun===g.gun),b=g.is.filter(x=>x.bitti).length;return[el('h2',{},(g.gun===bugun?'Bugün, ':'')+gunAdi(g.gun)),sn.map(s=>el('div',{class:'a warn'},el('b',{},s.d+' sınavı'),s.ac?' · '+s.ac:'')),g.is.map(x=>planSatiri(x,g.gun))]};
+ const L=lastAnswers(),ekler=SINAVLAR.filter(s=>s.ek&&s.gun>bugun).flatMap(s=>[...S.konular.filter(k=>s.ek.includes(k.id)).map(k=>konuIsi(k,L)),cikmisIsi(s.d,[...s.konular,...s.ek])]),p=sinavPlani(),hep=p.flatMap(g=>g.is),n=hep.filter(x=>x.bitti).length,gec=p.filter(g=>g.gun<bugun);
  show('plan',el('h1',{},'Sınav planı'),el('p',{class:'m'},S.takip?'Bitenler öğrencinin gönderdiği son sonuçlara göredir.':'Her gün o günün konularını bitir. Kaçırdığın olursa Bugün sayfasında karşına çıkar.'),takvim(),
  el('div',{class:'c'},el('div',{class:'r'},el('span',{class:'g'},'Planın tamamı'),el('b',{},`${n} / ${hep.length}`)),el('div',{class:'bar',style:'margin-top:8px'},el('i',{w:n/hep.length*100}))),
- el('p',{class:'m s'},'Konular MEB’in 7. sınıf 1. dönem 2. yazılı konu tablolarına göre seçildi. Öğretmenin farklı konular söylediyse ona uy.'),
- gec.length?el('details',{},el('summary',{},'Geçen günler'),gec.map(kart)):null,p.filter(g=>g.gun>=bugun).map(kart))}
+ el('p',{class:'m s'},'Matematik, Fen ve İngilizce konuları sınıfın konu listesinden, Türkçe konuları bu liste ile MEB kılavuzundan alındı. '+SINAVLAR.filter(s=>s.tahmin).map(s=>s.d).join(' ve ')+' konuları MEB’in yazılı tablosuna göre tahmindir. Öğretmenin farklı konular söylediyse ona uy.'),
+ gec.length?el('details',{},el('summary',{},'Geçen günler'),gec.map(kart)):null,p.filter(g=>g.gun>=bugun).map(kart),ekler.length?[el('h2',{},'Vakit kalırsa'),el('p',{class:'m s'},'Sınıf listesinde yok ama MEB’in 2. yazılı tablolarında sorusu olan konular.'),ekler.map(planSatiri)]:null)}
 async function home(){if(!await load())return;const L=lastAnswers(),now=new Date(),bugun=dkey(now),sira=SINAVLAR.filter(s=>kalanGun(s.gun)>=0),sinavda=sira.length>0&&bugun>=Object.keys(PLAN)[0];
  const next=f=>S.konular.filter(f).map(k=>({k,t:topicState(k,L)})).filter(x=>!x.t.bitti).sort((a,b)=>b.k.simdi-a.k.simdi||(b.t.n>0)-(a.t.n>0)||a.k.sira-b.k.sira)[0]?.k;
  const plan=[],add=(b,ac,on,x='Başla')=>plan.push(el('div',{class:'c r'},el('div',{class:'g'},el('h3',{},b),el('div',{class:'m s'},ac)),btn(x,on,plan.length?'':'p')));
@@ -346,7 +351,7 @@ function optik(){const t=test(cur.testId),n=el('b',{}),clock=el('span',{class:'t
  const son=btn('Bitir ve puanla',()=>{const bos=T.length-Object.keys(cur.answers).length;if(bos&&son.dataset.emin!=='1'){son.dataset.emin='1';son.textContent=`${bos} boş var, yine de bitir`;return}finish()},'p');say();
  const yan=matchMedia('(min-width:1000px) and (pointer:fine)').matches&&navigator.pdfViewerEnabled!==false; // telefonda PDF sayfa içinde açılmaz
  const kagidi=[el('div',{class:'c r'},el('div',{class:'g'},el('h3',{},yan?'Resmî kitapçık yanda':'Önce resmî kitapçığı aç'),el('div',{class:'m s'},yan?'Görünmezse düğmeyle yeni sekmede aç. Cevap anahtarı kitapçığın sonundadır, bitirmeden bakma.':'Soruları oradan oku, cevabını aşağıda işaretle. Cevap anahtarı kitapçığın sonundadır, bitirmeden bakma. İnternet gerekir.')),kitap(t)),
- bolum(cur)?el('p',{class:'m s'},`Bu sınavdan yalnız ${bolum(cur)} yazılının konularıyla ilgili sorular seçildi. Kitapçıkta aşağıdaki numaraları çöz.`):el('p',{class:'m s'},'“Gelecek konu” yazanları şimdilik boş bırakabilirsin. Diğer işaretli sorular bu yılın konusu değil, onları atlayabilirsin.'),
+ bolum(cur)?el('p',{class:'m s'},`Bu sınavdan yalnız ${bolum(cur)} yazılının konularıyla ilgili sorular seçildi. Kitapçıkta aşağıdaki numaraları çöz.${bolum(cur)==='Din Kültürü'?' Bu sorular Sosyal Bilgiler testinin sonundadır. Aynı numaradan iki soru görürsen Din Kültürü olanı çöz.':''}`):el('p',{class:'m s'},'“Gelecek konu” yazanları şimdilik boş bırakabilirsin. Diğer işaretli sorular bu yılın konusu değil, onları atlayabilirsin.'),
  DERS.filter(d=>T.some(q=>q.ders===d)).map(d=>[el('h2',{},d),el('div',{class:'c optik'},T.filter(q=>q.ders===d).map(row))]),el('div',{class:'r'},n,el('span',{class:'g'}),son)];
  show('',el('div',{class:'r',style:'margin-bottom:14px'},el('h1',{class:'g'},title(cur)),clock,btn('Ara ver',home)),yan?el('div',{class:'yan'},el('iframe',{src:t.url+'#navpanes=0&view=FitH',title:t.baslik+' kitapçığı'}),el('div',{},kagidi)):kagidi);if(yan)M.className='genis';
  const f=()=>{const m=(cur.sure||t.sure)-Math.floor((Date.now()-new Date(cur.startedAt))/60000);clock.textContent=m>0?`${m} dk kaldı`:'Süre doldu, istersen tamamla'};f();tick=setInterval(f,5000)}

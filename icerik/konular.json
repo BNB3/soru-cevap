@@ -2614,6 +2614,229 @@
   ]
  },
  {
+  "id": "din-melek",
+  "ders": "Din Kültürü",
+  "baslik": "Görünmeyen varlıklar ve melekler",
+  "anlatim": [
+   "Görülen ve görülmeyen âlem|Görülen: insan, hayvan, bitki, taş.\nGörülmeyen: melek, cin, şeytan.\nGayb: Duyularla bilinemeyen alandır. Gaybı yalnız Allah bilir, biz vahyin bildirdiği kadarını biliriz.",
+   "Meleklerin özellikleri|Nurdan yaratılmışlardır.\nYemez, içmez, uyumazlar.\nErkeklik ve dişilikleri yoktur.\nAllah’a hiç karşı gelmezler.",
+   "Dört büyük melek|Cebrail: Vahyi peygamberlere getirir.\nMikail: Tabiat olayları ve rızıkla görevlidir.\nİsrafil: Sûra üfler.\nAzrail: Ölüm meleğidir, canları alır.",
+   "Diğer melekler|Kirâmen Kâtibîn: Yaptıklarımızı yazar.\nMünker ve Nekir: Kabirde soru sorar.\nHafaza melekleri: İnsanı korur.",
+   "Cin ve şeytan|Cinler: Ateşten yaratılmıştır. İnsan gibi irade sahibidir, inananı da inanmayanı da vardır.\nŞeytan: İnsanı kötülüğe çağırır ama zorlayamaz."
+  ],
+  "ornek": "Bir arkadaşın “Falcı geleceği cinlerden öğreniyormuş.” diyor. Ne cevap verirsin?",
+  "cozum": "Gelecek gayba girer. Gaybı yalnız Allah bilir, cinler bilemez. Bu yüzden falcının sözüne güvenilmez.",
+  "dikkat": "Meleklerin seçme özgürlüğü yoktur, yalnız iyilik yaparlar. İnsan ve cin ise iyi ile kötü arasında seçim yapar.",
+  "testId": "k-din-melek",
+  "ozet": "Melekler nurdan yaratılmış, gözle görülmeyen ve Allah’ın emrinden çıkmayan varlıklardır.",
+  "unite": "1. Melek ve Ahiret İnancı",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-ahiret",
+  "ders": "Din Kültürü",
+  "baslik": "Dünya ve ahiret hayatı",
+  "anlatim": [
+   "Dünya ve ahiret|Dünya: Geçicidir, sınav yeridir.\nAhiret: Sonsuzdur, karşılık yeridir.\n“Dünya ahiretin tarlasıdır.” Burada ne ekersek orada onu biçeriz.",
+   "Aşamalar, sırasıyla|1. Ölüm: Dünya hayatının sona ermesi.\n2. Berzah: Ölümden dirilişe kadar süren kabir hayatı.\n3. Kıyamet: Sûra üflenmesiyle evrenin düzeninin bozulması.\n4. Ba’s: Yeniden dirilme.\n5. Haşr: Dirilenlerin toplanması. Toplandıkları yer mahşerdir.\n6. Hesap ve mizan: Sorguya çekilme ve amellerin tartılması.\n7. Cennet veya cehennem: Karşılığın verilmesi.",
+   "Karıştırma|Ba’s: diriltilmek.\nHaşr: toplanmak.\nMahşer: toplanılan yer.\nMizan: adaletin ölçüsü, tartı.",
+   "Doğadan bir örnek|Kışın kuruyan ağaç baharda yeniden yeşerir. Kur’an, ölümden sonra dirilmeyi buna benzeterek anlatır."
+  ],
+  "ornek": "Ba’s, mizan, kıyamet ve berzah kavramlarını oluş sırasına koy.",
+  "cozum": "Önce berzah (kabir hayatı), sonra kıyamet, ardından ba’s (diriliş), en sonunda mizan (tartı) gelir.",
+  "dikkat": "Kıyamet son aşama değildir. Diriliş, toplanma ve hesap kıyametten sonradır.",
+  "testId": "k-din-ahiret",
+  "ozet": "Ahiret, ölümle başlayan ve sonsuza kadar süren hayattır. Dünyada yapılanların karşılığı orada verilir.",
+  "unite": "1. Melek ve Ahiret İnancı",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-kazanim",
+  "ders": "Din Kültürü",
+  "baslik": "Melek ve ahiret inancının insana kazandırdıkları",
+  "anlatim": [
+   "Sorumluluk ve öz denetim|Melekler her yaptığımı yazıyor, öyleyse tek başımayken de dürüst olmalıyım.\nÖz denetim: İnsanın kendini kontrol etmesidir.",
+   "Adalet ve kul hakkı|Kul hakkı: Bir insanın malına, emeğine veya onuruna zarar vermektir.\nKul hakkından kurtulmak için özür dilenir, zarar giderilir ve helallik alınır.",
+   "Umut ve sabır|Haksızlığa uğrayan bilir ki hiçbir şey karşılıksız kalmaz.\nYakınını kaybeden, ahirette kavuşma umuduyla teselli bulur.",
+   "İyilik yapma isteği|En küçük iyiliğin de karşılığı vardır.\nBu inanç yardımlaşmayı ve paylaşmayı artırır."
+  ],
+  "ornek": "Emre, markette kasiyerin yanlışlıkla fazla verdiği parayı geri verdi. Bu davranışın ahiret inancıyla ilgisi nedir?",
+  "cozum": "Emre, kimse fark etmese de yaptığının hesabını vereceğini bilir. Fazla parayı almak kul hakkıdır. Bu yüzden dürüst davranmıştır.",
+  "dikkat": "Kul hakkı için yalnız pişman olmak yetmez. Zararı gidermek ve hak sahibinden helallik almak gerekir.",
+  "testId": "k-din-kazanim",
+  "ozet": "Yaptığının yazıldığını ve hesabını vereceğini bilen insan, kimse görmese de doğru davranır.",
+  "unite": "1. Melek ve Ahiret İnancı",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-nas",
+  "ders": "Din Kültürü",
+  "baslik": "Nâs suresi ve anlamı",
+  "anlatim": [
+   "Sureyi tanıyalım|Kur’an’ın 114. ve son suresidir.\n6 ayettir.\nNâs: insanlar demektir.",
+   "Anlamı kısaca|De ki: İnsanların Rabbine, hükümdarına ve ilahına sığınırım.\nKalplere fısıldayan sinsi vesvesecinin kötülüğünden.\nO vesveseci cinlerden de olabilir, insanlardan da.",
+   "Allah’ın üç ismi|Rab: yaratan, büyüten, koruyan.\nMelik: her şeyin sahibi ve hükümdarı.\nİlah: ibadet edilen tek varlık.",
+   "Vesvese nedir?|İnsanın içine düşen kötü ve boş düşüncedir.\nÖrnek: “Bir kereden bir şey olmaz, yalan söyle.”\nBöyle bir anda Allah’a sığınır ve doğru olanı yaparız."
+  ],
+  "ornek": "Bir arkadaşın “Boş ver, ödevini kopyala, kimse anlamaz.” diyor. Bunun Nâs suresiyle ilgisi nedir?",
+  "cozum": "Sure, kötülüğe çağıran fısıltının insanlardan da gelebileceğini bildirir. Bu söze uymamalı, doğru olanı yapmalıyız.",
+  "dikkat": "Vesvese yalnız şeytandan gelmez. Surenin son ayeti insanlardan da gelebileceğini söyler.",
+  "testId": "k-din-nas",
+  "ozet": "Nâs suresi, içimize kötü düşünce fısıldayan her şeyden Allah’a sığınmayı öğretir.",
+  "unite": "1. Melek ve Ahiret İnancı",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-hac",
+  "ders": "Din Kültürü",
+  "baslik": "Hac ve umre",
+  "anlatim": [
+   "Hac kimlere farzdır?|Müslüman, akıllı, ergenlik çağına girmiş ve özgür olan,\nsağlığı ve parası yeten kişiye ömründe bir kez farzdır.",
+   "Haccın farzları (Hanefi mezhebine göre)|1. İhrama girmek.\n2. Arafat’ta vakfe yapmak.\n3. Ziyaret tavafı yapmak.",
+   "Kavramlar|İhram: Hac için niyet edip bazı işleri kendine yasaklamak. Erkekler dikişsiz iki parça beyaz örtü giyer.\nMikat: İhrama girilen sınır.\nTavaf: Kâbe’nin çevresinde yedi kez dönmek. Her dönüşe şavt denir.\nSa’y: Safa ile Merve tepeleri arasında yedi kez gidip gelmek.\nVakfe: Belirli yerde ve zamanda durup dua etmek.\nTelbiye: “Lebbeyk Allahümme lebbeyk…” sözleri.",
+   "Haccın yerleri|Arafat: Arife günü vakfe yapılır.\nMüzdelife: Arafat’tan sonra vakfe yapılır, taş toplanır.\nMina: Şeytan taşlanır, kurban kesilir.",
+   "Hac ile umrenin farkı|Hac: Belirli günlerde yapılır, farzdır.\nUmre: Yılın hemen her zamanı yapılabilir, Hanefi mezhebine göre sünnettir.\nİkisinde de ihram, tavaf ve sa’y vardır. Vakfe ve şeytan taşlama yalnız hacdadır.",
+   "Neler kazandırır?|Eşitlik: Zengin, fakir aynı sade kıyafeti giyer.\nKardeşlik: Farklı ülkelerden insanlar bir araya gelir.\nSabır ve şükür duygusu artar."
+  ],
+  "ornek": "Zeynep’in dedesi mart ayında Mekke’ye gidip ihrama girdi, tavaf ve sa’y yaptı, Arafat’a çıkmadan döndü. Hangi ibadeti yaptı?",
+  "cozum": "Arafat vakfesi yok ve hac günlerinde değil. İhram, tavaf ve sa’y var. Bu ibadet umredir.",
+  "dikkat": "Tavaf Kâbe’nin çevresinde, sa’y Safa ile Merve arasında, vakfe Arafat’ta yapılır. Yerleri karıştırma.",
+  "testId": "k-din-hac",
+  "ozet": "Hac, şartları taşıyan Müslümana ömründe bir kez farz olan, belirli günlerde Mekke’de yapılan ibadettir.",
+  "unite": "2. Hac, Umre ve Kurban",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-kurban",
+  "ders": "Din Kültürü",
+  "baslik": "Kurban ibadeti",
+  "anlatim": [
+   "Kurban ne demektir?|Sözlükte “yaklaşmak” demektir.\nAmaç: Allah’ın rızasını kazanmak, şükretmek ve paylaşmaktır.",
+   "Kurbanın geçmişi|Hz. İbrahim ve oğlu Hz. İsmail, Allah’ın emrine bağlılıklarıyla sınandı.\nAllah, İsmail’in yerine bir kurbanlık gönderdi.\nBu olay Sâffât suresinde anlatılır.",
+   "Hükmü ve şartları|Kimler keser: Dinen zengin sayılan, akıllı ve ergen Müslümanlar.\nHükmü: Hanefi mezhebine göre vacip, diğer mezheplerin çoğuna göre sünnettir.",
+   "Hangi hayvanlar?|Bir kişi için: koyun, keçi.\nEn çok yedi kişi ortak: sığır, manda, deve.\nTavuk, hindi gibi kümes hayvanları kurban edilmez.",
+   "Önemli olan niyettir|Hac suresi 37. ayete göre Allah’a etler ve kanlar değil, bizim takvamız ulaşır.\nTakva: Allah’a karşı sorumluluk bilincidir.",
+   "Nelere dikkat edilir?|Hayvana eziyet edilmez, uygun yerde ve ehil kişilerce kesilir.\nÇevre temiz bırakılır.\nEt aileye, komşu ve akrabaya, ihtiyaç sahiplerine pay edilir."
+  ],
+  "ornek": "Komşular birlikte bir sığır kurban etmek istiyor. Sekiz aile var. Bu mümkün müdür?",
+  "cozum": "Bir sığıra en çok yedi kişi ortak olabilir. Sekizinci aile ayrı bir kurban, örneğin bir koyun kesmelidir.",
+  "dikkat": "Kurbanın amacı et yemek ya da gösteriş değildir. Niyet ve paylaşma önemlidir.",
+  "testId": "k-din-kurban",
+  "ozet": "Kurban, Allah’a yaklaşmak niyetiyle kurban günlerinde belirli hayvanları kesmektir. Paylaşmayı öğretir.",
+  "unite": "2. Hac, Umre ve Kurban",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-kultur",
+  "ders": "Din Kültürü",
+  "baslik": "Hac ve kurbanın kültürümüze yansımaları",
+  "anlatim": [
+   "Hac ile ilgili âdetler|Hacca giden kişi yakınlarıyla helalleşir, dualarla uğurlanır.\nDönünce ziyaret edilir. Zemzem ve hurma ikram eder.",
+   "Kurban Bayramı âdetleri|Bayram namazı kılınır.\nAile büyükleri, komşular ve kabirler ziyaret edilir.\nÇocuklara harçlık ve şeker verilir.\nKüsler barışır, et paylaşılır.",
+   "Teşrik tekbiri|Arife günü sabah namazından bayramın dördüncü günü ikindi namazına kadar farz namazlardan sonra söylenir.",
+   "Kurban çeşitleri|Bayram kurbanı: Kurban Bayramı’nda kesilir.\nAdak kurbanı: “Şu işim olursa kurban keseceğim.” diye söz verilince kesilir.\nAkika kurbanı: Çocuk doğunca şükür için kesilir.\nŞükür kurbanı: Bir nimete teşekkür için kesilir.",
+   "İbadet mi, âdet mi?|Kurban kesmek ibadettir. Bayram harçlığı vermek âdettir.\nÂdetler güzeldir ama ibadetin şartı değildir."
+  ],
+  "ornek": "Bayramda yalnız yaşayan komşunuz için ailenle ne yapabilirsin?",
+  "cozum": "Bayram sabahı ziyaret edebilir, yemeğe çağırabilir ve kurban etinden pay verebiliriz. Böylece komşuluk bağı güçlenir ve kendini yalnız hissetmez.",
+  "dikkat": "Adak kurbanının etini adayan kişi ve bakmakla yükümlü olduğu yakınları yiyemez. İhtiyaç sahiplerine dağıtılır.",
+  "testId": "k-din-kultur",
+  "ozet": "Hacı uğurlama, bayram ziyareti ve et paylaşma gibi âdetler, bu ibadetlerin kültürümüzdeki izleridir.",
+  "unite": "2. Hac, Umre ve Kurban",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-kafirun",
+  "ders": "Din Kültürü",
+  "baslik": "Kâfirûn suresi ve anlamı",
+  "anlatim": [
+   "Sureyi tanıyalım|Kur’an’ın 109. suresidir.\n6 ayettir ve Mekke’de inmiştir.\nKâfirûn: inkâr edenler demektir.",
+   "Neden indi?|Mekkeli müşrikler Hz. Muhammed’e bir anlaşma önerdi: Bir yıl o onların putlarına tapsın, bir yıl onlar Allah’a ibadet etsin.\nBu sure öneriyi kesin olarak reddetti.",
+   "Anlamı kısaca|De ki: Ey inkâr edenler! Ben sizin taptığınıza tapmam.\nSiz de benim taptığıma tapmıyorsunuz.\nSizin dininiz size, benim dinim banadır.",
+   "Ana mesajları|Tevhid: Allah’ın birliğine inanmak, yalnız ona kulluk etmek.\nİhlas: İbadeti içtenlikle, yalnız Allah için yapmak.\nKararlılık: İnançtan taviz vermemek.\nİnanç özgürlüğü: Kimseyi zorlamamak, farklı inanca hakaret etmemek."
+  ],
+  "ornek": "“Sizin dininiz size, benim dinim banadır.” ayetinden hangi iki sonucu çıkarırsın?",
+  "cozum": "Birincisi, Müslüman kendi inancında kararlıdır. İkincisi, başkasını inancı için zorlamaz ve hakaret etmez.",
+  "dikkat": "Farklı inançlara saygı duymak, kendi inancından vazgeçmek demek değildir.",
+  "testId": "k-din-kafirun",
+  "ozet": "Kâfirûn suresi, yalnız Allah’a kulluk etmeyi ve inançta kararlı olmayı öğretir.",
+  "unite": "2. Hac, Umre ve Kurban",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ]
+ },
+ {
+  "id": "din-yorum",
+  "ders": "Din Kültürü",
+  "baslik": "Din anlayışındaki yorum farklılıklarının sebepleri",
+  "anlatim": [
+   "Din ve din anlayışı|Din: Allah’ın bildirdiği temel esaslardır. Vahye dayanır, değişmez.\nDin anlayışı: İnsanların bu esasları anlama ve yorumlama biçimidir. Kişiye, yere ve zamana göre değişebilir.",
+   "Farklılığın sebepleri|İnsanın yapısı: bilgi, eğitim, düşünme biçimi.\nKültür: örf, âdet, gelenek.\nCoğrafya: iklim ve yaşanan yer.\nTarihî ve sosyal olaylar: savaş, göç, yeni sorunlar.\nDil ve yöntem: Bir kelimenin birden çok anlama gelmesi, metinlerin farklı yöntemle yorumlanması.",
+   "Farklı olmayan ne?|Allah’ın birliği, Hz. Muhammed’in peygamberliği, Kur’an ve beş vakit namaz gibi temel esaslar ortaktır.\nFarklılık çoğunlukla ayrıntılardadır.",
+   "Nasıl davranmalıyız?|Farklı yorumu öğrenmeye çalışırız.\nKimseyi yorumu yüzünden küçümsemeyiz.\n“Tek doğru benimki” demeyiz."
+  ],
+  "ornek": "Soğuk bir ülkede ve çölde yaşayan iki Müslüman, abdest suyuyla ilgili farklı sorular soruyor. Bunun sebebi nedir?",
+  "cozum": "Yaşadıkları yer farklıdır. Coğrafya ve iklim, insanların karşılaştığı sorunları ve aradıkları çözümleri değiştirir.",
+  "dikkat": "Dinin kendisi ile insanların yorumu aynı şey değildir. Yorumlar değişebilir, dinin temel esasları değişmez.",
+  "testId": "k-din-yorum",
+  "ozet": "Din birdir, ama insanların onu anlama biçimi farklı olabilir. Farklı yorumlar zenginliktir.",
+  "unite": "3. İslam Düşüncesinde Yorumlar",
+  "donem": 1,
+  "kaynak": [
+   {
+    "ad": "MEB Din Kültürü ders kitabı",
+    "url": "https://tymm.meb.gov.tr/kitap/516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi"
+   }
+  ],
+  "varsayilan": true
+ },
+ {
   "id": "ing-planets",
   "ders": "İngilizce",
   "baslik": "Planets: karşılaştırma ve uzay",

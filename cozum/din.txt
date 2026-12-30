@@ -1,0 +1,69 @@
+din-melek-1: Vahiy, Allah’ın peygamberlere bildirdiği sözlerdir. Bunu kim taşır? // Mikail tabiatla, İsrafil sûrla, Azrail ölümle görevlidir. // Geriye vahiy meleği olan Cebrail kalır.
+din-melek-2: Sorudaki “yazan” sözüne bak. Hangi isimde yazmakla ilgili bir kelime var? // “Kâtip” yazı yazan kişi demektir. // Münker ve Nekir soru sorar, Hafaza korur. Yazanlar Kirâmen Kâtibîn’dir.
+din-melek-3: “Değildir” sorulmuş. Meleklere uymayan özelliği ara. // Nurdan yaratılmak, yiyip içmemek ve emre uymak meleklerin özelliğidir. // Kötülük yapma seçenekleri yoktur, seçim insana ve cinlere özgüdür.
+din-melek-4: Görünmeyen, gizli olan anlamına gelen kelimeyi düşün. // Ecel ömrün sonu, mizan ahiretteki tartıdır. // Duyularla bilinemeyen alanın adı gaybdır.
+din-melek-5: Yağmur ve bitki hangi meleğin görev alanında? // Azrail ölüm, Cebrail vahiy, Münker kabir sorusuyla ilgilidir. // Tabiat olaylarıyla görevli melek Mikail’dir.
+din-melek-6: Cinleri insanla karşılaştır. İkisinin de iradesi var. // Gaybı yalnız Allah bilir, cinler bilemez. Nurdan yaratılan ise meleklerdir. // İradeleri olduğu için içlerinde inanan da inanmayan da vardır.
+din-melek-7: “Çağırmak” ile “zorlamak” aynı şey mi? // Şeytan kötülüğü güzel gösterir, vesvese verir. // Kararı veren insandır, bu yüzden insan yaptığından sorumludur.
+din-melek-8: Yanlış eşleştirme sorulmuş. Dört meleğin görevini tek tek kontrol et. // Cebrail vahiy, Hafaza koruma, Münker ve Nekir kabir sorusu doğrudur. // İsrafil sûra üfler, canları Azrail alır. Yanlış olan bu eşleştirmedir.
+din-ahiret-1: İki şeyin arasında kalan zamanı anlatan kavramı ara. // Mizan tartı, haşr toplanma, kıyamet evrenin sonudur. // Ölüm ile diriliş arası berzahtır.
+din-ahiret-2: Diriltilmek ile toplanmak farklı kavramlardır. // Haşr toplanmaktır, berzah kabir hayatıdır, mizan tartıdır. // Yeniden diriltilmeye ba’s denir.
+din-ahiret-3: Önce evrenin düzeni bozulur. Hangi şıklar bununla başlıyor? // Kıyametten sonra insanlar dirilir (ba’s) ve toplanır (haşr). // Toplanan insanlar hesap verir: kıyamet, ba’s, haşr, hesap.
+din-ahiret-4: Toplanmak anlamındaki “haşr” kelimesine benzeyen yer adını ara. // Mizan tartı, berzah kabir hayatı, Arafat hac yeridir. // Haşr kelimesinden gelen mahşer, toplanılan yerdir.
+din-ahiret-5: Tarlaya tohum eken çiftçi sonra ne yapar? // Ekmek dünyadaki davranışlarımızı, hasat ise karşılığını anlatır. // Yani burada yaptıklarımızın karşılığını ahirette alırız.
+din-ahiret-6: Mizan, ölçü ve tartı demektir. Tartı neyi sağlar? // Doğru tartıda kimsenin hakkı yenmez. // Bu yüzden mizan ilahi adaleti anlatır.
+din-ahiret-7: Kışın kuru olan toprak baharda ne oluyor? // Ölü gibi görünen toprak yeniden canlanır. // Bu, ölen insanların yeniden diriltilmesine benzer.
+din-ahiret-8: Hangisi biter, hangisi bitmez? // Dünya hayatı ölümle sona erer, ahiretin sonu yoktur. // Dünya sınav, ahiret karşılık yeridir. Doğrusu: dünya geçici, ahiret sonsuz.
+din-kazanim-1: Öğretmen yokken öğrenciyi kim kontrol etti? // Cömertlik paylaşmak, misafirperverlik konuk ağırlamaktır. // Kendi kendini kontrol etmeye öz denetim denir.
+din-kazanim-2: Zarar gören bir arkadaş var. Bu durum hangi hakla ilgili? // Kalemi kırmak kul hakkıdır, unutmak ya da içinden pişman olmak yetmez. // Doğruyu söylemeli, zararı gidermeli ve helallik almalıdır.
+din-kazanim-3: Seni bir kameranın çektiğini bilsen nasıl davranırsın? // Hata gizlemek ve yalnızken kuralı bırakmak bu düşünceye ters düşer. // Kişi sözüne ve davranışına dikkat eder.
+din-kazanim-4: Hangi davranışta başka biri zarar görüyor? // İzin alarak okumak, ziyaret ve geri dönüşüm kimseye zarar vermez. // Öne geçmek bekleyenlerin hakkını almaktır.
+din-kazanim-5: Haksızlığa uğrayan kişi ahirette ne olacağına inanır? // Hesap günü herkes yaptığının karşılığını alır. // Bu inanç, adaletin yerini bulacağı umudunu verir.
+din-kazanim-6: “Zerre” ne kadar büyüktür? // Zerre çok küçük demektir ve onun bile karşılığı var. // Öyleyse küçük iyilikler de önemlidir.
+din-kazanim-7: Herkes dürüst ve sorumlu davransa toplum nasıl olur? // Bencillik ve çalışmayı bırakmak bu inancın sonucu değildir. // İnsanlar birbirine güvenir, dürüstlük artar.
+din-nas-1: Surede vesvese kimlerin kalbine veriliyor? // Fil suresi fili, Felak suresi sabahı anlatır. // Nâs, insanlar demektir.
+din-nas-2: Sure “… sığınırım” diye başlıyor. // Kime ve neden sığınıldığına bak: Allah’a, vesvesenin kötülüğünden. // Ana mesaj kötülüklerden Allah’a sığınmaktır.
+din-nas-3: İçimize gelen fısıltının adını arıyoruz. // Vahiy Allah’ın sözüdür, tebliğ duyurmaktır, tevekkül Allah’a güvenmektir. // Kötü ve boş düşünceye vesvese denir.
+din-nas-4: Surenin son ayetini hatırla, iki varlık sayılıyor. // Melekler kötülüğe çağırmaz, hayvanlardan da söz edilmez. // Ayette cinler ve insanlar birlikte geçer.
+din-nas-5: Melik kelimesi “mülk” kelimesiyle aynı köktendir. // İşitmek Semî, bağışlamak Gafûr ismiyle anlatılır. // Melik, her şeyin sahibi ve hükümdarı demektir.
+din-nas-6: Sure numarası 114. Kur’an’da kaç sure var? // Kur’an’da 114 sure vardır. İlk sure Fâtiha, en uzunu Bakara’dır. // Öyleyse Nâs son suredir. Altı ayettir.
+din-nas-7: Sure kötü düşünceye karşı ne yapmayı öğretiyor? // Uymak, izlemek ve suçu şeytana atmak öğüde ters düşer. // Allah’a sığınıp kötülükten vazgeçmek uygundur.
+din-hac-1: Dönme hareketinin adı isteniyor. // Sa’y yürümek, vakfe durmak, mikat sınırdır. // Kâbe’nin çevresinde dönmek tavaftır.
+din-hac-2: İki tepe arasında gidip gelmek hangi olayı hatırlatır? // Hz. Hacer su bulmak için bu tepeler arasında koşmuştu. // Bu yürüyüşe sa’y denir.
+din-hac-3: Umre daha kısa bir ibadettir. Hangi görev belirli bir güne bağlı? // İhram, tavaf ve sa’y hem hacda hem umrede vardır. // Arafat vakfesi arife günü yapılır ve yalnız hacdadır.
+din-hac-4: “Farz değildir” sorulmuş. Haccın şartlarını hatırla. // Haccın farz olması için sağlık ve para yetmelidir. // Yol parasını karşılayamayan kişide bu şart yoktur.
+din-hac-5: Herkes aynı giyinince ne görünmez olur? // Zengin ile fakir, yönetici ile işçi ayırt edilemez. // Bu durum eşitliği anlatır.
+din-hac-6: Bir yer değil, bir sınır soruluyor. // Mina ve Merve yer adıdır, şavt ise bir dönüştür. // İhrama girilen sınır mikattır.
+din-hac-7: Yanlış eşleştirme sorulmuş. Yerleri tek tek kontrol et. // Tavaf Kâbe’de, sa’y Safa ve Merve’de, vakfe Arafat’ta yapılır, bunlar doğrudur. // Şeytan taşlama Medine’de değil, Mina’da yapılır.
+din-hac-8: Hangisi yapılmazsa hac olmaz? // Zemzem, hediye ve Medine ziyareti güzeldir ama farz değildir. // Farzlar ihram, Arafat vakfesi ve ziyaret tavafıdır.
+din-kurban-1: “Akraba” kelimesi de aynı köktendir. Akraba bize nasıl biridir? // Akraba yakın demektir. // Kurban da yaklaşmak anlamına gelir.
+din-kurban-2: Koyun bir kişi içindir. Büyükbaş için sınırı hatırla. // Sığır, manda ve deve aynı kurala uyar. // En çok yedi kişi ortak olabilir.
+din-kurban-3: Ayete göre Allah’a ne ulaşıyor, ne ulaşmıyor? // Et ve kan ulaşmaz, takva ulaşır. // Takva içten gelen sorumluluk bilincidir, yani önemli olan niyet ve samimiyettir.
+din-kurban-4: Bir baba ve oğlunun sınandığı kıssayı düşün. // Allah oğlunun yerine bir kurbanlık göndermiştir. // Bu peygamberler Hz. İbrahim ve oğlu Hz. İsmail’dir.
+din-kurban-5: Kümes hayvanı olanı ara. // Keçi küçükbaş, manda büyükbaştır, deve de kurban edilebilir. // Hindi kümes hayvanıdır, kurban edilmez.
+din-kurban-6: Etini başkasıyla bölüşen kişi ne yapmış olur? // Rekabet yarışmak, tutumluluk az harcamaktır. // İhtiyacı olana vermek yardımlaşmadır.
+din-kurban-7: Hangi davranış Allah rızası için değil, insanlar görsün diye yapılıyor? // Hayvanı incitmemek, temizlik ve paylaşma ibadetin ruhuna uygundur. // Gösteriş için paylaşım yapmak uygun değildir.
+din-kurban-8: Farza yakın, yapılması gerekli olan hükmün adını düşün. // Haram ve mekruh yapılmaması istenen işlerdir, mubah serbest olandır. // Hanefi mezhebine göre bayram kurbanı vaciptir.
+din-kultur-1: Kurbanın nedenine bak: yeni doğan bir çocuk var. // Adak söz verilince, bayram kurbanı bayramda kesilir. // Çocuk için kesilen kurban akikadır.
+din-kultur-2: Cümlede “-ırsam” eki var, bir şart söyleniyor. // Kişi bir isteği olursa kurban keseceğine söz veriyor. // Buna adak kurbanı denir.
+din-kultur-3: İbadet olanları ele, geriye âdet olan kalır. // Vakfe, ihram ve tavaf haccın görevleridir. // Zemzem ve hurma ikramı ise kültürel bir âdettir.
+din-kultur-4: Küs iki kişi barışınca aralarında ne artar? // Yalnızlık azalır, rekabetle ilgisi yoktur. // Birlik ve kardeşlik güçlenir.
+din-kultur-5: Helalleşmek hangi hakla ilgilidir? // Kişi, bilmeden kırdığı ya da hakkını yediği biri varsa af diler. // Amacı üzerinde kul hakkı kalmamasıdır.
+din-kultur-6: Tekbirler hangi bayramda sık duyulur? // Teşrik günleri kurban günleriyle ilgilidir, ramazanla değil. // Arife sabahından bayramın dördüncü günü ikindisine kadar söylenir.
+din-kultur-7: Harçlık vermek Allah’ın emri mi, yoksa bir gelenek mi? // Kurbanın geçerliliği niyet, zaman ve hayvanla ilgilidir. // Harçlık güzel bir âdettir, şart değildir.
+din-kultur-8: Huzurevinde kimler yaşar ve onlara nasıl davranılır? // Büyüklere değer vermek saygıdır, onları unutmamak vefadır. // Etkinlik saygı ve vefayı yaşatır.
+din-kafirun-1: “Ben sizin taptığınıza tapmam.” sözü neyi anlatır? // Paylaşma, melekler ve yetim hakkı bu surede geçmez. // Sure, yalnız Allah’a kulluk edileceğini bildirir.
+din-kafirun-2: Mekkeli müşriklerin yaptığı bir öneriyi hatırla. // Bir yıl kendi putlarına, bir yıl Allah’a ibadet edilmesini istediler. // Sure bu anlaşma önerisi üzerine inmiştir.
+din-kafirun-3: Ayette herkesin dini kendisine bırakılıyor. // Zorlama yoktur, herkes kendi inancından sorumludur. // Bu, inanç özgürlüğünün dayanağıdır.
+din-kafirun-4: “Vahid” bir demektir. Aynı kökten gelen kelimeyi ara. // Vesvese kötü düşünce, berzah kabir hayatı, sa’y hac görevidir. // Allah’ın birliğine inanmak tevhiddir.
+din-kafirun-5: “Halis” kelimesi saf, katıksız demektir. Aynı kökten gelen kelimeyi ara. // Mizan tartı, haşr toplanma, gayb görünmeyen âlemdir. // İçtenlikle ibadet etmek ihlastır.
+din-kafirun-6: Sure iki şey öğretir: kararlı ol ve kimseyi zorlama. // Alay etmek ve zorlamak ikincisine, inancını gizlemek birincisine aykırıdır. // Komşuya saygılı davranmak surenin mesajına uygundur.
+din-kafirun-7: Baskıya rağmen vazgeçmeyen kişiye ne denir? // Ticaret, yolculuk ve danışma bu olayla ilgili değildir. // Öneriyi reddetmesi inancında kararlı olduğunu gösterir.
+din-yorum-1: Biri Allah’tan gelir, biri insandan. Hangisi hangisidir? // Dinin kaynağı vahiydir ve temel esasları değişmez. // Din anlayışı ise insanların yorumudur, değişebilir.
+din-yorum-2: Düğün âdeti, gelenek ve görenek hangi başlık altında toplanır? // Dilin yapısı kelimelerle, hac ve melekler inanç ve ibadetle ilgilidir. // Örf ve âdetler kültürdür.
+din-yorum-3: Farklılık bir kelimenin anlamından çıkmış. // İklim, göç ya da ekonomi bu örnekte geçmiyor. // Kelimenin iki anlamı olması dil ve anlam özelliğidir.
+din-yorum-4: “Değildir” sorulmuş. Gerçekte var olmayan bir durum ara. // Eğitim, coğrafya ve tarihî olaylar yorumu etkiler. // Kur’an tektir, farklı metinleri yoktur. Bu yüzden sebep olamaz.
+din-yorum-5: Fark dinin esasında mı, uygulamanın ayrıntısında mı? // Ellerin tutuluşu mezheplere göre değişen bir ayrıntıdır. // Bunu yorum farkı olarak görüp saygı duymak gerekir.
+din-yorum-6: Yeni teknoloji neyi değiştirir? // Melekler, coğrafi konum ve yaş bu örnekle ilgili değildir. // Toplum değişince yeni sorular doğar, sebep toplumsal değişmedir.
+din-yorum-7: Dünyanın her yerindeki Müslümanlarda aynı olanı ara. // Dil, kıyafet ve yorumlar ülkeden ülkeye değişir. // Allah’ın birliğine iman herkeste ortaktır.
+din-yorum-8: “Zenginlik” olumlu bir sözdür. Hangi şık olumlu bir yarar anlatıyor? // Uzaklaştırmak, esasları değiştirmek ve öğrenmeyi bırakmak olumsuzdur. // Farklı yorumlar farklı ihtiyaçlara çözüm sunar.

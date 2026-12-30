@@ -3,7 +3,7 @@
 import json, random, os, re
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 KONU, TEST = [], []
-MAT, TUR, FEN, SOS, ING = 'Matematik', 'Türkçe', 'Fen Bilimleri', 'Sosyal Bilgiler', 'İngilizce'
+MAT, TUR, FEN, SOS, ING, DIN = 'Matematik', 'Türkçe', 'Fen Bilimleri', 'Sosyal Bilgiler', 'İngilizce', 'Din Kültürü'
 
 
 def soru(id, ders, konu, s, dogru, yanlis, acik, metin=None):
@@ -361,7 +361,7 @@ TEST.append(dict(id='prova-turkce-1', tur='prova', sure=40, baslik='Türkçe yaz
          ['Uygun hitap ve bitiş ifadesi kullandım (6)', 'Önerimi açıkça yazdım (4)', 'En az iki neden yazdım (8)', 'Yazım, noktalama ve paragraf düzenine dikkat ettim (6)'])]))
 
 # ---------------------------------------------------------------- DİĞER İÇERİK DOSYALARI
-import mevcut, yeni_mat, yeni_tur, yeni_fen, yeni_sos, yeni_ing, denemeler, cikmis, sade, sira
+import mevcut, yeni_mat, yeni_tur, yeni_fen, yeni_sos, yeni_ing, yeni_din, denemeler, cikmis, sade, sira
 mevcut.ekle(konu, ek, sekil, MAT, TUR, FEN, ING)
 
 
@@ -370,7 +370,7 @@ def yeni(id, ders, baslik, ozet, *a):
     KONU[-1]['ozet'] = ozet
 
 
-for dosya, ders in ((yeni_tur, TUR), (yeni_mat, MAT), (yeni_fen, FEN), (yeni_sos, SOS), (yeni_ing, ING)):
+for dosya, ders in ((yeni_tur, TUR), (yeni_mat, MAT), (yeni_fen, FEN), (yeni_sos, SOS), (yeni_ing, ING), (yeni_din, DIN)):
     dosya.ekle(yeni, sekil, ders)
 for dosya in (yeni_tur, yeni_fen, yeni_sos):
     dosya.ekler(ek)
@@ -415,7 +415,7 @@ for id, baslik, aciklama, url, sure, dersler in cikmis.SINAV:
     for ders, (anahtar, konular_) in dersler.items():
         assert len(anahtar) == len(konular_) and set(anahtar) <= set('ABCD'), (id, ders, len(anahtar), len(konular_))
         for n, (harf, kid) in enumerate(zip(anahtar, konular_), 1):
-            ad = next(k for k in KONU if k['id'] == kid and k['ders'] == ders)['baslik'] if kid else 'Bu yılın konusu değil'
+            ad = next(k for k in KONU if k['id'] == kid and k['ders'] == (DIN if kid.startswith('din-') else ders))['baslik'] if kid else 'Bu yılın konusu değil'
             qs.append(dict(id=f'{id}-{kisa[ders]}-{n}', tip='cikmis', ders=ders, konu=ad, k=kid, no=n, soru=f'{ders} {n}. soru', secenekler=list('ABCD'), dogru='ABCD'.index(harf), aciklama=''))
     TEST.append(dict(id=id, tur='cikmis', sure=sure, baslik=baslik, aciklama=aciklama, url=url, sorular=qs))
 

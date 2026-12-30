@@ -1,6 +1,6 @@
 # MEB'in 7. sınıf bursluluk sınavları (A kitapçığı). Soru metinleri burada YOKTUR: kitapçıkların hakları MEB'dedir,
 # uygulama resmî PDF'e bağlantı verir. Burada yalnızca cevap anahtarı ve soruların bu yılki konularla eşleşmesi durur.
-# Konu satırlarında "-": bu yılın konusu değil (Din Kültürü soruları da böyledir). "tam*3": art arda 3 soru.
+# Konu satırlarında "-": bu yılın konusu değil (Din Kültürü soruları aşağıdaki DIN tablosundadır). "tam*3": art arda 3 soru.
 # Cevap anahtarları resmî PDF'lerin son sayfasından programla alındı. Konu eşleştirmesi elle yapıldı.
 O = 'https://odsgm.meb.gov.tr/meb_iys_dosyalar/'
 DERS = [('Türkçe', 'tur-'), ('Matematik', 'mat-'), ('Fen Bilimleri', 'fen-'), ('Sosyal Bilgiler', 'sos-')]
@@ -105,6 +105,22 @@ HAM = [
 ]
 
 
+# Sosyal Bilgiler testinin sonundaki Din Kültürü sorularından bu yılki konularla eşleşenler: yıl -> {soru no: konu}
+DIN = {
+    2014: {22: 'ahiret'}, 2015: {24: 'ahiret', 25: 'melek'}, 2016: {21: 'melek'}, 2017: {24: 'melek', 25: 'yorum'},
+    2018: {21: 'melek', 22: 'ahiret'}, 2019: {21: 'melek', 22: 'ahiret', 23: 'hac'}, 2020: {21: 'ahiret', 22: 'hac', 23: 'hac', 24: 'melek'},
+    2021: {21: 'melek', 24: 'yorum', 25: 'hac'}, 2022: {21: 'ahiret', 22: 'hac', 25: 'yorum'},
+    2023: {21: 'melek', 22: 'melek', 23: 'ahiret', 24: 'hac', 25: 'kurban'}, 2024: {18: 'hac', 19: 'ahiret'}, 2025: {17: 'melek', 18: 'hac'},
+}
+
+
+def _din(yil, sos):
+    for no, ad in DIN[yil].items():
+        assert sos[no - 1] is None, (yil, no)
+        sos[no - 1] = 'din-' + ad
+    return sos
+
+
 def _ac(satir, on):
     out = []
     for x in satir.split():
@@ -114,4 +130,4 @@ def _ac(satir, on):
 
 
 SINAV = [(f'cikmis-{y}', f'{y} Bursluluk Sınavı', f'{tarih}. {sum(map(len, anahtar))} soru, {dk} dakika.', url, dk,
-          {d: (a, _ac(k, on)) for (d, on), a, k in zip(DERS, anahtar, konu)}) for y, tarih, dk, url, anahtar, konu in HAM]
+          {d: (a, _din(y, _ac(k, on)) if on == 'sos-' else _ac(k, on)) for (d, on), a, k in zip(DERS, anahtar, konu)}) for y, tarih, dk, url, anahtar, konu in HAM]

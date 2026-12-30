@@ -13034,6 +13034,1389 @@
   ]
  },
  {
+  "id": "k-din-melek",
+  "tur": "konu",
+  "baslik": "Görünmeyen varlıklar ve melekler",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-melek-1",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "Vahyi peygamberlere ulaştıran melek hangisidir?",
+    "secenekler": [
+     "Mikail",
+     "İsrafil",
+     "Azrail",
+     "Cebrail"
+    ],
+    "dogru": 3,
+    "aciklama": "Cebrail’in görevi Allah’ın sözlerini peygamberlere iletmektir.",
+    "cozum": [
+     "Vahiy, Allah’ın peygamberlere bildirdiği sözlerdir. Bunu kim taşır?",
+     "Mikail tabiatla, İsrafil sûrla, Azrail ölümle görevlidir.",
+     "Geriye vahiy meleği olan Cebrail kalır."
+    ]
+   },
+   {
+    "id": "din-melek-2",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "İnsanların iyi ve kötü davranışlarını yazan melekler hangileridir?",
+    "secenekler": [
+     "Kirâmen Kâtibîn",
+     "İsrafil ve Mikail",
+     "Münker ve Nekir",
+     "Hafaza melekleri"
+    ],
+    "dogru": 0,
+    "aciklama": "“Kâtip” yazan demektir. Kirâmen Kâtibîn, değerli yazıcılar anlamına gelir.",
+    "cozum": [
+     "Sorudaki “yazan” sözüne bak. Hangi isimde yazmakla ilgili bir kelime var?",
+     "“Kâtip” yazı yazan kişi demektir.",
+     "Münker ve Nekir soru sorar, Hafaza korur. Yazanlar Kirâmen Kâtibîn’dir."
+    ]
+   },
+   {
+    "id": "din-melek-3",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "Hangisi meleklerin özelliklerinden biri değildir?",
+    "secenekler": [
+     "Allah’ın emrine uymaları",
+     "Yiyip içmemeleri",
+     "Nurdan yaratılmaları",
+     "İyilik ile kötülük arasında seçim yapmaları"
+    ],
+    "dogru": 3,
+    "aciklama": "Melekler kötülük yapmaz. Seçim yapmak insana ve cinlere özgüdür.",
+    "cozum": [
+     "“Değildir” sorulmuş. Meleklere uymayan özelliği ara.",
+     "Nurdan yaratılmak, yiyip içmemek ve emre uymak meleklerin özelliğidir.",
+     "Kötülük yapma seçenekleri yoktur, seçim insana ve cinlere özgüdür."
+    ]
+   },
+   {
+    "id": "din-melek-4",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "Duyularımızla bilemediğimiz, ancak vahiyle haberdar olduğumuz alana ne denir?",
+    "secenekler": [
+     "Kaza",
+     "Ecel",
+     "Gayb",
+     "Mizan"
+    ],
+    "dogru": 2,
+    "aciklama": "Melekler, cinler ve ahiret gayb alanına girer.",
+    "cozum": [
+     "Görünmeyen, gizli olan anlamına gelen kelimeyi düşün.",
+     "Ecel ömrün sonu, mizan ahiretteki tartıdır.",
+     "Duyularla bilinemeyen alanın adı gaybdır."
+    ]
+   },
+   {
+    "id": "din-melek-5",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "“Yağmurun yağması ve bitkilerin yeşermesi gibi tabiat olaylarıyla görevlidir.” Bu melek hangisidir?",
+    "secenekler": [
+     "Münker",
+     "Mikail",
+     "Cebrail",
+     "Azrail"
+    ],
+    "dogru": 1,
+    "aciklama": "Tabiat olayları ve rızık Mikail ile ilgilidir.",
+    "cozum": [
+     "Yağmur ve bitki hangi meleğin görev alanında?",
+     "Azrail ölüm, Cebrail vahiy, Münker kabir sorusuyla ilgilidir.",
+     "Tabiat olaylarıyla görevli melek Mikail’dir."
+    ]
+   },
+   {
+    "id": "din-melek-6",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "Cinlerle ilgili hangi bilgi doğrudur?",
+    "secenekler": [
+     "İçlerinde inanan da inanmayan da vardır.",
+     "Hiç sorumlulukları yoktur.",
+     "Nurdan yaratılmışlardır.",
+     "Geleceği kesin olarak bilirler."
+    ],
+    "dogru": 0,
+    "aciklama": "Cinler de iradesi olan ve sorumlu varlıklardır. Gaybı bilmezler.",
+    "cozum": [
+     "Cinleri insanla karşılaştır. İkisinin de iradesi var.",
+     "Gaybı yalnız Allah bilir, cinler bilemez. Nurdan yaratılan ise meleklerdir.",
+     "İradeleri olduğu için içlerinde inanan da inanmayan da vardır."
+    ]
+   },
+   {
+    "id": "din-melek-7",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "Ece: “Şeytan insana zorla kötülük yaptırır.” diyor. Bu düşünce neden yanlıştır?",
+    "secenekler": [
+     "Şeytan yalnız kötülüğe çağırır, kararı insan verir.",
+     "Şeytan bir melektir.",
+     "Şeytan insana iyiliği öğütler.",
+     "İnsan yaptıklarından sorumlu değildir."
+    ],
+    "dogru": 0,
+    "aciklama": "İnsanın iradesi vardır, bu yüzden yaptıklarından sorumludur.",
+    "cozum": [
+     "“Çağırmak” ile “zorlamak” aynı şey mi?",
+     "Şeytan kötülüğü güzel gösterir, vesvese verir.",
+     "Kararı veren insandır, bu yüzden insan yaptığından sorumludur."
+    ]
+   },
+   {
+    "id": "din-melek-8",
+    "ders": "Din Kültürü",
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "soru": "Hangi eşleştirme yanlıştır?",
+    "secenekler": [
+     "Münker ve Nekir: kabirde soru sormak",
+     "Cebrail: vahiy getirmek",
+     "İsrafil: canları almak",
+     "Hafaza: insanı korumak"
+    ],
+    "dogru": 2,
+    "aciklama": "İsrafil sûra üfler. Canları alan melek Azrail’dir.",
+    "cozum": [
+     "Yanlış eşleştirme sorulmuş. Dört meleğin görevini tek tek kontrol et.",
+     "Cebrail vahiy, Hafaza koruma, Münker ve Nekir kabir sorusu doğrudur.",
+     "İsrafil sûra üfler, canları Azrail alır. Yanlış olan bu eşleştirmedir."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-ahiret",
+  "tur": "konu",
+  "baslik": "Dünya ve ahiret hayatı",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-ahiret-1",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "Ölümden yeniden dirilişe kadar geçen kabir hayatına ne denir?",
+    "secenekler": [
+     "Kıyamet",
+     "Berzah",
+     "Mizan",
+     "Haşr"
+    ],
+    "dogru": 1,
+    "aciklama": "Berzah iki şey arasındaki engel demektir. Dünya ile diriliş arasındadır.",
+    "cozum": [
+     "İki şeyin arasında kalan zamanı anlatan kavramı ara.",
+     "Mizan tartı, haşr toplanma, kıyamet evrenin sonudur.",
+     "Ölüm ile diriliş arası berzahtır."
+    ]
+   },
+   {
+    "id": "din-ahiret-2",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "Ölülerin yeniden diriltilmesi hangi kavramla anlatılır?",
+    "secenekler": [
+     "Haşr",
+     "Ba’s",
+     "Berzah",
+     "Mizan"
+    ],
+    "dogru": 1,
+    "aciklama": "Ba’s diriltilmek, haşr ise dirilenlerin toplanmasıdır.",
+    "cozum": [
+     "Diriltilmek ile toplanmak farklı kavramlardır.",
+     "Haşr toplanmaktır, berzah kabir hayatıdır, mizan tartıdır.",
+     "Yeniden diriltilmeye ba’s denir."
+    ]
+   },
+   {
+    "id": "din-ahiret-3",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "Ahiret hayatının aşamaları hangisinde doğru sıralanmıştır?",
+    "secenekler": [
+     "Hesap, kıyamet, ba’s, haşr",
+     "Ba’s, kıyamet, hesap, haşr",
+     "Haşr, ba’s, kıyamet, hesap",
+     "Kıyamet, ba’s, haşr, hesap"
+    ],
+    "dogru": 3,
+    "aciklama": "Önce evrenin düzeni bozulur, sonra insanlar dirilir, toplanır ve hesap verir.",
+    "cozum": [
+     "Önce evrenin düzeni bozulur. Hangi şıklar bununla başlıyor?",
+     "Kıyametten sonra insanlar dirilir (ba’s) ve toplanır (haşr).",
+     "Toplanan insanlar hesap verir: kıyamet, ba’s, haşr, hesap."
+    ]
+   },
+   {
+    "id": "din-ahiret-4",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "İnsanların hesap için toplandığı yere ne denir?",
+    "secenekler": [
+     "Mahşer",
+     "Mizan",
+     "Arafat",
+     "Berzah"
+    ],
+    "dogru": 0,
+    "aciklama": "Haşr toplanmak, mahşer toplanılan yerdir.",
+    "cozum": [
+     "Toplanmak anlamındaki “haşr” kelimesine benzeyen yer adını ara.",
+     "Mizan tartı, berzah kabir hayatı, Arafat hac yeridir.",
+     "Haşr kelimesinden gelen mahşer, toplanılan yerdir."
+    ]
+   },
+   {
+    "id": "din-ahiret-5",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "“Dünya ahiretin tarlasıdır.” sözüyle ne anlatılır?",
+    "secenekler": [
+     "Yalnız çiftçiler cennete girer.",
+     "Ahirette tarım yapılır.",
+     "Dünyada yapılanların karşılığı ahirette alınır.",
+     "Dünya hayatı sonsuzdur."
+    ],
+    "dogru": 2,
+    "aciklama": "Tarla ekilen, hasat ise karşılık alınan zamandır.",
+    "cozum": [
+     "Tarlaya tohum eken çiftçi sonra ne yapar?",
+     "Ekmek dünyadaki davranışlarımızı, hasat ise karşılığını anlatır.",
+     "Yani burada yaptıklarımızın karşılığını ahirette alırız."
+    ]
+   },
+   {
+    "id": "din-ahiret-6",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "Mizan kavramı hangi düşünceyle en yakından ilgilidir?",
+    "secenekler": [
+     "Bayramlaşma",
+     "İlahi adalet",
+     "Misafirperverlik",
+     "Temizlik"
+    ],
+    "dogru": 1,
+    "aciklama": "Mizan, herkesin yaptığının adaletle ölçülmesidir.",
+    "cozum": [
+     "Mizan, ölçü ve tartı demektir. Tartı neyi sağlar?",
+     "Doğru tartıda kimsenin hakkı yenmez.",
+     "Bu yüzden mizan ilahi adaleti anlatır."
+    ]
+   },
+   {
+    "id": "din-ahiret-7",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "Kur’an, baharda toprağın canlanmasını hangi konuya örnek gösterir?",
+    "secenekler": [
+     "Orucun farz oluşuna",
+     "Ölümden sonra dirilişe",
+     "Haccın yapılışına",
+     "Meleklerin yaratılışına"
+    ],
+    "dogru": 1,
+    "aciklama": "Kuru toprağı canlandıran, ölüleri de diriltebilir.",
+    "cozum": [
+     "Kışın kuru olan toprak baharda ne oluyor?",
+     "Ölü gibi görünen toprak yeniden canlanır.",
+     "Bu, ölen insanların yeniden diriltilmesine benzer."
+    ]
+   },
+   {
+    "id": "din-ahiret-8",
+    "ders": "Din Kültürü",
+    "konu": "Dünya ve ahiret hayatı",
+    "soru": "Dünya ile ahiretin farkı hangisinde doğru verilmiştir?",
+    "secenekler": [
+     "İkisi de geçicidir.",
+     "Dünya sonsuz, ahiret geçicidir.",
+     "Dünya karşılık, ahiret sınav yeridir.",
+     "Dünya geçici, ahiret sonsuzdur."
+    ],
+    "dogru": 3,
+    "aciklama": "Dünyada sınanırız, ahirette karşılığını alırız.",
+    "cozum": [
+     "Hangisi biter, hangisi bitmez?",
+     "Dünya hayatı ölümle sona erer, ahiretin sonu yoktur.",
+     "Dünya sınav, ahiret karşılık yeridir. Doğrusu: dünya geçici, ahiret sonsuz."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-kazanim",
+  "tur": "konu",
+  "baslik": "Melek ve ahiret inancının insana kazandırdıkları",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-kazanim-1",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "Sınavda öğretmen dışarı çıktığı hâlde kopya çekmeyen öğrenci hangi değere sahiptir?",
+    "secenekler": [
+     "Misafirperverlik",
+     "Cömertlik",
+     "Merak",
+     "Öz denetim"
+    ],
+    "dogru": 3,
+    "aciklama": "Kimse görmediği hâlde kendini kontrol etmiştir.",
+    "cozum": [
+     "Öğretmen yokken öğrenciyi kim kontrol etti?",
+     "Cömertlik paylaşmak, misafirperverlik konuk ağırlamaktır.",
+     "Kendi kendini kontrol etmeye öz denetim denir."
+    ]
+   },
+   {
+    "id": "din-kazanim-2",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "Arkadaşının kalemini kırıp söylemeyen Ali, ahirete inanan biri olarak ne yapmalıdır?",
+    "secenekler": [
+     "Suçu başkasına atmalıdır.",
+     "Yalnız içinden pişman olmalıdır.",
+     "Durumu söyleyip zararı gidermeli ve helallik almalıdır.",
+     "Kimse görmediği için unutmalıdır."
+    ],
+    "dogru": 2,
+    "aciklama": "Kul hakkı, hak sahibinin zararı giderilince ve gönlü alınınca düzelir.",
+    "cozum": [
+     "Zarar gören bir arkadaş var. Bu durum hangi hakla ilgili?",
+     "Kalemi kırmak kul hakkıdır, unutmak ya da içinden pişman olmak yetmez.",
+     "Doğruyu söylemeli, zararı gidermeli ve helallik almalıdır."
+    ]
+   },
+   {
+    "id": "din-kazanim-3",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "“Yaptıklarım kaydediliyor.” diye düşünen insandan hangisi beklenir?",
+    "secenekler": [
+     "Yalnız kalınca kuralları bırakması",
+     "Sözlerine ve davranışlarına dikkat etmesi",
+     "İnsanlardan uzaklaşması",
+     "Hatasını gizlemesi"
+    ],
+    "dogru": 1,
+    "aciklama": "Meleklere inanmak insanı sorumlu davranmaya yöneltir.",
+    "cozum": [
+     "Seni bir kameranın çektiğini bilsen nasıl davranırsın?",
+     "Hata gizlemek ve yalnızken kuralı bırakmak bu düşünceye ters düşer.",
+     "Kişi sözüne ve davranışına dikkat eder."
+    ]
+   },
+   {
+    "id": "din-kazanim-4",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "Hangisi kul hakkına girmektir?",
+    "secenekler": [
+     "Geri dönüşüm kutusu kullanmak",
+     "Sırada bekleyenlerin önüne geçmek",
+     "Arkadaşından izin alıp kitabını okumak",
+     "Hasta komşuyu ziyaret etmek"
+    ],
+    "dogru": 1,
+    "aciklama": "Bekleyenlerin zamanını ve hakkını almış olur.",
+    "cozum": [
+     "Hangi davranışta başka biri zarar görüyor?",
+     "İzin alarak okumak, ziyaret ve geri dönüşüm kimseye zarar vermez.",
+     "Öne geçmek bekleyenlerin hakkını almaktır."
+    ]
+   },
+   {
+    "id": "din-kazanim-5",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "Ahiret inancı, haksızlığa uğrayan bir insana en çok ne kazandırır?",
+    "secenekler": [
+     "Öç alma isteğini",
+     "Adaletin yerini bulacağı umudunu",
+     "Hakkını hiç aramamayı",
+     "Ümitsizliği"
+    ],
+    "dogru": 1,
+    "aciklama": "Hiçbir haksızlık karşılıksız kalmaz. Bu düşünce umut ve sabır verir.",
+    "cozum": [
+     "Haksızlığa uğrayan kişi ahirette ne olacağına inanır?",
+     "Hesap günü herkes yaptığının karşılığını alır.",
+     "Bu inanç, adaletin yerini bulacağı umudunu verir."
+    ]
+   },
+   {
+    "id": "din-kazanim-6",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "“Kim zerre kadar iyilik yaparsa karşılığını görür.” anlamındaki ayet insanı neye teşvik eder?",
+    "secenekler": [
+     "Yalnız büyük yardımlar yapmaya",
+     "İyiliği ertelemeye",
+     "Küçük iyilikleri de önemsemeye",
+     "İyiliğini herkese anlatmaya"
+    ],
+    "dogru": 2,
+    "aciklama": "Zerre çok küçük demektir. En küçük iyilik bile değerlidir.",
+    "cozum": [
+     "“Zerre” ne kadar büyüktür?",
+     "Zerre çok küçük demektir ve onun bile karşılığı var.",
+     "Öyleyse küçük iyilikler de önemlidir."
+    ]
+   },
+   {
+    "id": "din-kazanim-7",
+    "ders": "Din Kültürü",
+    "konu": "Melek ve ahiret inancının insana kazandırdıkları",
+    "soru": "Hangisi melek ve ahiret inancının topluma katkısıdır?",
+    "secenekler": [
+     "Bencilliğin yayılması",
+     "Güvenin ve dürüstlüğün artması",
+     "Çalışmanın bırakılması",
+     "İnsanların birbirini denetlemekten yorulması"
+    ],
+    "dogru": 1,
+    "aciklama": "Herkes sorumlu davranırsa insanlar birbirine güvenir.",
+    "cozum": [
+     "Herkes dürüst ve sorumlu davransa toplum nasıl olur?",
+     "Bencillik ve çalışmayı bırakmak bu inancın sonucu değildir.",
+     "İnsanlar birbirine güvenir, dürüstlük artar."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-nas",
+  "tur": "konu",
+  "baslik": "Nâs suresi ve anlamı",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-nas-1",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "“Nâs” kelimesinin anlamı nedir?",
+    "secenekler": [
+     "İnsanlar",
+     "Melekler",
+     "Fil",
+     "Sabah"
+    ],
+    "dogru": 0,
+    "aciklama": "Sure adını ayetlerin sonunda geçen “nâs”, yani insanlar kelimesinden alır.",
+    "cozum": [
+     "Surede vesvese kimlerin kalbine veriliyor?",
+     "Fil suresi fili, Felak suresi sabahı anlatır.",
+     "Nâs, insanlar demektir."
+    ]
+   },
+   {
+    "id": "din-nas-2",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "Nâs suresinin ana mesajı hangisidir?",
+    "secenekler": [
+     "Kötülüklerden Allah’a sığınmak",
+     "Orucun önemi",
+     "Hac ibadetinin yapılışı",
+     "Komşuluk hakları"
+    ],
+    "dogru": 0,
+    "aciklama": "Sure “sığınırım” diye başlar ve neden sığınılacağını anlatır.",
+    "cozum": [
+     "Sure “… sığınırım” diye başlıyor.",
+     "Kime ve neden sığınıldığına bak: Allah’a, vesvesenin kötülüğünden.",
+     "Ana mesaj kötülüklerden Allah’a sığınmaktır."
+    ]
+   },
+   {
+    "id": "din-nas-3",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "İnsanın içine düşen kötü ve boş düşünceye ne denir?",
+    "secenekler": [
+     "Tebliğ",
+     "Vesvese",
+     "Vahiy",
+     "Tevekkül"
+    ],
+    "dogru": 1,
+    "aciklama": "Surede vesvese verenin kötülüğünden Allah’a sığınılır.",
+    "cozum": [
+     "İçimize gelen fısıltının adını arıyoruz.",
+     "Vahiy Allah’ın sözüdür, tebliğ duyurmaktır, tevekkül Allah’a güvenmektir.",
+     "Kötü ve boş düşünceye vesvese denir."
+    ]
+   },
+   {
+    "id": "din-nas-4",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "Nâs suresine göre vesvese kimlerden gelebilir?",
+    "secenekler": [
+     "Yalnız hayvanlardan",
+     "Yalnız meleklerden",
+     "Cinlerden ve insanlardan",
+     "Yalnız cinlerden"
+    ],
+    "dogru": 2,
+    "aciklama": "Son ayet ikisini birlikte sayar.",
+    "cozum": [
+     "Surenin son ayetini hatırla, iki varlık sayılıyor.",
+     "Melekler kötülüğe çağırmaz, hayvanlardan da söz edilmez.",
+     "Ayette cinler ve insanlar birlikte geçer."
+    ]
+   },
+   {
+    "id": "din-nas-5",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "Surede geçen “Melik” ismi Allah’ın hangi özelliğini anlatır?",
+    "secenekler": [
+     "Hiç uyumadığını",
+     "Her şeyin sahibi ve hükümdarı olduğunu",
+     "Çok bağışladığını",
+     "Her şeyi işittiğini"
+    ],
+    "dogru": 1,
+    "aciklama": "Melik hükümdar demektir.",
+    "cozum": [
+     "Melik kelimesi “mülk” kelimesiyle aynı köktendir.",
+     "İşitmek Semî, bağışlamak Gafûr ismiyle anlatılır.",
+     "Melik, her şeyin sahibi ve hükümdarı demektir."
+    ]
+   },
+   {
+    "id": "din-nas-6",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "Nâs suresiyle ilgili hangi bilgi doğrudur?",
+    "secenekler": [
+     "Kur’an’ın ilk suresidir.",
+     "Kur’an’ın son suresidir.",
+     "On ayetten oluşur.",
+     "Kur’an’ın en uzun suresidir."
+    ],
+    "dogru": 1,
+    "aciklama": "Nâs 114. suredir ve 6 ayettir. İlk sure Fâtiha, en uzun sure Bakara’dır.",
+    "cozum": [
+     "Sure numarası 114. Kur’an’da kaç sure var?",
+     "Kur’an’da 114 sure vardır. İlk sure Fâtiha, en uzunu Bakara’dır.",
+     "Öyleyse Nâs son suredir. Altı ayettir."
+    ]
+   },
+   {
+    "id": "din-nas-7",
+    "ders": "Din Kültürü",
+    "konu": "Nâs suresi ve anlamı",
+    "soru": "Hangi davranış Nâs suresinin öğüdüne uygundur?",
+    "secenekler": [
+     "Kötü düşünceye hemen uymak",
+     "Kötülüğe çağıran arkadaşı izlemek",
+     "Hatasını şeytana yükleyip özür dilememek",
+     "İçinden kötülük geçince Allah’a sığınıp vazgeçmek"
+    ],
+    "dogru": 3,
+    "aciklama": "Sure kötülüğe karşı Allah’a sığınmayı ve direnmeyi öğretir.",
+    "cozum": [
+     "Sure kötü düşünceye karşı ne yapmayı öğretiyor?",
+     "Uymak, izlemek ve suçu şeytana atmak öğüde ters düşer.",
+     "Allah’a sığınıp kötülükten vazgeçmek uygundur."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-hac",
+  "tur": "konu",
+  "baslik": "Hac ve umre",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-hac-1",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Kâbe’nin çevresinde yedi kez dönmeye ne denir?",
+    "secenekler": [
+     "Vakfe",
+     "Tavaf",
+     "Mikat",
+     "Sa’y"
+    ],
+    "dogru": 1,
+    "aciklama": "Bir dönüş şavt, yedi dönüş bir tavaftır.",
+    "cozum": [
+     "Dönme hareketinin adı isteniyor.",
+     "Sa’y yürümek, vakfe durmak, mikat sınırdır.",
+     "Kâbe’nin çevresinde dönmek tavaftır."
+    ]
+   },
+   {
+    "id": "din-hac-2",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Safa ile Merve tepeleri arasında gidip gelmek hangi görevdir?",
+    "secenekler": [
+     "Telbiye",
+     "Tavaf",
+     "İhram",
+     "Sa’y"
+    ],
+    "dogru": 3,
+    "aciklama": "Hz. Hacer’in oğlu İsmail için su arayışını hatırlatır.",
+    "cozum": [
+     "İki tepe arasında gidip gelmek hangi olayı hatırlatır?",
+     "Hz. Hacer su bulmak için bu tepeler arasında koşmuştu.",
+     "Bu yürüyüşe sa’y denir."
+    ]
+   },
+   {
+    "id": "din-hac-3",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Hangisi yalnız hacda vardır, umrede yoktur?",
+    "secenekler": [
+     "İhram",
+     "Sa’y",
+     "Arafat vakfesi",
+     "Tavaf"
+    ],
+    "dogru": 2,
+    "aciklama": "İhram, tavaf ve sa’y ikisinde de yapılır.",
+    "cozum": [
+     "Umre daha kısa bir ibadettir. Hangi görev belirli bir güne bağlı?",
+     "İhram, tavaf ve sa’y hem hacda hem umrede vardır.",
+     "Arafat vakfesi arife günü yapılır ve yalnız hacdadır."
+    ]
+   },
+   {
+    "id": "din-hac-4",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Hangi durumdaki kişiye hac farz değildir?",
+    "secenekler": [
+     "Şartları taşıyan emekliye",
+     "Sağlıklı ve zengin yetişkine",
+     "Yol parasını karşılayamayan kişiye",
+     "Parası ve sağlığı yeten öğretmene"
+    ],
+    "dogru": 2,
+    "aciklama": "Haccın farz olması için para ve sağlığın yetmesi gerekir.",
+    "cozum": [
+     "“Farz değildir” sorulmuş. Haccın şartlarını hatırla.",
+     "Haccın farz olması için sağlık ve para yetmelidir.",
+     "Yol parasını karşılayamayan kişide bu şart yoktur."
+    ]
+   },
+   {
+    "id": "din-hac-5",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Hacda herkesin sade ihram giymesi en çok hangi değeri anlatır?",
+    "secenekler": [
+     "Gösteriş",
+     "Zenginlik",
+     "Eşitlik",
+     "Yarışma"
+    ],
+    "dogru": 2,
+    "aciklama": "Makam ve zenginlik farkı görünmez olur.",
+    "cozum": [
+     "Herkes aynı giyinince ne görünmez olur?",
+     "Zengin ile fakir, yönetici ile işçi ayırt edilemez.",
+     "Bu durum eşitliği anlatır."
+    ]
+   },
+   {
+    "id": "din-hac-6",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Hacıların ihrama girdiği sınıra ne ad verilir?",
+    "secenekler": [
+     "Şavt",
+     "Merve",
+     "Mikat",
+     "Mina"
+    ],
+    "dogru": 2,
+    "aciklama": "Hacca giden kişi mikat sınırını ihramsız geçmez.",
+    "cozum": [
+     "Bir yer değil, bir sınır soruluyor.",
+     "Mina ve Merve yer adıdır, şavt ise bir dönüştür.",
+     "İhrama girilen sınır mikattır."
+    ]
+   },
+   {
+    "id": "din-hac-7",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Hac görevi ile yapıldığı yer eşleştirmelerinden hangisi yanlıştır?",
+    "secenekler": [
+     "Vakfe: Arafat",
+     "Tavaf: Kâbe’nin çevresi",
+     "Sa’y: Safa ve Merve",
+     "Şeytan taşlama: Medine"
+    ],
+    "dogru": 3,
+    "aciklama": "Şeytan taşlama Mina’da yapılır.",
+    "cozum": [
+     "Yanlış eşleştirme sorulmuş. Yerleri tek tek kontrol et.",
+     "Tavaf Kâbe’de, sa’y Safa ve Merve’de, vakfe Arafat’ta yapılır, bunlar doğrudur.",
+     "Şeytan taşlama Medine’de değil, Mina’da yapılır."
+    ]
+   },
+   {
+    "id": "din-hac-8",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve umre",
+    "soru": "Hanefi mezhebine göre hangisi haccın farzlarındandır?",
+    "secenekler": [
+     "Zemzem getirmek",
+     "Medine’yi ziyaret etmek",
+     "Hediye almak",
+     "Arafat’ta vakfe yapmak"
+    ],
+    "dogru": 3,
+    "aciklama": "Haccın farzları ihram, Arafat vakfesi ve ziyaret tavafıdır.",
+    "cozum": [
+     "Hangisi yapılmazsa hac olmaz?",
+     "Zemzem, hediye ve Medine ziyareti güzeldir ama farz değildir.",
+     "Farzlar ihram, Arafat vakfesi ve ziyaret tavafıdır."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-kurban",
+  "tur": "konu",
+  "baslik": "Kurban ibadeti",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-kurban-1",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Kurban kelimesinin sözlük anlamı hangisine yakındır?",
+    "secenekler": [
+     "Yaklaşmak",
+     "Sığınmak",
+     "Toplanmak",
+     "Dönmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Kurban, Allah’a yaklaşma isteğini gösterir.",
+    "cozum": [
+     "“Akraba” kelimesi de aynı köktendir. Akraba bize nasıl biridir?",
+     "Akraba yakın demektir.",
+     "Kurban da yaklaşmak anlamına gelir."
+    ]
+   },
+   {
+    "id": "din-kurban-2",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Bir sığırı kurban etmek için en çok kaç kişi ortak olabilir?",
+    "secenekler": [
+     "7",
+     "3",
+     "10",
+     "5"
+    ],
+    "dogru": 0,
+    "aciklama": "Sığır, manda ve devede en çok yedi kişi ortak olur.",
+    "cozum": [
+     "Koyun bir kişi içindir. Büyükbaş için sınırı hatırla.",
+     "Sığır, manda ve deve aynı kurala uyar.",
+     "En çok yedi kişi ortak olabilir."
+    ]
+   },
+   {
+    "id": "din-kurban-3",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "“Onların ne etleri ne de kanları Allah’a ulaşır. O’na ulaşan yalnız takvanızdır.” anlamındaki ayet neyi vurgular?",
+    "secenekler": [
+     "Kurban etinin yenmeyeceğini",
+     "En pahalı hayvanın seçilmesini",
+     "Niyetin ve samimiyetin önemini",
+     "Etin çok olması gerektiğini"
+    ],
+    "dogru": 2,
+    "aciklama": "Önemli olan kişinin Allah’a karşı sorumluluk bilincidir.",
+    "cozum": [
+     "Ayete göre Allah’a ne ulaşıyor, ne ulaşmıyor?",
+     "Et ve kan ulaşmaz, takva ulaşır.",
+     "Takva içten gelen sorumluluk bilincidir, yani önemli olan niyet ve samimiyettir."
+    ]
+   },
+   {
+    "id": "din-kurban-4",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Kurban ibadeti hangi peygamberlerin kıssasıyla ilgilidir?",
+    "secenekler": [
+     "Hz. Musa ve Hz. Harun",
+     "Hz. İbrahim ve Hz. İsmail",
+     "Hz. Yakup ve Hz. Yusuf",
+     "Hz. Davut ve Hz. Süleyman"
+    ],
+    "dogru": 1,
+    "aciklama": "Bu kıssa Sâffât suresinde anlatılır.",
+    "cozum": [
+     "Bir baba ve oğlunun sınandığı kıssayı düşün.",
+     "Allah oğlunun yerine bir kurbanlık göndermiştir.",
+     "Bu peygamberler Hz. İbrahim ve oğlu Hz. İsmail’dir."
+    ]
+   },
+   {
+    "id": "din-kurban-5",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Hangisi kurban olarak kesilemez?",
+    "secenekler": [
+     "Hindi",
+     "Deve",
+     "Keçi",
+     "Manda"
+    ],
+    "dogru": 0,
+    "aciklama": "Kümes hayvanları kurban edilmez.",
+    "cozum": [
+     "Kümes hayvanı olanı ara.",
+     "Keçi küçükbaş, manda büyükbaştır, deve de kurban edilebilir.",
+     "Hindi kümes hayvanıdır, kurban edilmez."
+    ]
+   },
+   {
+    "id": "din-kurban-6",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Kurban etinin bir bölümünün ihtiyaç sahiplerine verilmesi hangi değeri güçlendirir?",
+    "secenekler": [
+     "Merak",
+     "Rekabet",
+     "Tutumluluk",
+     "Yardımlaşma"
+    ],
+    "dogru": 3,
+    "aciklama": "Paylaşmak toplumda dayanışmayı artırır.",
+    "cozum": [
+     "Etini başkasıyla bölüşen kişi ne yapmış olur?",
+     "Rekabet yarışmak, tutumluluk az harcamaktır.",
+     "İhtiyacı olana vermek yardımlaşmadır."
+    ]
+   },
+   {
+    "id": "din-kurban-7",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Hangisi kurban ibadetinin ruhuna uygun değildir?",
+    "secenekler": [
+     "Hayvanı incitmemek",
+     "Kesim yerini temizlemek",
+     "Kurbanını gösteriş için paylaşım konusu yapmak",
+     "Komşuya et vermek"
+    ],
+    "dogru": 2,
+    "aciklama": "Kurban gösteriş için değil, Allah rızası için kesilir.",
+    "cozum": [
+     "Hangi davranış Allah rızası için değil, insanlar görsün diye yapılıyor?",
+     "Hayvanı incitmemek, temizlik ve paylaşma ibadetin ruhuna uygundur.",
+     "Gösteriş için paylaşım yapmak uygun değildir."
+    ]
+   },
+   {
+    "id": "din-kurban-8",
+    "ders": "Din Kültürü",
+    "konu": "Kurban ibadeti",
+    "soru": "Hanefi mezhebine göre bayram kurbanının hükmü nedir?",
+    "secenekler": [
+     "Haram",
+     "Mubah",
+     "Vacip",
+     "Mekruh"
+    ],
+    "dogru": 2,
+    "aciklama": "Hanefi mezhebinde vacip, diğer mezheplerin çoğunda sünnettir.",
+    "cozum": [
+     "Farza yakın, yapılması gerekli olan hükmün adını düşün.",
+     "Haram ve mekruh yapılmaması istenen işlerdir, mubah serbest olandır.",
+     "Hanefi mezhebine göre bayram kurbanı vaciptir."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-kultur",
+  "tur": "konu",
+  "baslik": "Hac ve kurbanın kültürümüze yansımaları",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-kultur-1",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Yeni doğan çocuk için şükür amacıyla kesilen kurban hangisidir?",
+    "secenekler": [
+     "Bayram kurbanı",
+     "Adak kurbanı",
+     "Hac kurbanı",
+     "Akika kurbanı"
+    ],
+    "dogru": 3,
+    "aciklama": "Akika, çocuk nimetine şükür için kesilir.",
+    "cozum": [
+     "Kurbanın nedenine bak: yeni doğan bir çocuk var.",
+     "Adak söz verilince, bayram kurbanı bayramda kesilir.",
+     "Çocuk için kesilen kurban akikadır."
+    ]
+   },
+   {
+    "id": "din-kultur-2",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "“Sınavı kazanırsam kurban keseceğim.” diyen kişinin keseceği kurban hangisidir?",
+    "secenekler": [
+     "Adak kurbanı",
+     "Akika kurbanı",
+     "Umre kurbanı",
+     "Bayram kurbanı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bir şarta bağlayarak söz verilen kurbana adak denir.",
+    "cozum": [
+     "Cümlede “-ırsam” eki var, bir şart söyleniyor.",
+     "Kişi bir isteği olursa kurban keseceğine söz veriyor.",
+     "Buna adak kurbanı denir."
+    ]
+   },
+   {
+    "id": "din-kultur-3",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Hangisi hacla ilgili kültürel bir âdettir?",
+    "secenekler": [
+     "Kâbe’nin tavaf edilmesi",
+     "İhrama girilmesi",
+     "Hacıların misafirlerine zemzem ve hurma ikram etmesi",
+     "Arafat’ta vakfe yapılması"
+    ],
+    "dogru": 2,
+    "aciklama": "Diğerleri haccın ibadet olan bölümleridir. İkram ise âdettir.",
+    "cozum": [
+     "İbadet olanları ele, geriye âdet olan kalır.",
+     "Vakfe, ihram ve tavaf haccın görevleridir.",
+     "Zemzem ve hurma ikramı ise kültürel bir âdettir."
+    ]
+   },
+   {
+    "id": "din-kultur-4",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Bayramda küslerin barışması toplumda en çok neyi güçlendirir?",
+    "secenekler": [
+     "Birlik ve kardeşliği",
+     "Rekabeti",
+     "Yalnızlığı",
+     "Ekonomik kazancı"
+    ],
+    "dogru": 0,
+    "aciklama": "Bayramlar insanları yakınlaştırır.",
+    "cozum": [
+     "Küs iki kişi barışınca aralarında ne artar?",
+     "Yalnızlık azalır, rekabetle ilgisi yoktur.",
+     "Birlik ve kardeşlik güçlenir."
+    ]
+   },
+   {
+    "id": "din-kultur-5",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Hacca gidecek kişinin yakınlarıyla helalleşmesinin nedeni nedir?",
+    "secenekler": [
+     "Yolculuğu gizlemesi",
+     "Üzerinde kul hakkı kalmasını istememesi",
+     "Hediye toplamak istemesi",
+     "Haccın süresini uzatması"
+    ],
+    "dogru": 1,
+    "aciklama": "Helalleşen kişi hakkı geçenlerden af diler.",
+    "cozum": [
+     "Helalleşmek hangi hakla ilgilidir?",
+     "Kişi, bilmeden kırdığı ya da hakkını yediği biri varsa af diler.",
+     "Amacı üzerinde kul hakkı kalmamasıdır."
+    ]
+   },
+   {
+    "id": "din-kultur-6",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Farz namazlardan sonra teşrik tekbiri hangi günlerde söylenir?",
+    "secenekler": [
+     "Yalnız cuma günlerinde",
+     "Kandil gecelerinde",
+     "Kurban Bayramı ve arife gününde",
+     "Ramazan ayının her gününde"
+    ],
+    "dogru": 2,
+    "aciklama": "Arife sabahı başlar, bayramın dördüncü günü ikindide biter.",
+    "cozum": [
+     "Tekbirler hangi bayramda sık duyulur?",
+     "Teşrik günleri kurban günleriyle ilgilidir, ramazanla değil.",
+     "Arife sabahından bayramın dördüncü günü ikindisine kadar söylenir."
+    ]
+   },
+   {
+    "id": "din-kultur-7",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Bir öğrenci “Bayram harçlığı verilmezse kurban geçerli olmaz.” diyor. Doğrusu nedir?",
+    "secenekler": [
+     "Harçlık vermek farzdır.",
+     "Harçlık yalnız hacılara verilir.",
+     "Harçlık âdettir, kurbanın şartı değildir.",
+     "Harçlık kurbanın yerine geçer."
+    ],
+    "dogru": 2,
+    "aciklama": "Kültürel âdetler ibadetin zorunlu şartı değildir.",
+    "cozum": [
+     "Harçlık vermek Allah’ın emri mi, yoksa bir gelenek mi?",
+     "Kurbanın geçerliliği niyet, zaman ve hayvanla ilgilidir.",
+     "Harçlık güzel bir âdettir, şart değildir."
+    ]
+   },
+   {
+    "id": "din-kultur-8",
+    "ders": "Din Kültürü",
+    "konu": "Hac ve kurbanın kültürümüze yansımaları",
+    "soru": "Sınıf, bayramda huzurevini ziyaret etmeyi planlıyor. Bu etkinlik en çok hangi değerleri yaşatır?",
+    "secenekler": [
+     "Saygı ve vefa",
+     "Merak ve keşif",
+     "Yarışma ve kazanma",
+     "Tasarruf ve üretim"
+    ],
+    "dogru": 0,
+    "aciklama": "Yaşlıları unutmamak vefa, onları ziyaret etmek saygıdır.",
+    "cozum": [
+     "Huzurevinde kimler yaşar ve onlara nasıl davranılır?",
+     "Büyüklere değer vermek saygıdır, onları unutmamak vefadır.",
+     "Etkinlik saygı ve vefayı yaşatır."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-kafirun",
+  "tur": "konu",
+  "baslik": "Kâfirûn suresi ve anlamı",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-kafirun-1",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "Kâfirûn suresinin temel konusu hangisidir?",
+    "secenekler": [
+     "Kurbanın paylaşılması",
+     "Yalnız Allah’a kulluk etmek",
+     "Yetim hakkı",
+     "Meleklerin görevleri"
+    ],
+    "dogru": 1,
+    "aciklama": "Sure, başka hiçbir varlığa tapılmayacağını kesin biçimde bildirir.",
+    "cozum": [
+     "“Ben sizin taptığınıza tapmam.” sözü neyi anlatır?",
+     "Paylaşma, melekler ve yetim hakkı bu surede geçmez.",
+     "Sure, yalnız Allah’a kulluk edileceğini bildirir."
+    ]
+   },
+   {
+    "id": "din-kafirun-2",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "Kâfirûn suresi hangi olay üzerine inmiştir?",
+    "secenekler": [
+     "Kâbe’nin onarılması",
+     "Müşriklerin ibadette karşılıklı anlaşma önermesi",
+     "Bedir Savaşı’nın kazanılması",
+     "Hicretin tamamlanması"
+    ],
+    "dogru": 1,
+    "aciklama": "Müşrikler sırayla ibadet etmeyi önerdi, sure bunu reddetti.",
+    "cozum": [
+     "Mekkeli müşriklerin yaptığı bir öneriyi hatırla.",
+     "Bir yıl kendi putlarına, bir yıl Allah’a ibadet edilmesini istediler.",
+     "Sure bu anlaşma önerisi üzerine inmiştir."
+    ]
+   },
+   {
+    "id": "din-kafirun-3",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "“Sizin dininiz size, benim dinim banadır.” ayeti hangisine dayanak olur?",
+    "secenekler": [
+     "Miras paylaşımına",
+     "Yolculuk namazına",
+     "Ticaret kurallarına",
+     "İnanç özgürlüğüne"
+    ],
+    "dogru": 3,
+    "aciklama": "Kimse inancı için zorlanamaz.",
+    "cozum": [
+     "Ayette herkesin dini kendisine bırakılıyor.",
+     "Zorlama yoktur, herkes kendi inancından sorumludur.",
+     "Bu, inanç özgürlüğünün dayanağıdır."
+    ]
+   },
+   {
+    "id": "din-kafirun-4",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "Allah’ın bir olduğuna ve yalnız ona ibadet edileceğine inanmaya ne denir?",
+    "secenekler": [
+     "Vesvese",
+     "Berzah",
+     "Tevhid",
+     "Sa’y"
+    ],
+    "dogru": 2,
+    "aciklama": "Tevhid birlemek demektir. Tersi şirktir.",
+    "cozum": [
+     "“Vahid” bir demektir. Aynı kökten gelen kelimeyi ara.",
+     "Vesvese kötü düşünce, berzah kabir hayatı, sa’y hac görevidir.",
+     "Allah’ın birliğine inanmak tevhiddir."
+    ]
+   },
+   {
+    "id": "din-kafirun-5",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "İbadeti gösteriş için değil, yalnız Allah rızası için yapmak hangi kavramla anlatılır?",
+    "secenekler": [
+     "Haşr",
+     "Mizan",
+     "Gayb",
+     "İhlas"
+    ],
+    "dogru": 3,
+    "aciklama": "İhlas içtenlik ve samimiyettir.",
+    "cozum": [
+     "“Halis” kelimesi saf, katıksız demektir. Aynı kökten gelen kelimeyi ara.",
+     "Mizan tartı, haşr toplanma, gayb görünmeyen âlemdir.",
+     "İçtenlikle ibadet etmek ihlastır."
+    ]
+   },
+   {
+    "id": "din-kafirun-6",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "Hangi davranış surenin mesajına uygundur?",
+    "secenekler": [
+     "Farklı inançtaki komşusuna saygılı davranmak",
+     "Başkaları istedi diye inancını gizlemek",
+     "Arkadaşını ibadet için zorlamak",
+     "Farklı inançtakilerle alay etmek"
+    ],
+    "dogru": 0,
+    "aciklama": "Sure hem kararlılığı hem de zorlamamayı öğretir.",
+    "cozum": [
+     "Sure iki şey öğretir: kararlı ol ve kimseyi zorlama.",
+     "Alay etmek ve zorlamak ikincisine, inancını gizlemek birincisine aykırıdır.",
+     "Komşuya saygılı davranmak surenin mesajına uygundur."
+    ]
+   },
+   {
+    "id": "din-kafirun-7",
+    "ders": "Din Kültürü",
+    "konu": "Kâfirûn suresi ve anlamı",
+    "soru": "Hz. Muhammed’in müşriklerin önerisini kabul etmemesi hangi özelliğini gösterir?",
+    "secenekler": [
+     "Ticarette başarılı oluşunu",
+     "Yolculuğu sevdiğini",
+     "Danışmaya önem vermediğini",
+     "İnancında kararlı oluşunu"
+    ],
+    "dogru": 3,
+    "aciklama": "Baskıya ve çıkar önerisine rağmen inancından taviz vermemiştir.",
+    "cozum": [
+     "Baskıya rağmen vazgeçmeyen kişiye ne denir?",
+     "Ticaret, yolculuk ve danışma bu olayla ilgili değildir.",
+     "Öneriyi reddetmesi inancında kararlı olduğunu gösterir."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "k-din-yorum",
+  "tur": "konu",
+  "baslik": "Din anlayışındaki yorum farklılıklarının sebepleri",
+  "aciklama": "",
+  "sorular": [
+   {
+    "id": "din-yorum-1",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Din ile din anlayışı arasındaki fark hangisidir?",
+    "secenekler": [
+     "Din vahye dayanır, din anlayışı insan yorumudur.",
+     "Din anlayışı hiç değişmez.",
+     "İkisi de insanların görüşüdür.",
+     "Din yalnız bir bölgeye aittir."
+    ],
+    "dogru": 0,
+    "aciklama": "Dinin esasları değişmez, yorumlar değişebilir.",
+    "cozum": [
+     "Biri Allah’tan gelir, biri insandan. Hangisi hangisidir?",
+     "Dinin kaynağı vahiydir ve temel esasları değişmez.",
+     "Din anlayışı ise insanların yorumudur, değişebilir."
+    ]
+   },
+   {
+    "id": "din-yorum-2",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Farklı bölgelerdeki Müslümanların düğün âdetlerinin dinî uygulamalara yansıması hangi sebeple ilgilidir?",
+    "secenekler": [
+     "Meleklere iman",
+     "Dilin yapısı",
+     "Kültür",
+     "Haccın farzları"
+    ],
+    "dogru": 2,
+    "aciklama": "Örf ve âdetler kültürün parçasıdır.",
+    "cozum": [
+     "Düğün âdeti, gelenek ve görenek hangi başlık altında toplanır?",
+     "Dilin yapısı kelimelerle, hac ve melekler inanç ve ibadetle ilgilidir.",
+     "Örf ve âdetler kültürdür."
+    ]
+   },
+   {
+    "id": "din-yorum-3",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Ayetteki bir kelimenin iki anlama gelmesi yüzünden âlimlerin farklı sonuca varması hangi sebebe örnektir?",
+    "secenekler": [
+     "İklim koşullarına",
+     "Ekonomik duruma",
+     "Dil ve anlam özelliklerine",
+     "Göç olaylarına"
+    ],
+    "dogru": 2,
+    "aciklama": "Kelimeye verilen anlam yorumu değiştirir.",
+    "cozum": [
+     "Farklılık bir kelimenin anlamından çıkmış.",
+     "İklim, göç ya da ekonomi bu örnekte geçmiyor.",
+     "Kelimenin iki anlamı olması dil ve anlam özelliğidir."
+    ]
+   },
+   {
+    "id": "din-yorum-4",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Hangisi din anlayışındaki farklılıkların sebeplerinden değildir?",
+    "secenekler": [
+     "Kur’an’ın birbirinden farklı metinlerinin olması",
+     "Yaşanılan coğrafya",
+     "İnsanların eğitim düzeyi",
+     "Tarihî ve sosyal olaylar"
+    ],
+    "dogru": 0,
+    "aciklama": "Kur’an tektir ve bütün Müslümanlar için aynıdır. Farklı olan yorumdur.",
+    "cozum": [
+     "“Değildir” sorulmuş. Gerçekte var olmayan bir durum ara.",
+     "Eğitim, coğrafya ve tarihî olaylar yorumu etkiler.",
+     "Kur’an tektir, farklı metinleri yoktur. Bu yüzden sebep olamaz."
+    ]
+   },
+   {
+    "id": "din-yorum-5",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Farklı bir mezhepten olan arkadaşının namazda ellerini farklı tuttuğunu gören öğrenci ne yapmalıdır?",
+    "secenekler": [
+     "Onunla görüşmeyi bırakmalıdır.",
+     "Namazının geçersiz olduğunu söylemelidir.",
+     "Bunu bir yorum farkı olarak görüp saygı duymalıdır.",
+     "Arkadaşıyla alay etmelidir."
+    ],
+    "dogru": 2,
+    "aciklama": "Uygulama ayrıntılarındaki farklar yorumdan kaynaklanır.",
+    "cozum": [
+     "Fark dinin esasında mı, uygulamanın ayrıntısında mı?",
+     "Ellerin tutuluşu mezheplere göre değişen bir ayrıntıdır.",
+     "Bunu yorum farkı olarak görüp saygı duymak gerekir."
+    ]
+   },
+   {
+    "id": "din-yorum-6",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Yeni bir teknolojinin ortaya çıkmasıyla daha önce sorulmamış dinî soruların sorulması hangi sebeple ilgilidir?",
+    "secenekler": [
+     "Yaş farkı",
+     "Coğrafi konum",
+     "Toplumsal değişme",
+     "Meleklerin görevleri"
+    ],
+    "dogru": 2,
+    "aciklama": "Toplum değiştikçe yeni sorunlar ve yeni yorumlar ortaya çıkar.",
+    "cozum": [
+     "Yeni teknoloji neyi değiştirir?",
+     "Melekler, coğrafi konum ve yaş bu örnekle ilgili değildir.",
+     "Toplum değişince yeni sorular doğar, sebep toplumsal değişmedir."
+    ]
+   },
+   {
+    "id": "din-yorum-7",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Bütün Müslümanların ortak olduğu esas hangisidir?",
+    "secenekler": [
+     "Aynı dili konuşmak",
+     "Allah’ın birliğine iman",
+     "Her konuda aynı yorumu benimsemek",
+     "Aynı kıyafeti giymek"
+    ],
+    "dogru": 1,
+    "aciklama": "Temel inanç esasları ortaktır. Dil, kıyafet ve yorum değişebilir.",
+    "cozum": [
+     "Dünyanın her yerindeki Müslümanlarda aynı olanı ara.",
+     "Dil, kıyafet ve yorumlar ülkeden ülkeye değişir.",
+     "Allah’ın birliğine iman herkeste ortaktır."
+    ]
+   },
+   {
+    "id": "din-yorum-8",
+    "ders": "Din Kültürü",
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "soru": "Yorum farklılıklarının bir zenginlik olmasının nedeni hangisidir?",
+    "secenekler": [
+     "Farklı ihtiyaçlara farklı çözümler sunması",
+     "Dinin temel esaslarını değiştirmesi",
+     "İnsanları birbirinden uzaklaştırması",
+     "Öğrenmeyi gereksiz kılması"
+    ],
+    "dogru": 0,
+    "aciklama": "Farklı şartlarda yaşayan insanlar kendilerine uygun çözümler bulabilir.",
+    "cozum": [
+     "“Zenginlik” olumlu bir sözdür. Hangi şık olumlu bir yarar anlatıyor?",
+     "Uzaklaştırmak, esasları değiştirmek ve öğrenmeyi bırakmak olumsuzdur.",
+     "Farklı yorumlar farklı ihtiyaçlara çözüm sunar."
+    ]
+   }
+  ]
+ },
+ {
   "id": "deneme-1",
   "tur": "deneme",
   "sure": 40,
@@ -18765,8 +20148,8 @@
     "id": "cikmis-2025-sos-17",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 17,
     "soru": "Sosyal Bilgiler 17. soru",
     "secenekler": [
@@ -18787,8 +20170,8 @@
     "id": "cikmis-2025-sos-18",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 18,
     "soru": "Sosyal Bilgiler 18. soru",
     "secenekler": [
@@ -20574,8 +21957,8 @@
     "id": "cikmis-2024-sos-18",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 18,
     "soru": "Sosyal Bilgiler 18. soru",
     "secenekler": [
@@ -20596,8 +21979,8 @@
     "id": "cikmis-2024-sos-19",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 19,
     "soru": "Sosyal Bilgiler 19. soru",
     "secenekler": [
@@ -22752,8 +24135,8 @@
     "id": "cikmis-2023-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -22774,8 +24157,8 @@
     "id": "cikmis-2023-sos-22",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 22,
     "soru": "Sosyal Bilgiler 22. soru",
     "secenekler": [
@@ -22796,8 +24179,8 @@
     "id": "cikmis-2023-sos-23",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 23,
     "soru": "Sosyal Bilgiler 23. soru",
     "secenekler": [
@@ -22818,8 +24201,8 @@
     "id": "cikmis-2023-sos-24",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 24,
     "soru": "Sosyal Bilgiler 24. soru",
     "secenekler": [
@@ -22840,8 +24223,8 @@
     "id": "cikmis-2023-sos-25",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Kurban ibadeti",
+    "k": "din-kurban",
     "no": 25,
     "soru": "Sosyal Bilgiler 25. soru",
     "secenekler": [
@@ -24972,8 +26355,8 @@
     "id": "cikmis-2022-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -24994,8 +26377,8 @@
     "id": "cikmis-2022-sos-22",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 22,
     "soru": "Sosyal Bilgiler 22. soru",
     "secenekler": [
@@ -25060,8 +26443,8 @@
     "id": "cikmis-2022-sos-25",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "k": "din-yorum",
     "no": 25,
     "soru": "Sosyal Bilgiler 25. soru",
     "secenekler": [
@@ -27197,8 +28580,8 @@
     "id": "cikmis-2021-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -27263,8 +28646,8 @@
     "id": "cikmis-2021-sos-24",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "k": "din-yorum",
     "no": 24,
     "soru": "Sosyal Bilgiler 24. soru",
     "secenekler": [
@@ -27285,8 +28668,8 @@
     "id": "cikmis-2021-sos-25",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 25,
     "soru": "Sosyal Bilgiler 25. soru",
     "secenekler": [
@@ -29417,8 +30800,8 @@
     "id": "cikmis-2020-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -29439,8 +30822,8 @@
     "id": "cikmis-2020-sos-22",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 22,
     "soru": "Sosyal Bilgiler 22. soru",
     "secenekler": [
@@ -29461,8 +30844,8 @@
     "id": "cikmis-2020-sos-23",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 23,
     "soru": "Sosyal Bilgiler 23. soru",
     "secenekler": [
@@ -29483,8 +30866,8 @@
     "id": "cikmis-2020-sos-24",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 24,
     "soru": "Sosyal Bilgiler 24. soru",
     "secenekler": [
@@ -31649,8 +33032,8 @@
     "id": "cikmis-2019-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -31671,8 +33054,8 @@
     "id": "cikmis-2019-sos-22",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 22,
     "soru": "Sosyal Bilgiler 22. soru",
     "secenekler": [
@@ -31693,8 +33076,8 @@
     "id": "cikmis-2019-sos-23",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Hac ve umre",
+    "k": "din-hac",
     "no": 23,
     "soru": "Sosyal Bilgiler 23. soru",
     "secenekler": [
@@ -33878,8 +35261,8 @@
     "id": "cikmis-2018-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -33900,8 +35283,8 @@
     "id": "cikmis-2018-sos-22",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 22,
     "soru": "Sosyal Bilgiler 22. soru",
     "secenekler": [
@@ -36170,8 +37553,8 @@
     "id": "cikmis-2017-sos-24",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 24,
     "soru": "Sosyal Bilgiler 24. soru",
     "secenekler": [
@@ -36192,8 +37575,8 @@
     "id": "cikmis-2017-sos-25",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Din anlayışındaki yorum farklılıklarının sebepleri",
+    "k": "din-yorum",
     "no": 25,
     "soru": "Sosyal Bilgiler 25. soru",
     "secenekler": [
@@ -38328,8 +39711,8 @@
     "id": "cikmis-2016-sos-21",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 21,
     "soru": "Sosyal Bilgiler 21. soru",
     "secenekler": [
@@ -40621,8 +42004,8 @@
     "id": "cikmis-2015-sos-24",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 24,
     "soru": "Sosyal Bilgiler 24. soru",
     "secenekler": [
@@ -40643,8 +42026,8 @@
     "id": "cikmis-2015-sos-25",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Görünmeyen varlıklar ve melekler",
+    "k": "din-melek",
     "no": 25,
     "soru": "Sosyal Bilgiler 25. soru",
     "secenekler": [
@@ -42799,8 +44182,8 @@
     "id": "cikmis-2014-sos-22",
     "tip": "cikmis",
     "ders": "Sosyal Bilgiler",
-    "konu": "Bu yılın konusu değil",
-    "k": null,
+    "konu": "Dünya ve ahiret hayatı",
+    "k": "din-ahiret",
     "no": 22,
     "soru": "Sosyal Bilgiler 22. soru",
     "secenekler": [

@@ -6,6 +6,7 @@ MAT1, MAT2 = ('MEB Matematik ders kitabı 1', K + '280/matematik-7sinif-ders-kit
 FEN1, FEN2 = ('MEB Fen Bilimleri ders kitabı 1', K + '272/fen-bilimleri-7sinif-ders-kitabi-1kitap'), ('MEB Fen Bilimleri ders kitabı 2', K + '273/fen-bilimleri-7sinif-ders-kitabi-2kitap')
 SOS1, SOS2 = ('MEB Sosyal Bilgiler ders kitabı 1', K + '289/sosyal-bilgileri-7sinif-ders-kitabi-1kitap'), ('MEB Sosyal Bilgiler ders kitabı 2', K + '290/sosyal-bilgileri-7sinif-ders-kitabi-2kitap')
 TUR1, TUR2 = ('MEB Türkçe ders kitabı 1', K + '287/turkce-7sinif-ders-kitabi-1kitap'), ('MEB Türkçe ders kitabı 2', K + '288/turkce-7sinif-ders-kitabi-2kitap')
+DIN1 = ('MEB Din Kültürü ders kitabı', K + '516/din-kulturu-ve-ahlak-bilgisi-7sinif-ders-kitabi')
 NOKTA, SAYI = ('TDK noktalama işaretleri', 'https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/'), ('TDK sayıların yazılışı', 'https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/')
 KHAN = ('Khan Academy 7. sınıf matematik', 'https://tr.khanacademy.org/math/cc-seventh-grade-math')
 BC = 'https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/'
@@ -51,7 +52,10 @@ UNITE = [
     ('İngilizce', 'Dreams', 2, ['ing-dreams'], [('British Council: Will', KIDS + 'will-future-predictions')]),
     ('İngilizce', 'Public Buildings', 2, ['ing-public'], [('British Council Kids: Infinitives (to + fiil)', KIDS + 'infinitives')]),
     ('İngilizce', 'Environment', 2, ['ing-environment'], [('British Council: Have to, must', BC + 'have-must-should-obligation-advice')]),
+    ('Din Kültürü', 'Melek ve Ahiret İnancı', 1, ['din-melek', 'din-ahiret', 'din-kazanim', 'din-nas'], [DIN1]),
+    ('Din Kültürü', 'Hac, Umre ve Kurban', 1, ['din-hac', 'din-kurban', 'din-kultur', 'din-kafirun'], [DIN1]),
+    ('Din Kültürü', 'İslam Düşüncesinde Yorumlar', 1, ['din-yorum'], [DIN1]),
     ('İngilizce', 'Planets', 2, ['ing-planets'], [('British Council: Comparatives', BC + 'comparative-superlative-adjectives')]),
 ]
 # Öğrenci henüz seçim yapmadıysa varsayılan "şu anki konu" (29 Aralık 2026 listesine göre).
-VARSAYILAN = {'Türkçe': 'tur-anlam', 'Matematik': 'mat-problem', 'Fen Bilimleri': 'fen-organ', 'Sosyal Bilgiler': 'sos-yenilik', 'İngilizce': 'ing-tv'}
+VARSAYILAN = {'Türkçe': 'tur-anlam', 'Matematik': 'mat-problem', 'Fen Bilimleri': 'fen-organ', 'Sosyal Bilgiler': 'sos-yenilik', 'İngilizce': 'ing-tv', 'Din Kültürü': 'din-yorum'}
