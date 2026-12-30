@@ -1,0 +1,100 @@
+tur-1 C: “Ekmek” burada neyi temsil ediyor? // Ekmeğini eline almak, kendi parasını kazanmaktır. // Yani geçimini sağlar duruma gelmek. Cevap C.
+tur-2 A: Yalnız altı çizili sözcüklere bak: upuzun, gece, gündüz, saç, yüz. // “Upuzun” pekiştirmedir. “Gece” ile “gündüz” zıttır. // “Yüz” hem surat hem sayı, “saç” hem kıl hem metaldir, eş seslidir. // Hiçbiri bir bilim ya da sanat dalına ait terim değil. Cevap A.
+tur-3 C: “Karşılamak” sözünü her cümlede dene. // “Bu işin geliri masrafını ancak karşılar” olur. // Ötekilerde kollamak ya da yaşatmak anlamı var. Cevap C.
+tur-4 B: Güneş gerçekten bir sıvının içine mi gömülüyor? // Hayır, ufkun altına inip görünmez oluyor. // Ayraçtaki anlam güneşin batması için yanlış. Ötekiler doğru. Cevap B.
+tur-5 D: Sanatçılar yeni sözcük üretmeden yeni ifade kuruyor. Nasıl? // Var olan sözcüğü alışılandan başka biçimde kullanıyorlar. // Yani sözcüklere farklı anlam veriyorlar. Cevap D.
+tur-6 B: Her deyimin duygusunu bul: üzüntü, kuşku, korku? // İçi burkulmak üzülmek, içine kurt düşmek kuşkulanmaktır. // Yüreği ağzına gelmek korkmak, yüreği parçalanmak çok üzülmektir. // Üzüntü bildirenler 1 ve 4. Cevap B.
+tur-7 D: Şair kime sesleniyor? // “Düşman görünürsünüz, dost bildiğim” sözleri aynalara söyleniyor. // Dost ve düşman olmak insana özgüdür. Cevap D.
+tur-8 D: “İçin” sözünü bul, amaç mı neden mi bildiriyor? // Şeker veya aroma neden ekleniyor? Tadını değiştirmek amacıyla. // 2. cümledeki “bundan dolayı” ise neden bildirir. Cevap D.
+tur-9 C: İki yönlü bir ilişki var: hayat hayalden, hayal de hayattan ne alıyor? // İkisi de birbirinden ilham alıyor. // Yani birbirini besliyorlar. Cevap C.
+tur-10 A: Hangi cümle olmuş bir olayı yorumsuz veriyor? // 1. cümle batık kentin bulunduğunu bildiriyor. // “Çarpıcı”, “benziyor” ve “bence” sözleri yazarın görüşünü gösterir. Cevap A.
+tur-11 B: Yazar bitki ve hayvanı neden örnek veriyor? // Onlar için haber yapılıyor, kaybolan dil için yapılmıyor. // Asıl konu, dillerin kaybolmasına önem verilmemesidir. Cevap B.
+tur-12 C: Her özellik iki metinde de geçmeli. // Yağış yalnız ikinci metinde. Malzemeler farklı: biri metal, biri bambu ve tahta. // Suyun üstünde, ayaklar üzerinde ev iki metinde de var. Cevap C.
+tur-13 B: Fiillerin sonuna bak. Anlatan kişi olayın içinde mi? // “Yürüdüler, devam ettiler” onlar demektir, üçüncü kişidir. // Özlü söz, ikileme ya da benzetme geçmiyor. Cevap B.
+tur-14 D: Boşluktan sonra “bu da” diyerek yazının iz bıraktığı anlatılıyor. // “Yazı kalır” sözü kalıcılığı gösterir. // Başa gelecek cümle de yazmanın kalıcı kıldığını söylemeli. Cevap D.
+tur-15 C: Her özelliği metinde ara. // Sert coğrafya, misafirperver insanlar, türkü ve efsaneler var. // Şehrin modern olduğu söylenmiyor. Cevap C.
+tur-16 B: Bir kişinin hayatı anlatılıyor. Anlatan kendisi mi, başkası mı? // “Doğdu, gözlerini yumdu” diye başkası anlatıyor. // Başkasının yazdığı yaşam öyküsü biyografidir. Kendisi yazsaydı otobiyografi olurdu. Cevap B.
+tur-17 C: Kesin yargı, metinde açıkça yazan bilgidir. // “Nadiren geldiği için” deniyor. Nadiren, seyrek demektir. // “Bütün gözlemciler”, “birçok delta” ve “en çok” metinde yok. Cevap C.
+tur-18 B: Yazar yörenin ünlü ürünlerini nasıl anlatıyor? // Tosya üzümü, İnebolu kirazı ve Taşköprü sarımsağını sayıyor. // Bunlar düşünceyi açıklayan örneklerdir. Cevap B.
+tur-19 D: Olay, kişi, yer ve zamanı ara. // Kişi Murat, yer kırlar ve nehir kıyısı, olay çayırın alev alması. // Hangi gün ya da saat olduğu söylenmiyor. Cevap D.
+tur-20 B: “Mi” ve bulunma eki “-da” yazılışını kontrol et. // “Yağdı mı” ve “yüksek mi” ayrı yazılmalı. “Havada” bitişik yazılmalı. // “Geldi ki” doğru yazılmış. Cevap B.
+tur-21 C: Ek fiil isimleri yüklem yapar. Hangi yüklem isim? // İlgilenir, açtı ve izliyor fiildir. // “İnsan” isimdir, “-dır” ekiyle yüklem olmuş. Cevap C.
+tur-22 D: Cümle bitmiş mi, sürüyor mu, ona bak. // “Hissediyordu” ve “imkânsızdı” ile cümle biter: nokta, nokta. // “Biliyor” sonrası cümle sürer: virgül. “Vuruyordu” ile biter: nokta. Cevap D.
+tur-23 A: Fiile “nasıl?” diye sor. // Nasıl kurduk? Kolayca. // “Patlayınca, iki gün boyunca, en sonunda” zaman bildirir. Cevap A.
+tur-24 A: Kipler ikiye ayrılır: haber ve dilek. Hangi fiil zaman bildirmiyor? // Süslüyor, başlayacak ve yapmış haber kipidir. // “Buluşmalı” gerekliliktir, dilek kipidir. Cevap A.
+tur-25 A: Her fiilin kökünü bul. Yapım eki almış mı, birleşmiş mi? // “Sertleş-” sertten, “azal-” azdan türemiştir. // “Şaş-” köktür, basittir. “Hastalanıver-” birleşiktir. // Aynı olanlar 1 ve 2. Cevap A.
+mat-1 D: Aynı işaretlerin çarpımı ve bölümü pozitif, farklı işaretlerin negatiftir. // A: 6, B: 6, C: 6. // D: −12 ÷ 2 = −6. Cevap D.
+mat-2 A: 13,6 sayısını 10 paydalı kesir olarak yaz. // 136/10. // 2 ile sadeleştir: 68/5. Cevap A.
+mat-3 C: Düzgün altıgenin bir iç açısı 120 derecedir. E açısı eşkenar dörtgenin de açısıdır. // Eşkenar dörtgende komşu açılar toplamı 180 derece. // D köşesindeki açı: 180 − 120 = 60. Cevap C.
+mat-4 D: a yerine 2 koyup dene. // a² = 4, −(−a) = 2, a³ = 8. Hepsi pozitif. // −a² = −4. Kare önce alınır, eksi dışarıda kalır. Cevap D.
+mat-5 A: Paydaları 36'da eşitle. // −16/36, −30/36, −21/36. // Negatifte sıfıra yakın olan büyüktür: −16/36 > −21/36 > −30/36. // Yani −4/9 > −7/12 > −5/6. Cevap A.
+mat-6 C: Yansımada karşılıklı noktalar doğruya eşit uzaklıkta ve şekil ters dönmüş olur. // A ve D'de şekil ters dönmemiş, yalnız kaymış. // B'de şekillerin doğruya uzaklığı farklı. // C'de her köşenin uzaklığı karşısındakiyle aynı. Cevap C.
+mat-7 A: Sayıya x de: 3x + 2 = 2x − 3. // Bilinmeyenleri bir yana topla: 3x − 2x = −3 − 2. // x = −5. Cevap A.
+mat-8 B: Negatif sayının tek kuvveti negatiftir. // Pay: 2 × 2 × 2 = 8. Payda: 3 × 3 × 3 = 27. // Sonuç −8/27. Cevap B.
+mat-9 B: Her üçgen 1 kg. Solda 1 kare 6 üçgen, sağda 3 kare 2 üçgen var. // İki yandan 1 kare ve 2 üçgen çıkar: 4 = 2 kare. // Kare 2 kg. Sol kefe: 2 + 6 = 8. Cevap B.
+mat-10 D: Noktanın ikinci sayısı −3. Bu nokta yukarıda mı, aşağıda mı? // y negatif, nokta x ekseninin altındadır. // a negatifse III., a pozitifse IV. bölgededir. Cevap D.
+mat-11 C: Eksenleri kestiği noktaları bul. // x = 0 için y = 4. // y = 0 için x = 2. // y'yi 4'te, x'i 2'de kesen grafik C. Cevap C.
+mat-12 D: Kızlar 3 kat, erkekler 4 kat. Toplam kaç kat? // 7 kat. Öğrenci sayısı 7'nin katı olmalı. // Seçeneklerde 7'nin katı yalnız 28. Cevap D.
+mat-13 A: Teneke 1 kat, yağ 6 kat. Toplam kaç kat? // 7 kat 7/4 kg ise 1 kat 1/4 kg. // Yağ: 6 × 1/4 = 6/4 = 3/2 kg. Cevap A.
+mat-14 B: 27/60 kesrini sadeleştirip paydayı 100 yap. // 27/60 = 9/20. // 9/20 = 45/100. Cevap B.
+mat-15 D: Önce payı bul: 6 − 3/4. // 24/4 − 3/4 = 21/4. // 21/4 ÷ (−1/4) = −21. // 5 − (−21) = 5 + 21 = 26. Cevap D.
+mat-16 B: İndirim yalnız ucuz olan ürüne yapılıyor. // Ucuz olan ayakkabı: 110 liranın %30'u ödenir, 33 lira. // 179 + 33 = 212. Cevap B.
+mat-17 C: Paralel doğrularda aynı yöndeki açılar eşit, yan yana iki açı 180 derecedir. // m ile n paralel: x − 10 ile 110 toplamı 180. x − 10 = 70, x = 80. // d ile k paralel: 2y + 40 = 110, y = 35. // x + y = 115. Cevap C.
+mat-18 B: Bir çember için kaç cm tel gerekir? // 2 × 3 × 30 = 180 cm. // 2000 ÷ 180: 11 × 180 = 1980, geriye 20 cm kalır. // 11 çember olur. Cevap B.
+mat-19 B: Boyalı kısım kaç derecedir? // 360 − 60 = 300 derece. // Tüm daire: 3 × 6 × 6 = 108 cm². // 300/360 = 5/6, 108 × 5/6 = 90. Cevap B.
+mat-20 C: Yüzde 1, 3,6 derecedir. // K: 40 × 3,6 = 144. L: 30 × 3,6 = 108. // M: 90, N: 18. // Hepsi uyan grafik C. Cevap C.
+mat-21 C: Tepe değer en çok tekrar eden sayıdır. Her sayıyı say. // 1 ve 2 ikişer, 3 üç, 7 iki, 8 üç kez var. // 6 dört kez var. Cevap C.
+mat-22 B: Mavi 3 kat, beyaz 5 kat. // 3 kat 150 ise 1 kat 50. // Beyaz: 5 × 50 = 250. Cevap B.
+mat-23 D: Şekli 6'ya 6'lık bir kareye tamamla. Hangi parça eksik? // Eksik köşe, dik kenarları 3 ve 3 olan bir üçgen: 3 × 3 ÷ 2 = 9/2. // 36 − 9/2 = 72/2 − 9/2 = 63/2. Cevap D.
+mat-24 C: İşçi sayısı artarsa gün azalır, ters orantı. Çarpım değişmez. // 30 × 72 = 2160. // 2160 ÷ 60 = 36. Cevap C.
+mat-25 A: Şekillerin aynı köşesini seç, kaç kare gittiğini say. // Sağ üst köşe 4 kare aşağı inmiş. // 7 kare sola gitmiş. Cevap A.
+fen-1 B: Ağırlık neyin etkisiyle oluşur? // Gezegenin cismi çekmesiyle oluşur. // Jüpiter'in çekimi Dünya'dan farklıdır, ağırlık da değişir. Cevap B.
+fen-2 D: İki kapta farklı olan tek şey ne? // Hacim, kap ve deliğin yeri aynı. // Biri alkol, diğeri su. Araştırılan sıvının cinsidir. Cevap D.
+fen-3 C: Fiziksel iş için kuvvet yönünde yol alınmalı. // I: kova yukarı çıkıyor, iş var. III: çantasıyla yukarı çıkıyor, iş var. // II: dolap kıpırdamıyor, iş yok. Cevap C.
+fen-4 C: Renkli cisim kendi rengindeki ışığı yansıtır. Hangi duvar gelen ışığı hiç yansıtamaz? // Kırmızı duvar kırmızı ışığı, beyaz duvar her ışığı, mavi duvar beyaz ışığın mavisini yansıtır. // Kırmızı duvar mavi ışığı soğurur, siyah görünür. Cevap C.
+fen-5 B: Ters görüntüyü hangi ayna verebilir? Büyük ve düz görüntüyü hangisi? // Düz ayna aynı boyda ve düz, tümsek ayna küçük ve düz gösterir. // Ters görüntü de, düz ve büyük görüntü de çukur aynada oluşur. Cevap B.
+fen-6 D: Ampermetre devreye seri, voltmetre lambaya paralel bağlanır. // A ve B'de ampermetre paralel bağlı. C'de voltmetre seri bağlı. // D'de voltmetre lambanın iki ucunda, ampermetre seri. Cevap D.
+fen-7 C: Hangi bağlamada her ampul pilin geriliminin tamamını alır? // Seri bağlananlar gerilimi paylaşır, parlaklık azalır. // Hepsi paralel olursa hepsi en parlak yanar. Cevap C.
+fen-8 B: Türbini döndüren şey ne? // Yüksekten düşen su. // Sudan elektrik üreten santral hidroelektriktir. Cevap B.
+fen-9 B: Güneş'e en yakın gezegen hangisi? Dünya'ya boyca en çok benzeyen hangisi? // En yakın Merkür'dür, I yanlış. // Dünya büyüklüğünde olup ters dönen Venüs'tür, IV yanlış. İkisinin bilgileri yer değiştirmiş. Cevap B.
+fen-10 A: Büyük Ayı her gece aynı şekilde mi görünür? // Evet, yıldızların birbirine göre yeri aynıdır. // Güneş bir yıldızdır. // Yıldızlar arası uzaklık ışık yılı ile ölçülür. Cevap A.
+fen-11 D: Proton ve nötron çekirdekte, elektron çevrede olmalı. // A ve B'de çevrede nötron var. C'de proton dışarıda, elektron içeride. // D'de çekirdekte yalnız proton ve nötron, katmanlarda elektron var. Cevap D.
+fen-12 B: Katyon pozitif yüklü iyondur. Artı işareti olanları bul. // Al³⁺ (4) ve NH₄⁺ (5) pozitiftir. // Ötekilerin hepsi eksi yüklü, yani anyondur. Cevap B.
+fen-13 C: Bir molekülde üç farklı atom birbirine bağlı olmalı. // A'da atomlar ayrı ayrı. B'de ikili moleküller, D'de en çok iki çeşit atom var. // C'de her molekül üç farklı atomdan oluşuyor. Cevap C.
+fen-14 A: Karışımda tanecikleri ayrı ayrı görebiliyor musun? // I'de katı tanecikler dipte görünüyor: heterojen. Süzülerek ayrılabilir. // II her yerinde aynı: homojen. Süzülemez. Cevap A.
+fen-15 D: Çayda şekeri çabuk eritmek için ne yaparsın? // Toz şeker çabuk çözünür: I artırır. Karıştırmak da artırır: III. // Soğutmak yavaşlatır. Cevap D.
+fen-16 C: Damıtma, kaynama sıcaklıkları farklı sıvıları ayırmakta kullanılır. // Tebeşir ile demir mıknatısla ayrılır. Kum ve talaş yüzdürme ve süzmeyle ayrılır. // Tuzlu suda okulda öğrenilen yöntem buharlaştırmadır. // Alkol ile su iki sıvıdır ve farklı sıcaklıkta kaynar. Cevap C.
+fen-17 A: Metinde kirlilik için “daha az” mı, “hiç yok” mu deniyor? // Kirletici madde daha az karışır deniyor, azalma var. // “Yok edildiği” söylenmiyor. Ağaç, su ve üretimle ilgili öbür bilgiler var. Cevap A.
+fen-18 C: Atıkları türlerine göre ayır: metal, kâğıt, cam, plastik. // Kırık bardak ve cam şişe camdır, soruda aynı kutu isteniyor. // Metal ve plastik geri dönüşür, pil ise tehlikeli atıktır. Cevap C.
+fen-19 D: Ekmeği uzun süre çiğneyince neden tatlanır? // Nişasta ağızda sindirilmeye başlar. // Karbonhidrat ince bağırsakta da sindirilir. Protein midede, yağ ince bağırsakta başlar. Cevap D.
+fen-20 A: Önce dilde ne olur, en son nerede algılanır? // III: çözünen madde almaçları uyarır. // II: almaçlar sinirlere iletir. I: sinirler beyni uyarır. // Sıra III, II, I. Cevap A.
+fen-21 B: Korkunca adrenalin salgılanır. Bu bez nerededir? // Adrenalin böbrek üstü bezlerinden salgılanır. // I tiroit, III pankreas, IV yumurtalık. Böbreklerin üstünü gösteren II'dir. Cevap B.
+fen-22 A: Şekilde böbrekler ve idrar kesesi var. Bu sistemin en çok neye ihtiyacı var? // Böbrekler atıkları suyla birlikte dışarı atar. // Yeterince su içmek gerekir. Cevap A.
+fen-23 A: “Sadece” ve “hiçbir” sözleri kesin yargı bildirir, dikkatli ol. // Canlı bir kişi de bir böbreğini verebilir: B ve C yanlış. // Bağışçı için 18 yaşından küçük olma şartı yoktur: D yanlış. // Uygun vericiden böbrek alınabilir. Cevap A.
+fen-24 B: Hangisi türlerin azalmasını önler? // Bitki örtüsünün yok edilmesi, atıklar ve deniz kirliliği zarar verir. // Tehlikedeki türleri üretmek çeşitliliği korur. Cevap B.
+fen-25 D: Balık karada yaşayabilir mi, inek suda? // Balığın solungacı ve yüzgeci suya, ineğin akciğeri ve bacakları karaya uygundur. // Her canlının yapısı kendi ortamına uyar. Cevap D.
+sos-1 B: 1071'den hemen sonra kurulan beylikleri düşün: Saltuklu, Danişmentli, Mengücekli, Artuklu. // Germiyanoğulları, Candaroğulları ve Eretna daha sonra kurulmuştur. // İlk beyliklerden olan Saltuklular'dır. Cevap B.
+sos-2 C: Malazgirt'in ve Miryokefalon'un sonucunu karıştırma. // Malazgirt Anadolu'nun kapısını açtı. Moğol hâkimiyeti Kösedağ'dan sonradır. // Miryokefalon Anadolu'nun Türk yurdu olduğunu kesinleştirdi. Cevap C.
+sos-3 B: Fetret Devri hangi savaştan sonra başladı? // 1402 Ankara Savaşı'ndan sonra, Yıldırım Bayezid zamanında. // Bursa'nın alınması, Rumeli'ye geçiş ve ilk düzenli ordu Orhan Bey dönemindedir. Cevap B.
+sos-4 D: Tımarlı sipahi nerede yaşardı, sarayda mı taşrada mı? // Tımarlı sipahi, akıncı ve azap eyaletlerde bulunurdu. // Cebeci ve topçu, kapıkulu ocağıdır. Cevap D.
+sos-5 C: Haritada üç yerin hangisi Karadeniz kıyısındadır? // Trabzon ve Kırım Karadeniz'dedir. // Kıbrıs Akdeniz'dedir. Cevap C.
+sos-6 A: Haberleşme, bilgi iletmektir. Hangisi bunu yapar? // Şirketihayriye vapur işletir, demir yolu yolcu ve yük taşır. Bunlar ulaşımdır. // Telgraf haber iletir. Cevap A.
+sos-7 D: Bu yollardan geçen tüccarlar ne öderdi? // Gümrük vergisi öderdi. // Yollar boşalınca gelir azaldı, bu ekonomik zarardır. Cevap D.
+sos-8 B: Şiirdeki “Boğaz” ve “Marmara'ya geçmek” sözlerine bak. // Düşman donanması Çanakkale Boğazı'ndan Marmara'ya geçmek istedi. // Şiir Mehmet Âkif'in Çanakkale için yazdığı şiirdir. Cevap B.
+sos-9 D: Hangi bölgede şehir ve sanayi daha azdır? // Marmara, Ege ve Akdeniz sanayi, turizm ve göç yüzünden kalabalıktır. // Dağlık Doğu Anadolu'da kent nüfusu en azdır. Cevap D.
+sos-10 B: Koyu sütun kenti gösteriyor. 1927'de %25, 2016'da %80'den fazla olmalı. // A ve C'de 2016 kent sütunu %25'te kalmış. // D'de 2016'da %50. // B'de %25'ten %80'in üstüne çıkıyor. Cevap B.
+sos-11 A: Seçeneklerden hangisi bugün sana en basit görünür? // Otomobil, teleskop ve matbaa karmaşık araçlardır. // Tekerlek basittir ama taşımayı çok kolaylaştırmıştır. Cevap A.
+sos-12 D: Metinde sanayi, ticaret, turizm ve ulaştırma sayılıyor. // Bunlar iş imkânı, kalabalık nüfus ve gelişmiş hizmet getirir. // Kömürden söz edilmiyor, büyük taş kömürü yatakları Zonguldak'tadır. Cevap D.
+sos-13 A: Türkiye'nin en kalabalık şehri hangi alandadır? // İstanbul I numaralı alandadır. // II İzmir, III Antalya, IV Çukurova çevresidir. Cevap A.
+sos-14 D: Nerede yaşamak zordur? // Enerji kaynağı, ılıman iklim ve bol ürün insanı çeker. // Yüksek ve engebeli arazide ulaşım ve tarım zordur. Cevap D.
+sos-15 A: Salgında sokağa çıkmak yasaklanabilir mi? // Evet, kamu sağlığı ve güvenliği için haklar yasayla sınırlanabilir. // I. cümle bunun tersini söylüyor, yanlıştır. Cevap A.
+sos-16 B: Ege çocukluğundan beri ne yapıyor? // Kendi otomobillerini tasarlıyor, koleksiyon yapıyor. // Bu ilgi ve yeteneği gösterir. Cevap B.
+sos-17 C: Görev yapılması gereken, hak ise istersen kullandığın şeydir. // Vergi vermek ve kanuna uymak görevdir, seçimlere katılmak da vatandaşlık görevi sayılır. // Düşünceni açıklamak bir haktır, zorunlu değildir. Cevap C.
+sos-18 C: Yasa çıkarma yetkisi kimdedir? // Yalnız Türkiye Büyük Millet Meclisi'ndedir. // Sivil toplum kuruluşu öneri verebilir ama yasa çıkaramaz. Cevap C.
+sos-19 A: Seni iyi dinleyen biri nasıl davranır? // Dikkatini sana verir: I doğru. // Son sözü söylemeye çalışmaz, göz teması kurar: II ve III yanlış. Cevap A.
+sos-20 D: Tıp ve “Şifa” kitabı kimi hatırlatır? // Biruni ve Uluğ Bey gök bilimiyle, Harezmi cebirle tanınır. // Tıp bilgini olan İbn-i Sina'dır. Cevap D.
+sos-21 B: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Din Kültürü sorusu: ayet böbürlenmeyi yasaklıyor. Bunun tersi alçak gönüllülüktür. // Diğer soru: Evrensel Yer Çekimi Yasası'nı Newton buldu. Cevap B.
+sos-22 C: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Din Kültürü sorusu: “ulaştırdım mı?” sorusu, Allah'ın mesajını iletme görevini, yani tebliği gösterir. // Diğer soru: hiyeroglif Mısır yazısıdır. Cevap C.
+sos-23 A: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Din Kültürü sorusu: oruç imsakta başlar, iftarda biter. Sahur yemek, teravih namazdır. // Diğer soru: işlenmiş bakır ham bakırdan daha pahalıya satılır. Eski teknoloji ve tükenen yakıt verimli değildir. Cevap A.
+sos-24 D: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Din Kültürü sorusu: can alan Azrail, yazıcılar Kiramen Kâtibin, koruyucu Hafaza'dır. Kabirde soru soran Münker-Nekir geçmiyor. // Diğer soru: ısınınca deniz yükselir ve kıyı ovalarını kaplar, alüvyal araziler genişlemez. Cevap D.
+sos-25 B: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Din Kültürü sorusu: mezhepler Hz. Peygamber'in vefatından sonra ortaya çıktı, B yanlış bilgidir. // Diğer soru: halkına eğitim ve sağlık hizmeti götüren devlet sosyal devlettir. Cevap B.
