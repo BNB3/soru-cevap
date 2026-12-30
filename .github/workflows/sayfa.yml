@@ -1,0 +1,28 @@
+# docs/ klasörünü https://bnb3.github.io/soru-cevap/ adresinde yayınlar.
+name: Sayfayı yayınla
+on:
+  push:
+    branches: [claude/project-thread-7w4ob0]
+    paths: [docs/**, .github/workflows/sayfa.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: d
+        uses: actions/deploy-pages@v5
