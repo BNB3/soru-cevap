@@ -1,0 +1,27 @@
+ÇÖZGÜ - NASIL AÇILIR?
+
+1. Eski Çözgü açıksa penceresini kapat ve 5 dakika bekle. Yoksa eski sürüm yeniden açılır.
+2. Cozgu.exe dosyasına çift tıkla.
+3. Windows "bilinmeyen yayıncı" uyarısı verirse: Ek bilgi > Yine de çalıştır.
+   (Uygulama imzalı olmadığı için bu uyarı çıkar.)
+4. Konular bölümünde her ders için "Şu anki konu"yu seç.
+
+Kayıtlar bu bilgisayarda durur: %LOCALAPPDATA%\Cozgu
+Yeni sürüm eski kayıtları silmez.
+
+DENEMELERİ KÂĞITTA ÇÖZMEK
+Testler > Denemeler > PDF indir. Dosya İndirilenler klasörüne iner.
+Cevap anahtarı son sayfadadır.
+
+ÇIKMIŞ SINAVLAR
+Testler > Çıkmış sınavlar. Kitapçık MEB'in sitesinden açılır, internet gerekir.
+Cevaplar uygulamada işaretlenir, puanı uygulama hesaplar.
+
+İÇERİĞİ DEĞİŞTİRMEK
+Konu sırası ve kaynaklar: sira.py
+Konular ve sorular: yeni_*.py, mevcut.py, icerik.py, sade.py
+Denemeler: denemeler.py
+Çıkmış sınavların cevap anahtarları: cikmis.py
+Değiştirince: python icerik.py
+Sonra: go build -ldflags "-H windowsgui" -o Cozgu.exe .
+Denemeler değiştiyse uygulamayı aç, node pdf.js çalıştır, sonra yeniden go build.

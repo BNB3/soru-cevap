@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Çözgü</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#eef3f1;--card:#fff;--ink:#17302b;--mut:#536b65;--line:#cfdcd7;--ac:#0b6b58;--acs:#dcefe9;--ok:#17713f;--oks:#e0f3e6;--no:#a8321f;--nos:#fbe6e1;--sun:#f3b63a;--suns:#fdf1d6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,sans-serif}
+header{background:var(--ac);color:#fff}header>div,main{max-width:900px;margin:auto;padding:0 24px}header>div{display:flex;align-items:center;gap:4px;min-height:64px;flex-wrap:wrap}
+.brand{margin-right:auto;display:flex;flex-direction:column;line-height:1.2}.brand b{font-size:20px}.brand small{font-size:12px}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;min-height:44px}
+header button{background:none;border-color:transparent;color:#fff;padding:9px 14px}header button[aria-current=page]{background:#ffffff2b}
+button:hover{border-color:var(--ac)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}button:disabled{opacity:.45;cursor:default}
+.p{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:600}main{padding-top:32px;padding-bottom:64px}
+h1{font-size:28px;line-height:1.25;margin:0 0 6px}h2{font-size:20px;margin:32px 0 10px}h3{font-size:17px;margin:0 0 4px}p{margin:0 0 14px}.m{color:var(--mut)}.s{font-size:15px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:12px}.r{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.g{flex:1;min-width:200px}
+.exam{background:var(--suns);border-color:var(--sun)}.exam .n{font-size:40px;font-weight:700;line-height:1;min-width:64px;text-align:center}.exam .n small{display:block;font-size:14px;font-weight:400}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.pass{background:var(--acs);border-radius:10px;padding:14px 18px;margin-bottom:16px;white-space:pre-line}.q{font-size:20px;margin:0 0 18px;font-weight:600}
+.o{display:flex;gap:14px;align-items:center;width:100%;text-align:left;margin-bottom:10px;padding:12px 16px}.o b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--acs);display:grid;place-items:center;font-size:15px}
+.o.s1{border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac);background:var(--acs)}.o.s1 b{background:var(--ac);color:#fff}
+.score{font-size:44px;font-weight:700;line-height:1.1}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.a{padding:10px 14px;border-radius:8px;margin-bottom:8px;white-space:pre-line}.ok{background:var(--oks);color:var(--ok)}.no{background:var(--nos);color:var(--no)}.warn{background:var(--suns)}
+.t{font-size:14px;border-radius:99px;padding:3px 11px;background:var(--bg);color:var(--mut);white-space:nowrap}.t.ok{color:var(--ok);background:var(--oks)}.t.mid{background:var(--suns);color:#6b4a00}
+input[type=text],textarea{font:inherit;width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 14px;background:#fff;color:var(--ink)}textarea{min-height:130px;resize:vertical}textarea.big{min-height:280px}
+label.k{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer}label.k input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats .c{margin:0}.stats b{display:block;font-size:30px;line-height:1.2}
+.fig{margin:0 0 16px}.fig svg{max-width:100%;height:auto}.o.dogru{border-color:var(--ok);background:var(--oks)}.o.yanlis{border-color:var(--no);background:var(--nos)}.o:disabled{opacity:1}
+.week{display:flex;gap:8px}.week span{flex:1;text-align:center;font-size:14px;color:var(--mut)}.week i{display:grid;place-items:center;height:36px;border-radius:9px;background:var(--bg);font-style:normal;font-size:15px;margin-bottom:4px;color:var(--ink)}.week i.y{background:var(--acs)}.week i.t{background:var(--ac);color:#fff}
+select,input[type=date]{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px;background:#fff;color:var(--ink);max-width:100%}
+.kisa{background:var(--acs);border-radius:14px;padding:18px 22px;margin:16px 0 12px;font-size:19px;font-weight:600}
+.blok h3{color:var(--ac);font-size:18px;margin-bottom:8px}.blok p{margin:0 0 6px}.blok p:last-child{margin:0}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.now{border:2px solid var(--ac);background:var(--acs)}.now .t{background:var(--ac);color:#fff}
+.un{font-size:15px;color:var(--mut);margin:18px 0 8px;font-weight:600}details>summary{cursor:pointer;font-size:20px;font-weight:600;margin:28px 0 10px}
+a.kay{display:block;color:var(--ac);padding:6px 0}
+#err{background:var(--nos);color:var(--no);padding:12px 24px;text-align:center;font-weight:600}[hidden]{display:none!important}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+.optik{columns:2;column-gap:28px}.opt{display:flex;gap:8px;align-items:center;break-inside:avoid;padding:4px 0}.opt .on{width:26px;text-align:right}.bal{width:44px;padding:0;border-radius:50%}@media(max-width:760px){.optik{columns:1}}
+a.dug{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}a.dug:hover{border-color:var(--ac)}a.dug:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+/* Kâğıt: yalnızca yazdırırken ve PDF yapılırken görünür */
+#kagit{display:none}
+@media print{@page{size:A4;margin:14mm 13mm 16mm;@bottom-center{content:counter(page) " / " counter(pages);font:9pt "Segoe UI","Liberation Sans",Arial,sans-serif;color:#555}}
+body{background:#fff;color:#000;font:10.5pt/1.42 "Segoe UI","Liberation Sans",Arial,sans-serif}body>*:not(#kagit){display:none!important}#kagit{display:block}
+#kagit h1{font-size:18pt;margin:0}#kagit .bilgi{display:flex;gap:18px;margin:10px 0 8px;font-size:10pt}#kagit .bilgi span{flex:1;border-bottom:1px solid #777;padding-bottom:3px}
+#kagit .iki{columns:2;column-gap:9mm;column-rule:1px solid #bbb;margin-top:10px}#kagit h2{font-size:12.5pt;margin:0 0 8px;padding:4px 8px;background:#e6efec;break-after:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sor{break-inside:avoid;margin-bottom:13px}.sor .pass{background:none;border:1px solid #999;border-radius:4px;padding:6px 9px;margin:4px 0 6px;font-size:10pt}.sor .fig{margin:4px 0}.sor .fig svg{max-height:52mm}.sor b.sn{margin-right:5px}.sor ol{list-style:upper-alpha;margin:4px 0 0;padding-left:24px}.sor li{padding:1px 0 1px 2px}
+#kagit .anahtar{break-before:page}#kagit .kut{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:10px 0 14px}#kagit .kut span{border:1px solid #999;text-align:center;padding:3px 0}
+.acik{break-inside:avoid;margin:0 0 7px;font-size:9.5pt}}
+</style></head><body>
+<header><div><div class="brand"><b>Çözgü</b><small id="slogan">çöz, temelini kur.</small></div><nav id="nav"></nav></div></header><div id="err" role="alert" hidden></div><main id="m"></main><div id="kagit"></div>
+<script>
+const $=s=>document.querySelector(s),M=$('#m');
+let S,Q,cur,T,pos=0,t0=0,busy=Promise.resolve(),tick;
+const DERS=['Türkçe','Matematik','Fen Bilimleri','Sosyal Bilgiler','İngilizce'];
+// Yalnızca MEB'in ilan ettiği ortak yazılı. Okulun kendi yazılı tarihleri burada yoktur.
+const SINAV={ad:'Türkçe 2. yazılı (ülke geneli ortak)',gun:'2027-01-05',prova:'prova-turkce-1',
+ // MEB kılavuzundaki konu soru dağılım tablosu (Ek-1)
+ konular:['tur-kelime','tur-cikarim','tur-anahtar','tur-dusunce','tur-sanat','tur-ikna','tur-yazma']};
+
+// MEB'in yayımladığı 7. sınıf ülke geneli ortak yazılılar.
+const YAZILI=[
+ [
+  "Türkçe, Ocak 2025 (MEB kitabı), sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/03163107_7s_turkce_1_donem_2_yazili_meb_sabahcev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 (MEB kitabı), öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/03163129_7s_turkce_1_donem_2_yazili_meb_oglecev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 (Özgün kitabı), sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/03163030_7s_turkce_1_donem_2_yazili_ozgun_sabahcev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 (Özgün kitabı), öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/03162956_7s_turkce_1_donem_2_yazili_ozgun_oglecev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 mazeret (MEB kitabı), sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/13114055_7s_turkce_1_donem_2_yazili_mazeret_meb_sabahcev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 mazeret (MEB kitabı), öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/13114003_7s_turkce_1_donem_2_yazili_mazeret_meb_oglecev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 mazeret (Özgün kitabı), sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/13114112_7s_turkce_1_donem_2_yazili_mazeret_ozgun_sabahcev.pdf"
+ ],
+ [
+  "Türkçe, Ocak 2025 mazeret (Özgün kitabı), öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/13114125_7s_turkce_1_donem_2_yazili_mazeret_ozgun_oglecev.pdf"
+ ],
+ [
+  "Türkçe, Mart 2025, sabah",
+  "https://cdn.eba.gov.tr/yardimcikaynaklar/2025/03/ortaksinav/7S_Turkce_2_Donem_1_Yazili_SABAH-CEVAP.pdf"
+ ],
+ [
+  "Türkçe, Mart 2025, öğle",
+  "https://cdn.eba.gov.tr/yardimcikaynaklar/2025/03/ortaksinav/7S_Turkce_2_Donem_1_Yazili_OGLE_CEVAP.pdf"
+ ],
+ [
+  "Türkçe, Kasım 2025, sabah",
+  "https://cdn.eba.gov.tr/yardimcikaynaklar/2025/11/ortaksinav/7S_Turkce_1_Donem_1_Yazili_SABAH_cev.pdf"
+ ],
+ [
+  "Türkçe, Kasım 2025, öğle",
+  "https://cdn.eba.gov.tr/yardimcikaynaklar/2025/11/ortaksinav/7S_Turkce_1_Donem_1_Yazili_OGLE_cev.pdf"
+ ],
+ [
+  "Matematik, Ocak 2025, sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/03162706_7s_mat_1_donem_2_yazili_sabahcev.pdf"
+ ],
+ [
+  "Matematik, Ocak 2025, öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/03162802_7s_mat_1_donem_2_yazili_oglecev.pdf"
+ ],
+ [
+  "Matematik, Ocak 2025 mazeret, sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/13113927_7s_mat_1_donem_2_yazili_maz_sabah_cev.pdf"
+ ],
+ [
+  "Matematik, Ocak 2025 mazeret, öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_01/13113904_7s_mat_1_donem_2_yazili_maz_ogle_cev.pdf"
+ ],
+ [
+  "Matematik, Haziran 2026, sabah",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2026_06/6a1ee5e47ae4f785920227_01-2_don_2_Yaz_Sabah_Cevap.pdf"
+ ],
+ [
+  "Matematik, Haziran 2026, öğle",
+  "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2026_06/6a1ee63109b96263081524_02-2_Don_2_Yaz_ogle_cevap.pdf"
+ ],
+ [
+  "Matematik, Mart 2025, sabah",
+  "https://cdn.eba.gov.tr/yardimcikaynaklar/2025/03/ortaksinav/7S_Matematik_2_Donem_1_Yazili_MEB_SABAHcevap.pdf"
+ ],
+ [
+  "Matematik, Mart 2025, öğle",
+  "https://cdn.eba.gov.tr/yardimcikaynaklar/2025/03/ortaksinav/7S_Matematik_2_Donem_1_Yazili_MEB_OGLEcevap.pdf"
+ ]
+];
+
+function el(t,a={},...k){const e=document.createElement(t);for(const x in a){const v=a[x];if(x==='on')e.onclick=v;else if(x==='w')e.style.width=v+'%';else if(v===true)e.setAttribute(x,'');else if(v!==false&&v!=null)e.setAttribute(x,v)}e.append(...k.flat(9).filter(x=>x!=null&&x!==false));return e}
+const btn=(txt,on,cls='')=>el('button',{on,class:cls},txt);
+function show(tab,...k){clearInterval(tick);M.replaceChildren(...k.flat(9).filter(Boolean));for(const b of $('#nav').children)b.toggleAttribute('aria-current',false),b.dataset.t===tab&&b.setAttribute('aria-current','page');scrollTo(0,0)}
+const err=t=>{$('#err').textContent=t||'';$('#err').hidden=!t};
+const day=s=>new Date(s).toLocaleString('tr-TR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+const minutes=as=>Math.round(as.reduce((n,a)=>n+Object.values(a.answers).reduce((m,x)=>m+Math.min(x.ms||0,1200000),0),0)/60000);
+const test=id=>S.testler.find(t=>t.id===id);
+const HEDEF=20; // günlük soru hedefi
+const fig=s=>{const d=el('div',{class:'fig'});d.innerHTML=s;return d}; // şekiller yalnızca uygulamanın kendi içeriğinden gelir
+const dkey=d=>{d=new Date(d);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const title=a=>a.testId==='tekrar'?'Yanlışları tekrar':a.testId==='deneme'?`Deneme (${a.qids.length} soru)`:test(a.testId)?.baslik||a.testId;
+const qs=a=>(a.qids?a.qids.map(i=>Q[i]):test(a.testId)?.sorular||[]).filter(Boolean);
+const good=(q,a)=>a.answers[q.id]?.c===q.dogru;
+const isOpen=a=>qs(a).some(q=>q.tip==='acik');
+const openScore=a=>qs(a).reduce((n,q)=>n+(a.answers[q.id]?.p||0),0);
+const score=a=>isOpen(a)?`${openScore(a)} / ${qs(a).reduce((n,q)=>n+q.puan,0)} puan`:`${qs(a).filter(q=>good(q,a)).length} / ${qs(a).length} doğru`;
+const done=()=>S.attempts.filter(a=>a.finishedAt&&qs(a).length);
+
+async function post(u,o){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});if(!r.ok)throw Error(await r.text());return r.json()}
+const newest={}; // aynı testin sırada bekleyen eski hâlleri atlanır, en yenisi yazılır
+function save(a){const c=newest[a.id]=structuredClone(a);busy=busy.then(async()=>{if(newest[c.id]!==c)return true;try{const r=await post('/api/attempt',c);err(r.paylasimHata&&'Cevabın kaydedildi ama ortak klasöre kopyalanamadı: '+r.paylasimHata);return true}catch{err('Cevap kaydedilemedi. Bu pencereyi kapatma, uygulamayı masaüstünden yeniden açıp tekrar dene.');return false}});return busy}
+async function load(){await busy;try{S=await(await fetch('/api/state')).json();Q=Object.fromEntries(S.testler.flatMap(t=>t.sorular).map(q=>[q.id,q]));konum();err(S.paylasimHata);return true}catch{err('Uygulama kapanmış. Masaüstünden yeniden aç.');return false}}
+
+// Her dersin sırası ve öğrencinin seçtiği konu, konuları "geçmiş / şu an / gelecek" diye ayırır.
+function konum(){for(const d of DERS){const ks=S.konular.filter(k=>k.ders===d);let i=ks.findIndex(k=>k.id===S.secim[d]);if(i<0)i=ks.findIndex(k=>k.varsayilan);ks.forEach((k,j)=>{k.simdi=j===i;k.islendi=j<=i;k.sira=j})}}
+const suan=d=>S.konular.find(k=>k.ders===d&&k.simdi);
+async function sec(k,then){const s=Object.fromEntries(DERS.map(d=>[d,suan(d).id]));s[k.ders]=k.id;try{const r=await post('/api/secim',s);await load();if(r.paylasimHata)err(r.paylasimHata);then()}catch(e){err('Seçimin kaydedilemedi: '+e.message)}}
+// Aralıklı tekrar: yanlış yapılan soru 1, doğru bilindikçe 3 ve 7 gün sonra yeniden sorulur, sonra listeden çıkar.
+function reviews(){const m={};for(const a of done())for(const q of qs(a)){if(q.tip||!a.answers[q.id])continue;if(!good(q,a))m[q.id]={k:0,t:a.finishedAt};else if(m[q.id]&&dkey(m[q.id].t)!==dkey(a.finishedAt)){m[q.id].k++;m[q.id].t=a.finishedAt}}
+ const today=dkey(Date.now()),out={due:[],later:0};for(const id in m){const g=[1,3,7][m[id].k];if(!g)continue;const d=new Date(m[id].t);d.setDate(d.getDate()+g);dkey(d)<=today?out.due.push(id):out.later++}return out}
+// Gün gün cevaplanan soru sayısı (açık uçlular dâhil).
+function daily(){const m={};for(const a of S.attempts){const n=Object.values(a.answers).filter(x=>x.c!=null||x.t?.trim()).length;m[dkey(a.startedAt)]=(m[dkey(a.startedAt)]||0)+n}return m}
+const odevDone=o=>done().some(a=>a.testId===o.testId&&a.finishedAt>=o.verildi);
+const lateTxt=o=>o.son?(o.son<dkey(Date.now())?'Günü geçti: ':'Son gün: ')+new Date(o.son+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'}):'';
+// Her sorunun en son verilen cevabı: true doğru, false yanlış.
+function lastAnswers(){const m={};for(const a of done())for(const q of qs(a))if(!q.tip&&a.answers[q.id])m[q.id]=good(q,a);return m}
+function topicState(k,L){const s=test(k.testId).sorular,n=s.filter(q=>q.id in L).length,d=s.filter(q=>L[q.id]).length;return{n,d,N:s.length,oran:d/s.length,bitti:n===s.length&&d/s.length>=.75}}
+const chip=t=>t.bitti?el('span',{class:'t ok'},'Tamam'):t.n?el('span',{class:'t mid'},`${t.d} / ${t.N} doğru`):el('span',{class:'t'},'Başlanmadı');
+
+/* ---------- Bugün ---------- */
+async function home(){if(!await load())return;const L=lastAnswers(),now=new Date(),left=Math.round((new Date(SINAV.gun+'T00:00')-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+ const next=f=>S.konular.filter(f).map(k=>({k,t:topicState(k,L)})).filter(x=>!x.t.bitti).sort((a,b)=>b.k.simdi-a.k.simdi||(b.t.n>0)-(a.t.n>0)||a.k.sira-b.k.sira)[0]?.k;
+ const plan=[],add=(b,ac,on,x='Başla')=>plan.push(el('div',{class:'c r'},el('div',{class:'g'},el('h3',{},b),el('div',{class:'m s'},ac)),btn(x,on,plan.length?'':'p')));
+ const op=S.attempts.findLast(a=>!a.finishedAt&&qs(a).length);if(op)add(title(op),'Yarım kaldı, kaldığın yerden sürdür.',()=>resume(op),'Devam et');
+ for(const o of S.odev.liste.filter(o=>!odevDone(o))){const k=S.konular.find(k=>k.testId===o.testId),t=test(o.testId);if(t)add('Ödev: '+t.baslik,[lateTxt(o),o.not].filter(Boolean).join(' · ')||'Öğretmeninin verdiği ödev',()=>k?topic(k):start(t))}
+ const rv=reviews();if(rv.due.length)add('Tekrar zamanı',`${Math.min(rv.due.length,10)} soruyu hatırlıyor musun?`,()=>repeat(rv.due));
+ const tr=left>=0&&next(k=>SINAV.konular.includes(k.id));if(tr)add(tr.baslik,`Türkçe yazılısı için · konu ve ${test(tr.testId).sorular.length} soru`,()=>topic(tr));
+ const pr=done().some(a=>a.testId===SINAV.prova);if(left>=0&&!tr&&!pr)add(test(SINAV.prova).baslik,test(SINAV.prova).aciklama,()=>start(test(SINAV.prova)));
+ const gun=['Matematik','Türkçe','Fen Bilimleri','İngilizce','Sosyal Bilgiler'],i=Math.floor(Date.now()/864e5)%5; // her gün iki ders, sırayla
+ for(const ot of [...gun.slice(i),...gun.slice(0,i)].map(d=>next(k=>k.ders===d&&k.islendi&&k!==tr&&!(tr&&SINAV.konular.includes(k.id)))).filter(Boolean).slice(0,2))add(ot.baslik,ot.ders+(ot.simdi?' · şu anki konun':' · daha önce işlendi, eksik kaldı'),()=>topic(ot));
+ const dn=daily(),bug=dn[dkey(now)]||0,mon=new Date(now);mon.setDate(now.getDate()-(now.getDay()+6)%7);
+ const week=el('div',{class:'c'},el('div',{class:'r',style:'margin-bottom:12px'},el('div',{class:'g'},el('h3',{},bug>=HEDEF?'Bugünün hedefi tamam':`Bugün ${bug} / ${HEDEF} soru`),rv.later?el('div',{class:'m s'},`${rv.later} soru ilerleyen günlerde tekrar gelecek`):null)),el('div',{class:'week'},['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'].map((g,j)=>{const d=new Date(mon);d.setDate(mon.getDate()+j);const n=dn[dkey(d)]||0;return el('span',{},el('i',{class:n>=HEDEF?'t':n?'y':''},n||'·'),g)})));
+ const dnm=[0,6].includes(now.getDay())&&S.testler.find(t=>t.tur==='deneme'&&hazir(t)&&!done().some(a=>a.testId===t.id));if(dnm)add(dnm.baslik,`Hafta sonu denemesi · 25 soru, ${dnm.sure} dakika`,()=>start(dnm));
+ const lgs=test('lgs-1');if(!done().some(a=>a.testId==='lgs-1'))add(lgs.baslik,'LGS hazırlığı · 10 soru',()=>start(lgs));
+ show('home',el('h1',{},'Bugün ne çalışıyoruz?'),el('p',{class:'m'},'Hepsini yapman gerekmez. İlk sıradakiyle başla.'),
+ left>=0?el('div',{class:'c r exam'},el('div',{class:'n'},left||'Bugün',left?el('small',{},'gün'):null),el('div',{class:'g'},el('h3',{},SINAV.ad),el('div',{class:'s'},'5 Ocak 2027 Salı · 7 açık uçlu soru · 40 dakika')),btn('Provayı çöz',()=>start(test(SINAV.prova)))):null,
+ Object.keys(S.secim).length?null:el('div',{class:'c r warn'},el('div',{class:'g'},el('h3',{},'Okulda hangi konudasınız?'),el('div',{class:'s'},'Her ders için bir kez seç. Plan ve denemeler buna göre hazırlanır.')),btn('Konumu seç',topics,'p')),
+ week,plan.length?plan:el('div',{class:'a ok'},'Bütün konuları tamamladın. Rapordan zayıf konularına bakabilirsin.'))}
+
+/* ---------- Konular ---------- */
+let dersSec=DERS[0];
+const satir=k=>el('div',{class:'c r',style:'padding:14px 18px'},el('div',{class:'g'},el('b',{},k.baslik),el('div',{class:'m s'},k.ozet)),chip(topicState(k,lastAnswers())),btn('Aç',()=>topic(k),k.simdi?'p':''));
+const unite=ks=>[...new Set(ks.map(k=>k.unite))].map(u=>[el('div',{class:'un'},u),ks.filter(k=>k.unite===u).map(satir)]);
+async function topics(){if(!await load())return;const box=el('div'),inp=el('input',{type:'text',id:'ara',placeholder:'Örneğin: hacim, solunum, söz sanatları'}),low=s=>s.toLocaleLowerCase('tr');
+ const draw=()=>{const f=low(inp.value.trim());if(f){const hit=S.konular.filter(k=>low([k.ders,k.unite,k.baslik,k.ozet,...k.anlatim].join(' ')).includes(f));box.replaceChildren(...DERS.flatMap(d=>{const ks=hit.filter(k=>k.ders===d);return ks.length?[el('h2',{},d),...ks.map(satir)]:[]}));if(!hit.length)box.append(el('div',{class:'c',style:'margin-top:16px'},'Bu kelimeyle konu bulunamadı. Daha kısa bir kelime dene.'));return}
+ const ks=S.konular.filter(k=>k.ders===dersSec),now=ks.find(k=>k.simdi),gel=ks.filter(k=>!k.islendi),gec=ks.filter(k=>k.islendi&&!k.simdi),un=[...new Set(ks.map(k=>k.unite))];
+ const s=el('select',{id:'ks',style:'width:100%'},un.map(u=>el('optgroup',{label:u},ks.filter(k=>k.unite===u).map(k=>el('option',{value:k.id,selected:k.simdi},k.baslik)))));s.onchange=()=>sec(ks.find(k=>k.id===s.value),topics);
+ box.replaceChildren(el('div',{class:'seg',role:'group','aria-label':'Ders seç'},DERS.map(d=>el('button',{class:d===dersSec?'p':'','aria-pressed':String(d===dersSec),on:()=>{dersSec=d;draw()}},d))),
+ el('h2',{},'Şu anki konu'),el('div',{class:'c now'},el('div',{class:'r'},el('div',{class:'g'},el('div',{class:'m s'},now.unite),el('h3',{style:'font-size:21px'},now.baslik),el('div',{class:'s'},now.ozet)),btn('Konuyu aç',()=>topic(now),'p')),el('div',{style:'margin-top:16px'},el('label',{for:'ks',class:'s'},'Okulda başka konuya mı geçtiniz? Buradan değiştir:'),s)),
+ el('h2',{},'Gelecek konular'),...(gel.length?unite(gel).flat(3):[el('div',{class:'a ok'},'Bu derste son konudasın.')]),
+ ...(gec.length?[el('details',{},el('summary',{},`Geçmiş konular (${gec.length})`),unite(gec))]:[]))};
+ inp.oninput=draw;draw();show('topics',el('h1',{},'Konular'),el('p',{class:'m'},'Her konunun içinde konu anlatımı ve soru çözümü var.'),el('label',{for:'ara',style:'display:block;margin-bottom:6px;font-weight:600'},'Konu ara'),inp,box)}
+// "Terim: açıklama" biçimindeki satırlarda terim kalın yazılır.
+const line=t=>{const m=t.match(/^([^:.?!]{1,45}):(\s.+)$/);return el('p',{},m?[el('b',{},m[1]+':'),m[2]]:t)};
+const blok=p=>{const[b,m]=p.split(/\|(.*)/s);return el('div',{class:'c blok'},el('h3',{},b),m.split('\n').map(line))};
+function topic(k,sekme='anlat'){dersSec=k.ders;const t=test(k.testId),st=topicState(k,lastAnswers()),ks=S.konular.filter(x=>x.ders===k.ders),sonraki=ks[k.sira+1];
+ const tab=(id,ad)=>el('button',{class:sekme===id?'p':'','aria-pressed':String(sekme===id),on:()=>topic(k,id)},ad);
+ const bas=[el('div',{class:'m'},`${k.ders} · ${k.unite}`),el('h1',{},k.baslik),el('div',{class:'seg'},tab('anlat','Konu anlatımı'),tab('soru',`Soru çözümü (${t.sorular.length})`),el('span',{class:'g',style:'min-width:0'}),k.simdi?el('span',{class:'t ok',style:'align-self:center'},'Şu anki konun'):btn('Okulda bu konudayız',()=>sec(k,()=>topic(S.konular.find(x=>x.id===k.id),sekme))))];
+ const alt=el('div',{class:'r',style:'margin-top:20px'},btn('Konulara dön',topics),el('span',{class:'g'}),sekme==='anlat'?btn('Anladım, soruları çöz',()=>start(t),'p'):sonraki?btn('Sonraki konu: '+sonraki.baslik,()=>topic(sonraki)):null);
+ if(sekme==='soru'){const dn=S.attempts.findLast(a=>a.testId===t.id&&a.finishedAt),op=S.attempts.findLast(a=>a.testId===t.id&&!a.finishedAt);show('topics',bas,el('div',{class:'c r'},el('div',{class:'g'},el('h3',{},`${t.sorular.length} soru`),el('div',{class:'m s'},dn?`Son sonuç: ${score(dn)}`:'Her cevaptan sonra doğrusunu ve açıklamasını görürsün.')),btn('Yazdır',()=>yazdir(k.baslik,`${k.ders}. ${t.sorular.length} soru.`,t.sorular)),dn?btn('Sonuca bak',()=>result(dn)):null,btn(op?'Devam et':dn?'Yeniden çöz':'Başla',()=>start(t),'p')),st.n&&!st.bitti?el('div',{class:'a warn'},'Bu konuyu tamamlamak için soruların en az dörtte üçünü doğru yap.'):null,alt);return}
+ const box=el('div',{class:'c blok'},el('h3',{},'Birlikte çözelim'),el('p',{},k.ornek)),b=btn('Çözümü göster',()=>{b.remove();box.append(el('div',{class:'a ok',style:'margin:10px 0 0'},k.cozum))});box.append(b);
+ show('topics',bas,el('div',{class:'kisa'},k.ozet),k.sekil?el('div',{class:'c'},fig(k.sekil)):null,k.anlatim.map(blok),box,el('div',{class:'a warn'},el('b',{},'Dikkat: '),k.dikkat),
+ k.kaynak.length?el('div',{class:'c blok'},el('h3',{},'Daha fazlası (internet gerekir)'),k.kaynak.map(x=>el('a',{class:'kay',href:x.url,target:'_blank',rel:'noopener noreferrer'},x.ad))):null,alt)}
+
+/* ---------- Kâğıt ve PDF ---------- */
+// pdf.js de hazır denemelerin PDF'lerini bu işlevle üretir.
+function kagit(ad,alt,sorular){const H='ABCDE',gr=DERS.map(d=>[d,sorular.filter(q=>q.ders===d)]).filter(x=>x[1].length),sira=gr.flatMap(x=>x[1]),no=q=>sira.indexOf(q)+1+'.',bas=(f)=>gr.map(([d,l])=>[el('h2',{},d),l.map(f)]);
+ $('#kagit').replaceChildren(el('div',{},el('h1',{},ad),el('div',{},alt),el('div',{class:'bilgi'},el('span',{},'Ad soyad:'),el('span',{},'Tarih:'),el('span',{},'Doğru:'),el('span',{},'Yanlış:'),el('span',{},'Boş:'))),
+ el('div',{class:'iki'},bas(q=>el('div',{class:'sor'},q.metin?el('div',{class:'pass'},q.metin):null,q.sekil?fig(q.sekil):null,el('div',{},el('b',{class:'sn'},no(q)),el('b',{},q.soru.replace(/π = 3/g,'π\u00a0=\u00a03'))),el('ol',{},q.secenekler.map(s=>el('li',{},s)))))),
+ el('div',{class:'anahtar'},el('h1',{},'Cevap anahtarı'),el('div',{},ad+'. Önce soruları çöz, sonra bu bölüme bak.'),el('div',{class:'kut'},sira.map(q=>el('span',{},no(q)+' ',el('b',{},H[q.dogru])))),el('div',{class:'iki'},bas(q=>el('div',{class:'acik'},el('b',{},`${no(q)} ${H[q.dogru]}) ${q.secenekler[q.dogru]}`),el("div",{},q.aciklama))))))}
+function yazdir(ad,alt,sorular){kagit(ad,alt,sorular);const t=document.title;document.title=ad;addEventListener('afterprint',()=>document.title=t,{once:true});print()}
+
+/* ---------- Testler ---------- */
+async function tests(){if(!await load())return;const card=t=>{const ck=t.tur==='cikmis',as=S.attempts.filter(a=>a.testId===t.id),op=as.findLast(a=>!a.finishedAt),dn=as.findLast(a=>a.finishedAt);
+ return el('div',{class:'c r'},el('div',{class:'g'},el('h3',{},t.baslik),el('div',{class:'m s'},dn?`Son sonuç: ${score(dn)}`:t.aciklama),ck?el('div',{class:'s'},`${t.sorular.filter(islendi).length} sorusu işlediğin konulardan.`):null,t.tur==='deneme'&&!dn&&!hazir(t)?el('div',{class:'s'},'İçinde henüz işlemediğin konular var.'):null),t.tur==='deneme'?el('a',{class:'dug',href:'/pdf/'+t.id+'.pdf',download:`Cozgu-${t.id}.pdf`,'aria-label':t.baslik+' PDF indir'},'PDF indir'):ck?kitap(t):null,dn?btn('Sonuca bak',()=>result(dn)):null,btn(op?'Devam et':dn?'Yeniden çöz':'Başla',()=>start(t),dn&&!op?'':'p'))};
+ const by=x=>S.testler.filter(t=>t.tur===x).map(card);
+ show('tests',el('h1',{},'Testler'),el('p',{class:'m'},'Her cevabın otomatik kaydedilir.'),el('h2',{},'Denemeler'),el('p',{class:'m s'},'Burada çözebilir ya da PDF indirip kâğıtta çözebilirsin. Cevap anahtarı PDF’in sonundadır.'),by('deneme'),el('h2',{},'Çıkmış sınavlar (MEB)'),el('p',{class:'m s'},'7. sınıflar için yapılan gerçek bursluluk sınavları. Sorular MEB’in resmî kitapçığında, cevap kâğıdın burada. Puanını uygulama hesaplar.'),by('cikmis'),el('p',{class:'s'},el('a',{class:'kay',href:'https://cdn.eba.gov.tr/yardimcikaynaklar/2026/04/bursluluk/7_sinifA_26.pdf',target:'_blank',rel:'noopener noreferrer'},'2026 Bursluluk Sınavı kitapçığı (cevap kâğıdı henüz yok, puanını kendin hesapla)')),el('h2',{},'Kendi denemeni oluştur'),examMaker(),el('h2',{},'Yazılı provası'),by('prova'),el('details',{},el('summary',{},'Çıkmış ortak yazılılar (MEB)'),el('div',{class:'c'},el('p',{class:'m s'},'Resmî soru ve cevaplar. İnternet gerekir. Eski yılların konuları bu yıldan farklı olabilir.'),YAZILI.map(([ad,url])=>el('a',{class:'kay',href:url,target:'_blank',rel:'noopener noreferrer'},ad)))),el('h2',{},'LGS hazırlığı'),by('lgs'),el('h2',{},'Seviye belirleme'),by('seviye'))}
+// Denemedeki bütün konular işlendiyse öğrenci denemeye hazırdır.
+const hazir=t=>t.sorular.every(q=>S.konular.find(k=>k.ders===q.ders&&k.baslik===q.konu)?.islendi);
+// Deneme: önce hiç görülmemiş, sonra en eski görülen sorulardan, seçilen derslere eşit dağıtılır.
+function examMaker(){const chk=DERS.map(d=>{const c=el('input',{type:'checkbox',value:d});c.checked=true;return c}),sel=el('select',{id:'ds'},[10,20,40].map(n=>el('option',{value:n,selected:n===20},`${n} soru · ${n*1.5} dakika`))),kap=el('select',{id:'kp'},el('option',{value:'islenen'},'Şu ana kadar işlediğim konular'),el('option',{value:'hepsi'},'Bütün yılın konuları')),msg=el('div',{class:'s',role:'status',style:'color:var(--no)'});
+ return el('div',{class:'c'},el('p',{class:'m'},'Dersleri, konuları ve uzunluğu sen seç. Önce hiç görmediğin sorular gelir.'),el('div',{class:'r',style:'gap:4px 22px'},chk.map(c=>el('label',{class:'k'},c,c.value))),el('div',{class:'r',style:'margin-top:12px'},el('label',{for:'kp'},'Konular'),kap,el('label',{for:'ds'},'Uzunluk'),sel,msg,el('span',{class:'g'}),btn('PDF olarak kaydet',()=>{const l=hazirla();if(l)yazdir('Çözgü denemesi',`${l.length} soru, ${Math.round(l.length*1.5)} dakika.`,l.map(i=>Q[i]))}),btn('Denemeyi başlat',()=>{const l=hazirla();if(l)resume(fresh('deneme',{qids:l,sure:Math.round(l.length*1.5)}))},'p')),el('p',{class:'m s',style:'margin:12px 0 0'},'PDF için açılan pencerede yazıcı olarak “PDF olarak kaydet”i seç.'));
+ function hazirla(){const ds=chk.filter(c=>c.checked).map(c=>c.value);msg.textContent='';if(!ds.length){msg.textContent='En az bir ders seç.';return}const N=+sel.value,seen={};S.attempts.forEach((a,i)=>Object.keys(a.answers).forEach(x=>seen[x]=i+1));
+ const pool=ds.map(d=>S.konular.filter(k=>k.ders===d&&(k.islendi||kap.value==='hepsi')).flatMap(k=>test(k.testId).sorular).map(q=>({q,s:(seen[q.id]||0)+Math.random()*.9})).sort((a,b)=>a.s-b.s).map(x=>x.q.id)),out=ds.map(()=>[]);
+ for(let n=0,i=0;n<N&&pool.some(p=>p.length);i=(i+1)%ds.length)if(pool[i].length){out[i].push(pool[i].shift());n++}
+ return out.flat()}}
+function fresh(testId,extra){const d=new Date();return{id:d.toISOString().replace(/[:.]/g,'-')+'-'+testId.slice(0,40),testId,startedAt:d.toISOString(),finishedAt:null,answers:{},...extra}}
+function start(t){const op=S.attempts.findLast(a=>a.testId===t.id&&!a.finishedAt);resume(op||fresh(t.id,{qids:t.sorular.map(q=>q.id)}))}
+function repeat(ids){resume(fresh('tekrar',{qids:ids.slice(0,10)}))}
+function resume(a){cur=a;T=qs(a);if(test(a.testId)?.tur==='cikmis')return optik();const i=T.findIndex(q=>!cur.answers[q.id]);if(i<0&&isOpen(a))return grade();pos=i<0?T.length-1:i;quest()}
+
+// Çıkmış sınav: sorular MEB'in resmî PDF'indedir, burada yalnızca cevap kâğıdı vardır.
+const islendi=q=>q.k&&S.konular.find(k=>k.id===q.k).islendi;
+function optik(){const t=test(cur.testId),n=el('b',{}),clock=el('span',{class:'t'}),say=()=>n.textContent=`${Object.keys(cur.answers).length} / ${T.length} işaretlendi`;t0=Date.now();
+ const row=q=>{const boya=()=>bs.forEach((b,c)=>{const x=cur.answers[q.id]?.c===c;b.setAttribute('aria-pressed',String(x));b.classList.toggle('p',x)}),bs=[...'ABCD'].map((h,c)=>el('button',{class:'bal','aria-label':`${q.ders} ${q.no}. soru, ${h}`,on:()=>{const o=cur.answers[q.id],d=Date.now()-t0;t0=Date.now();if(o?.c===c)delete cur.answers[q.id];else cur.answers[q.id]={c,ms:(o?.ms||0)+d};save(cur);boya();say()}},h));boya();
+  return el('div',{class:'opt'},el('b',{class:'on'},q.no),bs,islendi(q)?null:el('span',{class:'m s'},q.k?'gelecek konu':'bu yılın konusu değil'))};
+ const son=btn('Bitir ve puanla',()=>{const bos=T.length-Object.keys(cur.answers).length;if(bos&&son.dataset.emin!=='1'){son.dataset.emin='1';son.textContent=`${bos} boş var, yine de bitir`;return}finish()},'p');say();
+ show('',el('div',{class:'r',style:'margin-bottom:14px'},el('h1',{class:'g'},t.baslik),clock,btn('Ara ver',home)),el('div',{class:'c r'},el('div',{class:'g'},el('h3',{},'Önce resmî kitapçığı aç'),el('div',{class:'m s'},'Soruları oradan oku, cevabını aşağıda işaretle. Cevap anahtarı kitapçığın sonundadır, bitirmeden bakma. İnternet gerekir.')),kitap(t)),
+ el('p',{class:'m s'},'“Gelecek konu” yazanları şimdilik boş bırakabilirsin. Diğer işaretli sorular bu yılın konusu değil, onları atlayabilirsin.'),
+ DERS.filter(d=>T.some(q=>q.ders===d)).map(d=>[el('h2',{},d),el('div',{class:'c optik'},T.filter(q=>q.ders===d).map(row))]),el('div',{class:'r'},n,el('span',{class:'g'}),son));
+ const f=()=>{const m=t.sure-Math.floor((Date.now()-new Date(cur.startedAt))/60000);clock.textContent=m>0?`${m} dk kaldı`:'Süre doldu, istersen tamamla'};f();tick=setInterval(f,5000)}
+const kitap=t=>el('a',{class:'dug',href:t.url,target:'_blank',rel:'noopener noreferrer','aria-label':t.baslik+' kitapçığını aç'},'Kitapçığı aç (PDF)');
+function quest(){const q=T[pos],N=T.length,open=q.tip==='acik',an=cur.answers[q.id],full=x=>{const v=cur.answers[x.id];return v&&(x.tip!=='acik'||v.t.trim())},n=T.filter(full).length;t0=Date.now();
+ const spent=()=>{const d=Date.now()-t0;t0=Date.now();return d};let body,ta;
+ const keep=()=>{if(ta&&(ta.value!==(cur.answers[q.id]?.t||''))){cur.answers[q.id]={...cur.answers[q.id],t:ta.value,ms:(cur.answers[q.id]?.ms||0)+spent()};save(cur)}};
+ if(open){ta=el('textarea',{class:q.puan>20?'big':'','aria-label':'Cevabın',placeholder:'Cevabını buraya yaz'});ta.value=an?.t||'';let w;ta.oninput=()=>{clearTimeout(w);w=setTimeout(keep,1200)};ta.onblur=keep;body=[ta]}
+ else{const study=cur.testId==='tekrar'||test(cur.testId)?.tur==='konu',lock=study&&an;const pick=c=>{if(study&&cur.answers[q.id])return;const o=cur.answers[q.id];cur.answers[q.id]={c,ms:(o?.ms||0)+spent()};save(cur);const y=scrollY;quest();scrollTo(0,y)};
+ const opt=(c,h,s)=>el('button',{disabled:!!lock,class:'o'+(lock?(c===q.dogru?' dogru':an.c===c?' yanlis':''):an?.c===c?' s1':''),'aria-pressed':String(an?.c===c),on:()=>pick(c)},el('b',{},h),s);body=[...q.secenekler.map((s,i)=>opt(i,'ABCDE'[i],s)),opt(-1,'?','Bilmiyorum')];
+ const k=study&&S.konular.find(k=>k.baslik===q.konu);if(lock)body.push(el('div',{class:'a '+(an.c===q.dogru?'ok':'no'),role:'status',style:'margin:14px 0 0'},el('b',{},an.c===q.dogru?'Doğru! ':'Doğrusu: '+q.secenekler[q.dogru]+'. '),q.aciklama));else if(k){const h=btn('İpucu',()=>h.replaceWith(el('div',{class:'a warn',style:'margin:0'},k.dikkat)));body.push(h)}}
+ const go=p=>{keep();pos=p;quest()},end=async()=>{keep();const miss=T.findIndex(x=>!full(x));if(open){for(const x of T)cur.answers[x.id]??={t:'',ms:0};if(miss>=0&&!confirm('Boş bıraktığın soru var. Yine de bitirmek istiyor musun?'))return;await save(cur);grade()}else if(miss>=0)go(miss);else finish()};
+ const clock=el('span',{class:'t'}),sure=cur.sure||test(cur.testId)?.sure;
+ show('',el('div',{class:'r'},el('span',{class:'g'},el('b',{},q.ders),` · Soru ${pos+1} / ${N}`,q.puan?` · ${q.puan} puan`:''),sure?clock:null,btn('Ara ver',async()=>{keep();home()})),el('div',{class:'bar',style:'margin:12px 0 20px'},el('i',{w:n/N*100})),
+ el('div',{class:'c'},q.metin?el('div',{class:'pass'},q.metin):null,q.sekil?fig(q.sekil):null,el('div',{class:'q'},q.soru),body),
+ el('div',{class:'r'},el('button',{disabled:pos===0,on:()=>go(pos-1)},'Önceki'),el('span',{class:'g'}),pos===N-1?(open||n===N?btn('Bitir',end,'p'):n===N-1&&!an?el('button',{class:'p',disabled:true},'Bitir'):btn('Boş soruya git',end,'p')):el('button',{class:'p',disabled:!open&&!an,on:()=>go(pos+1)},'Sonraki')));
+ if(sure){const f=()=>{const m=sure-Math.floor((Date.now()-new Date(cur.startedAt))/60000);clock.textContent=m>0?`${m} dk kaldı`:'Süre doldu, istersen tamamla';clock.className='t'+(m<=5?' mid':'')};f();tick=setInterval(f,5000)}}
+async function finish(){cur.finishedAt=new Date().toISOString();if(!await save(cur)){cur.finishedAt=null;return}result(cur)}
+
+// Açık uçlu sorularda öğrenci cevabını ölçütlerle kendisi puanlar.
+function grade(){show('',el('h1',{},'Cevaplarını değerlendir'),el('p',{class:'m'},'Örnek cevapla karşılaştır. Yapabildiğin maddeleri dürüstçe işaretle, eksik olanlar neye çalışacağını gösterir.'),
+ T.map((q,i)=>{const an=cur.answers[q.id];an.o??=[];const p=o=>+o.match(/\((\d+)\)$/)[1];
+ return el('div',{class:'c'},el('div',{class:'m s'},`${i+1}. soru · ${q.konu} · ${q.puan} puan`),el('div',{class:'q',style:'font-size:18px;margin:6px 0 12px'},q.soru),el('div',{class:'a',style:'background:var(--bg)'},el('b',{},'Senin cevabın: '),an.t||'Boş bıraktın.'),el('div',{class:'a ok'},el('b',{},'Örnek cevap: '),q.ornek),
+ q.olcut.map((o,j)=>{const c=el('input',{type:'checkbox',disabled:!an.t.trim()});c.checked=an.o.includes(j);c.onchange=()=>{an.o=an.o.filter(x=>x!==j);if(c.checked)an.o.push(j);an.p=an.o.reduce((n,x)=>n+p(q.olcut[x]),0);save(cur)};return el('label',{class:'k'},c,o)}))}),
+ el('div',{class:'r'},el('span',{class:'g'}),btn('Puanımı göster',finish,'p')))}
+
+/* ---------- Sonuç ve rapor ---------- */
+function result(a){const q0=qs(a),open=isOpen(a),bad=q0.filter(q=>open?(a.answers[q.id]?.p||0)<q.puan:!good(q,a)),by=new Map;
+ for(const q of q0){const k=open?q.konu:q.ders,x=by.get(k)||{d:0,n:0};x.n+=open?q.puan:1;x.d+=open?a.answers[q.id]?.p||0:+good(q,a);by.set(k,x)}
+ const k=S.konular.find(k=>k.testId===a.testId);
+ show('',el('h1',{},title(a)+' sonucu'),el('p',{class:'m'},`${day(a.finishedAt)} · ${Math.max(1,minutes([a]))} dakika`),
+ el('div',{class:'c r'},el('div',{class:'g'},el('div',{class:'score'},score(a)),open?el('span',{class:'m'},'Puanı öğrenci kendisi verdi.'):null,q0[0].tip==='cikmis'?el('span',{class:'m'},`İşlediğin konularda: ${q0.filter(q=>islendi(q)&&good(q,a)).length} / ${q0.filter(islendi).length} doğru`):null),test(a.testId)?.url?kitap(test(a.testId)):null,copyBtn(a),btn(S.takip?'Rapora dön':'Ana sayfa',S.takip?report:home,'p')),
+ by.size>1?[el('h2',{},open?'Sorular':'Dersler'),el('div',{class:'c'},[...by].map(([n,v])=>el('div',{style:'margin:8px 0 14px'},el('div',{class:'r'},el('span',{class:'g'},n),el('b',{},`${v.d} / ${v.n}`)),el('div',{class:'bar'},el('i',{w:v.d/v.n*100})))))]:null,
+ open?[el('h2',{},'Yazdıkların'),q0.map(q=>el('div',{class:'c'},el('div',{class:'m s'},`${q.konu} · ${a.answers[q.id]?.p||0} / ${q.puan} puan`),el('div',{class:'q',style:'font-size:18px;margin:6px 0 12px'},q.soru),el('div',{class:'a',style:'background:var(--bg)'},a.answers[q.id]?.t||'Boş'),el('div',{class:'a ok'},el('b',{},'Örnek cevap: '),q.ornek)))]
+ :bad.length?[el('h2',{},'Birlikte bakalım'),bad.map(q=>{const c=a.answers[q.id]?.c;return el('div',{class:'c'},el('div',{class:'m s'},`${q.ders} · ${q.konu}`),q.metin?el('div',{class:'pass',style:'margin-top:10px'},q.metin):null,q.sekil?fig(q.sekil):null,el('div',{class:'q',style:'font-size:18px;margin:8px 0 12px'},q.soru),el('div',{class:'a no'},'Senin cevabın: '+(c>=0?q.secenekler[c]:q.tip==='cikmis'?'Boş':'Bilmiyorum')),el('div',{class:'a ok'},'Doğru cevap: '+q.secenekler[q.dogru]),q.aciklama?el('p',{style:'margin:12px 0 0'},q.aciklama):null,q.k&&!S.takip?el('div',{style:'margin-top:12px'},btn('Konuyu aç',()=>topic(S.konular.find(k=>k.id===q.k)))):null)}),k&&!S.takip?btn('Konuyu yeniden oku',()=>topic(k)):null]:el('div',{class:'a ok'},'Hepsi doğru!'))}
+function copyBtn(a){const b=btn('Özeti kopyala',async()=>{const t=[`${title(a)} (${day(a.finishedAt)}): ${score(a)}`,...qs(a).filter(q=>q.tip==='acik'||!good(q,a)).map(q=>{const x=a.answers[q.id]||{};return q.tip==='acik'?`- ${q.konu}: ${x.p||0} / ${q.puan}\n  ${x.t||'Boş'}`:`- ${q.ders}, ${q.konu}: ${q.soru} | Cevabı: ${x.c>=0?q.secenekler[x.c]:'Bilmiyorum'} | Doğrusu: ${q.secenekler[q.dogru]}`})].join('\n');await navigator.clipboard.writeText(t);b.textContent='Kopyalandı'});return b}
+// Takip ekranı: ödev verme
+function giveOdev(){const sel=el('select',{id:'ok'},el('optgroup',{label:'Testler'},S.testler.filter(t=>t.tur!=='konu').map(t=>el('option',{value:t.id},t.baslik))),DERS.map(d=>el('optgroup',{label:d},S.konular.filter(k=>k.ders===d).map(k=>el('option',{value:k.testId},k.baslik))))),son=el('input',{type:'date',id:'os'}),not=el('input',{type:'text',id:'on',placeholder:'İsteğe bağlı'}),lst=S.odev.liste;sel.value=S.konular.find(k=>k.simdi).testId;
+ const put=async l=>{try{await post('/api/odev',{tarih:new Date().toISOString(),liste:l});report()}catch(e){err('Ödev kaydedilemedi: '+e.message)}};
+ return[el('h2',{},'Ödevler'),lst.map((o,i)=>el('div',{class:'c r',style:'padding:13px 18px'},el('div',{class:'g'},el('b',{},test(o.testId)?.baslik||o.testId),el('div',{class:'m s'},[lateTxt(o),o.not].filter(Boolean).join(' · '))),el('span',{class:'t'+(odevDone(o)?' ok':' mid')},odevDone(o)?'Yapıldı':'Bekliyor'),btn('Kaldır',()=>put(lst.filter((_,j)=>j!==i))))),
+ el('div',{class:'c'},el('div',{class:'r'},el('div',{class:'g'},el('label',{for:'ok'},'Konu veya test'),el('br'),sel),el('div',{},el('label',{for:'os'},'Son gün'),el('br'),son)),el('div',{style:'margin:12px 0'},el('label',{for:'on'},'Not'),not),el('div',{class:'r'},btn('Ödev ver',()=>put([...lst,{testId:sel.value,son:son.value,not:not.value.trim(),verildi:new Date().toISOString()}]),'p'),lst.length&&!S.paylasim?btn('Ödev dosyasını indir',()=>download({uygulama:'cozgu',odev:S.odev},'cozgu-odev')):null),el('p',{class:'m s',style:'margin:12px 0 0'},S.paylasim?'Ödev, ortak klasörden öğrencinin Bugün ekranına düşer.':'Ödev dosyasını indirip öğrenciye gönder. O da Paylaşım bölümünden açsın.'))]}
+function download(o,n){const u=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:'application/json'}));el('a',{href:u,download:`${n}-${dkey(Date.now())}.json`}).click()}
+async function report(){if(!await load())return;const L=lastAnswers(),f=done().reverse(),wk=S.attempts.filter(a=>Date.now()-new Date(a.startedAt)<7*864e5),ans=wk.flatMap(a=>qs(a).filter(q=>q.tip!=='acik'&&a.answers[q.id]).map(q=>good(q,a))),stat=(n,t)=>el('div',{class:'c'},el('b',{},n),el('span',{class:'m s'},t)),weak=S.konular.map(k=>({k,t:topicState(k,L)})).filter(x=>x.t.n&&!x.t.bitti).sort((a,b)=>a.t.d/a.t.n-b.t.d/b.t.n).slice(0,3);
+ show('rep',el('h1',{},S.takip?'Öğrenci raporu':'Rapor'),el('p',{class:'m'},'Son 7 gün'),el('div',{class:'stats'},stat(minutes(wk)+' dk','çalışma süresi'),stat(ans.length,'cevaplanan soru'),stat(ans.length?'%'+Math.round(ans.filter(Boolean).length/ans.length*100):'–','doğru oranı')),
+ S.takip?giveOdev():null,el('h2',{},'Dersler'),el('div',{class:'c'},DERS.map(d=>{const v=Object.keys(L).filter(i=>Q[i]?.ders===d),g=v.filter(i=>L[i]).length;return el('div',{style:'margin:6px 0 12px'},el('div',{class:'r'},el('span',{class:'g'},d),el('b',{},v.length?`%${Math.round(g/v.length*100)}`:'–'),el('span',{class:'m s'},`${v.length} soru`)),el('div',{class:'bar'},el('i',{w:v.length?g/v.length*100:0})))})),
+ weak.length?[el('h2',{},'Önce bunlara çalışılmalı'),weak.map(x=>el('div',{class:'c r',style:'padding:13px 18px'},el('div',{class:'g'},el('b',{},x.k.baslik),el('div',{class:'m s'},x.k.ders)),chip(x.t),S.takip?null:btn('Çalış',()=>topic(x.k))))]:null,
+ el('h2',{},'Konu durumu'),el('p',{class:'m s'},'İşlenen konular. Gelecek konular sırası gelince eklenir.'),el('div',{class:'c'},el('table',{},el('tr',{},el('th',{},'Ders'),el('th',{},'Konu'),el('th',{},'Durum')),S.konular.filter(k=>k.islendi||topicState(k,L).n).map(k=>el('tr',{},el('td',{class:'m s'},k.ders),el('td',{},k.baslik,k.simdi?el('span',{class:'t',style:'margin-left:8px'},'Şu anki konu'):null),el('td',{},chip(topicState(k,L))))))),
+ el('h2',{},'Çözülen testler'),f.length?f.map(a=>el('div',{class:'c r',style:'padding:13px 18px'},el('div',{class:'g'},el('b',{},title(a)),el('div',{class:'m s'},`${day(a.finishedAt)} · ${Math.max(1,minutes([a]))} dk · ${score(a)}`)),btn('Ayrıntı',()=>result(a)))):el('div',{class:'c'},'Henüz biten test yok. İlk test bitince burada görünür.'))}
+
+/* ---------- Paylaşım ---------- */
+async function sharing(){if(!await load())return;const inp=el('input',{type:'text',id:'kl',placeholder:'C:\\Users\\...\\OneDrive\\Cozgu'}),msg=el('div',{class:'a',hidden:true,role:'status'});inp.value=S.paylasim||'';
+ const say=(t,ok)=>{msg.textContent=t;msg.className='a '+(ok?'ok':'no');msg.hidden=false};
+ const kaydet=btn('Klasörü kaydet',async()=>{try{const r=await post('/api/ayar',{paylasim:inp.value.trim().replace(/^"|"$/g,'')});say(r.paylasimHata||'Kaydedildi.',!r.paylasimHata)}catch(e){say(e.message,false)}},'p');
+ const file=el('input',{type:'file',accept:'.json',id:'df'});file.onchange=async()=>{try{const d=JSON.parse(await file.files[0].text());if(d.uygulama!=='cozgu')throw 0;if(d.odev&&!S.takip){await post('/api/odev',d.odev);say('Ödevlerin eklendi. Bugün sayfasında görebilirsin.',true);return}for(const a of d.kayitlar)await post('/api/attempt',a);if(S.takip&&d.secim)await post('/api/secim',d.secim);say(`${d.kayitlar.length} kayıt yüklendi. Rapora bakabilirsin.`,true)}catch{say('Bu dosya bir Çözgü kayıt dosyası değil.',false)}};
+ show('share',el('h1',{},S.takip?'Kayıtları al':'Paylaşım'),el('p',{class:'m'},S.takip?'Öğrencinin kayıtlarını iki yoldan alabilirsin.':'Çözdüğün testler, cevapların ve çalışma süren sana destek olan kişiyle buradan paylaşılır.'),msg,
+ el('div',{class:'c'},el('h3',{},'Dosyayla'),S.takip?[el('p',{},el('label',{for:'df'},'Öğrencinin gönderdiği kayıt dosyasını seç.')),file]:[el('p',{},'Kayıt dosyası İndirilenler klasörüne iner. Onu mesajla gönderebilirsin.'),btn('Kayıt dosyasını indir',()=>download({uygulama:'cozgu',kayitlar:S.attempts,secim:S.secim},'cozgu-kayit')),el('p',{style:'margin:18px 0 6px'},el('label',{for:'df'},'Sana ödev dosyası geldiyse buradan aç.')),file]),
+ el('div',{class:'c'},el('h3',{},'Ortak klasörle, kendiliğinden'),el('p',{},el('label',{for:'kl'},'OneDrive gibi iki bilgisayarda da görünen bir klasörün adresini yaz. '+(S.takip?'Kayıtlar buradan okunur.':'Her cevap buraya da kopyalanır.'))),inp,el('div',{style:'margin-top:12px'},kaydet)),
+ el('p',{class:'m s',style:'overflow-wrap:anywhere'},'Kayıtların bu bilgisayardaki yeri: '+S.dir))}
+
+(async()=>{if(!await load())return;const tabs=S.takip?[['rep','Rapor',report],['share','Kayıtları al',sharing]]:[['home','Bugün',home],['topics','Konular',topics],['tests','Testler',tests],['rep','Rapor',report],['share','Paylaşım',sharing]];
+ if(S.takip){$('#slogan').textContent='takip ekranı';document.title='Çözgü Takip'}
+ for(const[t,n,f]of tabs)$('#nav').append(el('button',{'data-t':t,on:f},n));setInterval(()=>fetch('/api/ping').catch(()=>{}),20000);tabs[0][2]()})();
+</script></body></html>

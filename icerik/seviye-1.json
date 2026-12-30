@@ -1,0 +1,514 @@
+{
+ "id": "seviye-1",
+ "baslik": "Seviye Testi",
+ "aciklama": "Beş dersten 36 soru. Not için değil, nereden başlayacağımızı bulmak için. İstediğin zaman ara verebilirsin.",
+ "sorular": [
+  {
+   "id": "mat1",
+   "ders": "Matematik",
+   "konu": "İşlem önceliği",
+   "soru": "24 − 4 × 3 + 2 işleminin sonucu kaçtır?",
+   "secenekler": [
+    "62",
+    "10",
+    "14",
+    "100"
+   ],
+   "dogru": 2,
+   "aciklama": "Önce çarpma yapılır: 4 × 3 = 12. Sonra soldan sağa: 24 − 12 + 2 = 14."
+  },
+  {
+   "id": "mat2",
+   "ders": "Matematik",
+   "konu": "Üslü ifadeler",
+   "soru": "2³ + 5² işleminin sonucu kaçtır?",
+   "secenekler": [
+    "16",
+    "33",
+    "31",
+    "49"
+   ],
+   "dogru": 1,
+   "aciklama": "2³ = 2 × 2 × 2 = 8 ve 5² = 5 × 5 = 25. Toplam 33."
+  },
+  {
+   "id": "mat3",
+   "ders": "Matematik",
+   "konu": "Bölünebilme",
+   "soru": "Aşağıdaki sayılardan hangisi hem 3’e hem 5’e kalansız bölünür?",
+   "secenekler": [
+    "125",
+    "130",
+    "153",
+    "135"
+   ],
+   "dogru": 3,
+   "aciklama": "Son basamak 0 veya 5 olmalı, rakamların toplamı da 3’ün katı olmalı. 135 için 1 + 3 + 5 = 9."
+  },
+  {
+   "id": "mat4",
+   "ders": "Matematik",
+   "konu": "Kesirlerde karşılaştırma",
+   "soru": "Aşağıdaki kesirlerden hangisi en büyüktür?",
+   "secenekler": [
+    "3/4",
+    "2/3",
+    "5/8",
+    "7/12"
+   ],
+   "dogru": 0,
+   "aciklama": "Paydaları 24 yapalım: 18/24, 16/24, 15/24, 14/24. En büyüğü 18/24, yani 3/4."
+  },
+  {
+   "id": "mat5",
+   "ders": "Matematik",
+   "konu": "Kesirlerle toplama",
+   "soru": "1/2 + 1/3 işleminin sonucu kaçtır?",
+   "secenekler": [
+    "2/5",
+    "1/5",
+    "2/6",
+    "5/6"
+   ],
+   "dogru": 3,
+   "aciklama": "Paydalar 6’da eşitlenir: 3/6 + 2/6 = 5/6. Paydalar toplanmaz."
+  },
+  {
+   "id": "mat6",
+   "ders": "Matematik",
+   "konu": "Kesir problemleri",
+   "soru": "40 sayfalık bir kitabın 3/5’ini okuyan Deniz’in geriye kaç sayfası kalmıştır?",
+   "secenekler": [
+    "24",
+    "16",
+    "8",
+    "25"
+   ],
+   "dogru": 1,
+   "aciklama": "40 ÷ 5 = 8, 8 × 3 = 24 sayfa okunmuş. Kalan 40 − 24 = 16."
+  },
+  {
+   "id": "mat7",
+   "ders": "Matematik",
+   "konu": "Ondalık gösterim",
+   "soru": "3,5 + 0,75 işleminin sonucu kaçtır?",
+   "secenekler": [
+    "4,25",
+    "1,10",
+    "3,80",
+    "11,0"
+   ],
+   "dogru": 0,
+   "aciklama": "Virgüller alt alta getirilir: 3,50 + 0,75 = 4,25."
+  },
+  {
+   "id": "mat8",
+   "ders": "Matematik",
+   "konu": "Yüzdeler",
+   "soru": "80 TL’lik bir kitaba %25 indirim yapılıyor. Kitabın indirimli fiyatı kaç TL olur?",
+   "secenekler": [
+    "55",
+    "20",
+    "60",
+    "100"
+   ],
+   "dogru": 2,
+   "aciklama": "80’in %25’i 20’dir. 80 − 20 = 60 TL. 20 TL yalnızca indirim miktarıdır."
+  },
+  {
+   "id": "mat9",
+   "ders": "Matematik",
+   "konu": "Oran",
+   "soru": "Bir sınıfta 12 kız, 18 erkek öğrenci vardır. Kızların sayısının erkeklerin sayısına oranı kaçtır?",
+   "secenekler": [
+    "3/2",
+    "2/5",
+    "3/5",
+    "2/3"
+   ],
+   "dogru": 3,
+   "aciklama": "12/18 kesri 6 ile sadeleşir: 2/3."
+  },
+  {
+   "id": "mat10",
+   "ders": "Matematik",
+   "konu": "Çevre ve alan",
+   "soru": "Çevresi 26 cm, uzun kenarı 8 cm olan dikdörtgenin alanı kaç cm²’dir?",
+   "secenekler": [
+    "144",
+    "40",
+    "104",
+    "208"
+   ],
+   "dogru": 1,
+   "aciklama": "İki kenarın toplamı 26 ÷ 2 = 13 cm. Kısa kenar 13 − 8 = 5 cm. Alan 8 × 5 = 40 cm²."
+  },
+  {
+   "id": "mat11",
+   "ders": "Matematik",
+   "konu": "Açılar",
+   "soru": "Ölçüsü 35° olan açının tümleri kaç derecedir?",
+   "secenekler": [
+    "55",
+    "145",
+    "65",
+    "45"
+   ],
+   "dogru": 0,
+   "aciklama": "Tümler iki açının toplamı 90°’dir: 90 − 35 = 55. 145° ise bütünleridir."
+  },
+  {
+   "id": "mat12",
+   "ders": "Matematik",
+   "konu": "Aritmetik ortalama",
+   "soru": "6, 8, 10 ve 12 sayılarının aritmetik ortalaması kaçtır?",
+   "secenekler": [
+    "8",
+    "10",
+    "9",
+    "36"
+   ],
+   "dogru": 2,
+   "aciklama": "Toplam 36, sayı adedi 4: 36 ÷ 4 = 9."
+  },
+  {
+   "id": "tur1",
+   "ders": "Türkçe",
+   "konu": "Paragrafta ana fikir",
+   "soru": "Bu metinde asıl anlatılmak istenen nedir?",
+   "secenekler": [
+    "Kitaplar uyumayı kolaylaştırır.",
+    "Düzenli yapılan bir iş zamanla alışkanlığa dönüşür.",
+    "Herkes her gün on sayfa okumalıdır.",
+    "Kitap okumak ilk başta herkesi sıkar."
+   ],
+   "dogru": 1,
+   "aciklama": "Metin, Elif’in zorlanarak başladığı işin düzenli tekrarla alışkanlığa dönüşmesini anlatıyor.",
+   "metin": "Elif, her akşam yatmadan önce on sayfa kitap okumaya karar verdi. İlk günlerde sıkılıyor, sayfaları sayıyordu. Birkaç hafta sonra ise saatin nasıl geçtiğini fark etmez oldu. Şimdi kitap okumadan uyuyamıyor."
+  },
+  {
+   "id": "tur2",
+   "ders": "Türkçe",
+   "konu": "Paragrafta çıkarım",
+   "soru": "Bu metinden aşağıdakilerden hangisi çıkarılamaz?",
+   "secenekler": [
+    "Elif başlangıçta okurken sıkılmıştır.",
+    "Elif akşamları kitap okumaktadır.",
+    "Elif’in okumaya bakışı değişmiştir.",
+    "Elif en çok macera kitaplarını sevmektedir."
+   ],
+   "dogru": 3,
+   "aciklama": "Metinde Elif’in hangi tür kitap okuduğuna dair bilgi yok.",
+   "metin": "Elif, her akşam yatmadan önce on sayfa kitap okumaya karar verdi. İlk günlerde sıkılıyor, sayfaları sayıyordu. Birkaç hafta sonra ise saatin nasıl geçtiğini fark etmez oldu. Şimdi kitap okumadan uyuyamıyor."
+  },
+  {
+   "id": "tur3",
+   "ders": "Türkçe",
+   "konu": "Sözcükte anlam",
+   "soru": "“Kırmak” sözcüğü hangi cümlede mecaz anlamda kullanılmıştır?",
+   "secenekler": [
+    "Sözleriyle arkadaşının kalbini kırdı.",
+    "Rüzgâr ağacın dalını kırdı.",
+    "Mutfakta bir bardak kırdı.",
+    "Cevizleri taşla kırdı."
+   ],
+   "dogru": 0,
+   "aciklama": "Kalp burada gerçekten parçalanmıyor, üzmek anlatılıyor. Diğerlerinde bir nesne gerçekten kırılıyor."
+  },
+  {
+   "id": "tur4",
+   "ders": "Türkçe",
+   "konu": "Cümlede anlam",
+   "soru": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
+   "secenekler": [
+    "Sınavı kazanmak için çok çalışıyor.",
+    "Erken gelirsen birlikte çıkarız.",
+    "Yağmur yağdığı için maç ertelendi.",
+    "Kardeşi kadar hızlı koşuyor."
+   ],
+   "dogru": 2,
+   "aciklama": "Neden yağmur, sonuç maçın ertelenmesi. “Kazanmak için” ise amaç bildirir."
+  },
+  {
+   "id": "tur5",
+   "ders": "Türkçe",
+   "konu": "Yazım kuralları",
+   "soru": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?",
+   "secenekler": [
+    "Bende seninle geleceğim.",
+    "Bu filmi ben de izledim.",
+    "Herkez bahçeye çıktı.",
+    "Yarın okula gelecekmisin?"
+   ],
+   "dogru": 1,
+   "aciklama": "Doğruları: “Ben de seninle”, “Herkes”, “gelecek misin?”. “Dahi” anlamındaki de ayrı yazılır."
+  },
+  {
+   "id": "tur6",
+   "ders": "Türkçe",
+   "konu": "Noktalama",
+   "soru": "“Pazardan elma ( ) armut ve üzüm aldım ( )” cümlesinde ayraçlara sırasıyla hangileri gelmelidir?",
+   "secenekler": [
+    "(;) (.)",
+    "(.) (!)",
+    "(:) (.)",
+    "(,) (.)"
+   ],
+   "dogru": 3,
+   "aciklama": "Sıralanan sözcükler virgülle ayrılır, tamamlanan cümlenin sonuna nokta konur."
+  },
+  {
+   "id": "fen1",
+   "ders": "Fen Bilimleri",
+   "konu": "Güneş ve Ay tutulması",
+   "soru": "Güneş tutulması sırasında gök cisimlerinin sıralanışı nasıldır?",
+   "secenekler": [
+    "Güneş – Dünya – Ay",
+    "Güneş – Ay – Dünya",
+    "Ay – Güneş – Dünya",
+    "Dünya – Güneş – Ay"
+   ],
+   "dogru": 1,
+   "aciklama": "Güneş tutulmasında Ay araya girer ve gölgesi Dünya’ya düşer."
+  },
+  {
+   "id": "fen2",
+   "ders": "Fen Bilimleri",
+   "konu": "Bileşke kuvvet",
+   "soru": "Bir cisme aynı yönde 10 N ve 6 N büyüklüğünde iki kuvvet uygulanıyor. Bileşke kuvvet kaç N’dur?",
+   "secenekler": [
+    "16",
+    "4",
+    "60",
+    "10"
+   ],
+   "dogru": 0,
+   "aciklama": "Aynı yöndeki kuvvetler toplanır: 10 + 6 = 16 N. Zıt yönde olsalardı çıkarılırdı."
+  },
+  {
+   "id": "fen3",
+   "ders": "Fen Bilimleri",
+   "konu": "Sabit süratli hareket",
+   "soru": "Sabit süratle koşan bir öğrenci 120 metreyi 20 saniyede alıyor. Sürati kaç m/s’dir?",
+   "secenekler": [
+    "100",
+    "140",
+    "6",
+    "2400"
+   ],
+   "dogru": 2,
+   "aciklama": "Sürat = alınan yol ÷ geçen zaman = 120 ÷ 20 = 6 m/s."
+  },
+  {
+   "id": "fen4",
+   "ders": "Fen Bilimleri",
+   "konu": "Maddenin tanecikli yapısı",
+   "soru": "Ağzı kapalı, eşit hacimdeki şırıngalardan hangisinin pistonu en kolay itilir?",
+   "secenekler": [
+    "İçi su dolu olan",
+    "İçi kum dolu olan",
+    "İçi buz dolu olan",
+    "İçi hava dolu olan"
+   ],
+   "dogru": 3,
+   "aciklama": "Gaz tanecikleri arasında çok boşluk vardır, bu yüzden gazlar kolayca sıkıştırılır."
+  },
+  {
+   "id": "fen5",
+   "ders": "Fen Bilimleri",
+   "konu": "Yoğunluk",
+   "soru": "Kütlesi 60 g, hacmi 20 cm³ olan bir maddenin yoğunluğu kaç g/cm³’tür?",
+   "secenekler": [
+    "3",
+    "40",
+    "80",
+    "1200"
+   ],
+   "dogru": 0,
+   "aciklama": "Yoğunluk = kütle ÷ hacim = 60 ÷ 20 = 3 g/cm³."
+  },
+  {
+   "id": "fen6",
+   "ders": "Fen Bilimleri",
+   "konu": "Sindirim sistemi",
+   "soru": "Sindirilmiş besinlerin büyük bölümü hangi organda kana geçer?",
+   "secenekler": [
+    "Mide",
+    "İnce bağırsak",
+    "Yemek borusu",
+    "Yutak"
+   ],
+   "dogru": 1,
+   "aciklama": "Besinler ince bağırsağın iç yüzeyindeki çıkıntılardan (villus) kana emilir."
+  },
+  {
+   "id": "sos1",
+   "ders": "Sosyal Bilgiler",
+   "konu": "Yön bulma",
+   "soru": "Yüzünü Güneş’in doğduğu yöne dönen bir kişinin sol tarafı hangi yönü gösterir?",
+   "secenekler": [
+    "Güney",
+    "Batı",
+    "Kuzey",
+    "Doğu"
+   ],
+   "dogru": 2,
+   "aciklama": "Ön doğu, arka batı, sol kuzey, sağ güney olur."
+  },
+  {
+   "id": "sos2",
+   "ders": "Sosyal Bilgiler",
+   "konu": "Paraleller ve meridyenler",
+   "soru": "Dünya’yı Kuzey ve Güney Yarım Küre olarak ikiye ayıran hayali çizgi hangisidir?",
+   "secenekler": [
+    "Başlangıç meridyeni",
+    "Yengeç Dönencesi",
+    "Kutup dairesi",
+    "Ekvator"
+   ],
+   "dogru": 3,
+   "aciklama": "Ekvator, 0 derece paralelidir ve Dünya’yı iki yarım küreye ayırır."
+  },
+  {
+   "id": "sos3",
+   "ders": "Sosyal Bilgiler",
+   "konu": "İklim",
+   "soru": "Yazların sıcak ve kurak, kışların ılık ve yağışlı geçtiği iklim hangisidir?",
+   "secenekler": [
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim",
+    "Kutup iklimi"
+   ],
+   "dogru": 0,
+   "aciklama": "Karadeniz ikliminde her mevsim yağış vardır, karasal iklimde kışlar soğuktur."
+  },
+  {
+   "id": "sos4",
+   "ders": "Sosyal Bilgiler",
+   "konu": "İlk uygarlıklar",
+   "soru": "Yazıyı icat ettiği kabul edilen Mezopotamya uygarlığı hangisidir?",
+   "secenekler": [
+    "Hititler",
+    "Sümerler",
+    "Lidyalılar",
+    "Urartular"
+   ],
+   "dogru": 1,
+   "aciklama": "Sümerler çivi yazısını geliştirdi. Lidyalılar ise parayla tanınır."
+  },
+  {
+   "id": "sos5",
+   "ders": "Sosyal Bilgiler",
+   "konu": "Ekonomik faaliyetler",
+   "soru": "Bir ürünün bize ulaşma süreci hangi sırayla gerçekleşir?",
+   "secenekler": [
+    "Dağıtım – üretim – tüketim",
+    "Tüketim – üretim – dağıtım",
+    "Üretim – dağıtım – tüketim",
+    "Üretim – tüketim – dağıtım"
+   ],
+   "dogru": 2,
+   "aciklama": "Ürün önce üretilir, sonra mağazalara dağıtılır, en son tüketilir."
+  },
+  {
+   "id": "sos6",
+   "ders": "Sosyal Bilgiler",
+   "konu": "Hak ve sorumluluk",
+   "soru": "Aşağıdakilerden hangisi haktan çok bir sorumluluktur?",
+   "secenekler": [
+    "Okulda eğitim görmek",
+    "Sınıf eşyalarını özenli kullanmak",
+    "Hastanede tedavi olmak",
+    "Oyun oynayıp dinlenmek"
+   ],
+   "dogru": 1,
+   "aciklama": "Eğitim, sağlık ve oyun haktır. Ortak eşyaları korumak ise görevimizdir."
+  },
+  {
+   "id": "ing1",
+   "ders": "İngilizce",
+   "konu": "Simple present",
+   "soru": "She ____ to school every day.",
+   "secenekler": [
+    "go",
+    "going",
+    "goes",
+    "is go"
+   ],
+   "dogru": 2,
+   "aciklama": "“Every day” geniş zamanı gösterir. He, she, it ile fiile -s / -es eklenir."
+  },
+  {
+   "id": "ing2",
+   "ders": "İngilizce",
+   "konu": "Present continuous",
+   "soru": "Be quiet, please! I ____ a book now.",
+   "secenekler": [
+    "am reading",
+    "reads",
+    "read yesterday",
+    "is reading"
+   ],
+   "dogru": 0,
+   "aciklama": "“Now” şimdiki zamanı gösterir. “I” ile “am + fiil-ing” kullanılır."
+  },
+  {
+   "id": "ing3",
+   "ders": "İngilizce",
+   "konu": "There is / There are",
+   "soru": "There ____ three apples on the table.",
+   "secenekler": [
+    "is",
+    "am",
+    "be",
+    "are"
+   ],
+   "dogru": 3,
+   "aciklama": "Birden fazla nesne olduğu için “are” kullanılır."
+  },
+  {
+   "id": "ing4",
+   "ders": "İngilizce",
+   "konu": "Can / can’t",
+   "soru": "A fish can swim, but it ____ ride a bike.",
+   "secenekler": [
+    "can",
+    "can’t",
+    "isn’t",
+    "doesn’t"
+   ],
+   "dogru": 1,
+   "aciklama": "“But” zıtlık bildirir. Yapamadığını “can’t” ile söyleriz."
+  },
+  {
+   "id": "ing5",
+   "ders": "İngilizce",
+   "konu": "Okuduğunu anlama",
+   "soru": "What time does Tom have breakfast?",
+   "secenekler": [
+    "At 7.00",
+    "At 8.00",
+    "At 7.30",
+    "At 8.30"
+   ],
+   "dogru": 2,
+   "aciklama": "“Half past seven” yedi buçuk demektir.",
+   "metin": "Tom gets up at seven o’clock. He has breakfast at half past seven and leaves home at eight o’clock."
+  },
+  {
+   "id": "ing6",
+   "ders": "İngilizce",
+   "konu": "Simple past",
+   "soru": "We ____ a film yesterday.",
+   "secenekler": [
+    "watch",
+    "watched",
+    "watching",
+    "watches"
+   ],
+   "dogru": 1,
+   "aciklama": "“Yesterday” geçmiş zamanı gösterir. Düzenli fiiller -ed alır."
+  }
+ ]
+}
