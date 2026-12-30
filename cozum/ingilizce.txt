@@ -1,0 +1,111 @@
+ing-past-1: Cümle “Marie Curie 1867’de doğdu” diyor. “Doğmak” hangi yardımcıyla kurulur? // “Doğdu” = was born ya da were born. // Marie Curie tek kişi olduğu için was. // Marie Curie was born in 1867.
+ing-past-2: 1990 geçmişte ve “graduate” yalın hâlde. // Does geniş zaman içindir. // Was ve were yanında graduate böyle yalın kalmaz. // Geçmiş zaman sorusu Did ile başlar: Did he graduate?
+ing-past-3: Last summer “geçen yaz” demek. “Go”nun geçmişi neydi? // Go düzensizdir, -ed almaz. Goed diye bir sözcük yoktur. // Geçmiş hâli went olur. // They went to Ankara last summer.
+ing-past-4: Soru “Cahit Arf ne okudu?” diyor. Yer ya da yıl sormuyor. // Metinde “He studied mathematics” yazıyor. // Okuduğu alan: Mathematics.
+ing-past-5: Atatürk 1881’de Selanik’te doğdu. // “Doğdu” kalıbı was born olur. // Born tek başına ya da did ile kullanılmaz. // Atatürk was born in Thessaloniki.
+ing-past-6: Didn’t geçmişi zaten gösteriyor. Fiilin bir daha değişmesi gerekir mi? // Didn’t’ten sonra fiil yalın kalır. // Went değil go: She didn’t go to the concert.
+ing-past-7: When “ne zaman” demek. // In İzmir yeri, By bus aracı, With his friends kişiyi söyler. // Zaman bildiren cevap: In 2010.
+ing-past-8: “First” ilk demek. En küçük yılı bul. // Taşınma 1998, doktor olma 2006, evlenme 2009, hastane 2015. // En erken yıl 1998: She moved to Ankara.
+ing-animals-1: Harm “zarar vermek”. Yabani hayvanlara zarar vermeli miyiz? // Should “-meli”, shouldn’t “-memeli” demek. // We shouldn’t harm wild animals.
+ing-animals-2: İkinci cümle “bugün hiç dinozor yok” diyor. // Endangered, tehlikede ama hâlâ yaşıyor demek. // Extinct, nesli tükenmiş demek. Doğrusu bu.
+ing-animals-3: Ağaçlar kesiliyor, BU YÜZDEN hayvanlar evini kaybediyor. // Because “çünkü”, but “ama”, or “ya da”. // “Bu yüzden” so ile söylenir.
+ing-animals-4: Why “neden” demek. Metinde because sözcüğünü bul. // “They are endangered because people hunt them.” // İnsanlar onları avlıyor: Because people hunt them.
+ing-animals-5: İki sözcük birbirine çok benziyor: prey ve pray. Yazılışa dikkat et. // Habitat yaşam alanı, skin deri. // Pray dua etmek, a harfiyle yazılır. // Av: prey, e harfiyle yazılır.
+ing-animals-6: “Only a few” yalnızca birkaç tane demek. Hâlâ varlar. // Extinct olsaydı hiç kalmazdı. // Common “yaygın”, poisonous “zehirli” demek. // Tehlikede: in danger.
+ing-animals-7: Should’dan sonra fiil nasıl gelir? // Should’dan sonra yalın fiil gelir, to ya da -ing olmaz. // Destroy “yok etmek”, protect “korumak”. // We should protect forests.
+ing-animals-8: At night “geceleyin” demek. Bu sözü metinde bul. // “Owls sleep during the day and hunt at night.” // Gündüz uyuyor, gece avlanıyor: They hunt.
+lgs1-10: Metnin CEVAPLAMADIĞI soruyu arıyorsun. Her soruyu tek tek dene. // Nereye gitti? Milli parka. Kiminle? Kardeşiyle. // Ne gördüler? Geyik ve tilki. // Kardeşinin yaşı metinde yok: How old is Selin’s brother?
+ing-appearance-1: “What does she look like?” dış görünüşü sorar, kişiliği sormaz. // Honest ve kind kişilik sözcükleridir. // Uzun ve ince olduğu görünüştür: She is tall and slim.
+ing-appearance-2: “Shares his things” eşyalarını paylaşır demek. // Selfish “bencil” tam tersi, shy “utangaç”, bald “kel”. // Paylaşan kişi cömerttir: generous.
+ing-appearance-3: Than sözcüğü iki kişiyi karşılaştırır. // Outgoing uzun bir sıfat, sonuna -er almaz. // Uzun sıfatta more … than kullanılır: more outgoing than.
+ing-appearance-4: Never late “asla geç kalmaz” demek. // Stubborn inatçı, clumsy sakar, selfish bencil. // Zamanında gelen kişi dakiktir: punctual.
+ing-appearance-5: Saçı “olmak” değil, saça “sahip olmak” deriz. // Is ve are “olmak” demek, burada olmaz. // She ile have değil has kullanılır: She has long hair.
+ing-appearance-6: “Ece is shorter than Deniz” Türkçesi nedir? // Ece, Deniz’den kısa. // O hâlde uzun olan Deniz.
+ing-sports-1: Karate top oyunu değil, dövüş sporu. Hangi fiil? // Play top oyunları, go sonu -ing olan sporlar içindir. // Karate, judo gibi sporlarda do kullanılır. // She ile does: She does karate.
+ing-sports-2: How often “ne sıklıkla” demek. // At the gym yer, With my coach kişi, Because neden bildirir. // Sıklık bildiren: Three times a week.
+ing-sports-3: Team “takım” demek. // Yüzme, okçuluk (archery) ve halter (weightlifting) tek başına yapılır. // Takımla oynanan: Volleyball.
+ing-sports-4: Usually “genellikle”. Sıklık zarfı fiilin neresinde durur? // Zarf, özne ile asıl fiilin arasına girer. // He + usually + goes swimming. Doğru sıra bu.
+ing-sports-5: Daha çok gol attık. Maça ne oldu? // Lost “kaybettik” olamaz. // Beat rakip için kullanılır: We beat them. // Maç için win: We won the match.
+ing-sports-6: Running sözcüğünü metinde bul. // “She goes running every morning before school.” // Twice a week tenis için. Koşu: Every morning.
+ing-tv-1: Wildlife “yabani yaşam” demek. Bunu anlatan program hangisi? // Sitcom komedi, quiz show yarışma, weather forecast hava durumu. // Belgesel: documentaries.
+ing-tv-2: “Prefer A … B” kalıbında than kullanılmaz. // Prefer, “tercih etmek” demek. // Kalıp prefer A to B: I prefer series to talk shows.
+ing-tv-3: Last night “dün gece” demek, fiil watch yalın. // Do geniş zaman, are ve were yanında watch yalın gelmez. // Geçmiş zaman sorusu: Did you watch?
+ing-tv-4: Yağmur yağacak mı, nereden öğreniriz? // Series dizi, cartoon çizgi film, quiz show yarışma. // Hava durumu: weather forecast.
+ing-tv-5: “I learn a lot from it” çok şey öğreniyorum demek. // Boring sıkıcı, short kısa, late geç. // Öğreten program eğiticidir: educational.
+ing-tv-6: After dinner “akşam yemeğinden sonra”. Bu sözü metinde bul. // “After dinner he watched a quiz show.” // Haberleri babasıyla izledi, maçı izlemedi. Cevap: A quiz show.
+ing-celebrations-1: Cevabın devamında “What time is it?” diyor. Gelmeyecek kişi saati sorar mı? // Diğer üç cevap daveti geri çevirir. // Saati soran kişi gelecek: Yes, I’d love to.
+ing-celebrations-2: Guests “misafirler”. Sayabilir misin? // Much sayılamayanlar için kullanılır. // Sayılabilen ve çoğul: How many guests.
+ing-celebrations-3: Doğum günü pastasının üstünde ne yanar? // Guests misafir, invitations davetiye, weddings düğün. // Mum: candles.
+ing-celebrations-4: Devamında Then “sonra” geliyor. Demek ki bu ilk adım. // After that “ondan sonra”, finally “en son”. // İlk adım: First.
+ing-celebrations-5: Why “neden”. Kerem’in özrünü bul. // “I have a dentist appointment.” // Dişçi randevusu var: He has a dentist appointment.
+ing-celebrations-6: Juice sayılamaz, cümle de olumlu. // A ve many sayılabilenlerle kullanılır. // Any genellikle soru ve olumsuz cümlededir. // Olumlu cümlede some: some orange juice.
+ing-dreams-1: 2060 gelecekte. Geleceği hangi sözcük anlatır? // Do ve are bugün, did geçmiş içindir. // Gelecek: Robots will do our homework.
+ing-dreams-2: Tomorrow “yarın” ve gezisi var. Evde olacak mı? // Gezide olacağı için evde olmayacak. // Will olumlu, won’t olumsuz gelecek: She won’t be at home.
+ing-dreams-3: Soru Will ile başlıyor. Cevap da aynı sözcükle verilir. // Do, am ve did başka soruların cevabıdır. // Yes, I will.
+ing-dreams-4: “I’m not sure” emin değilim demek. // Is ve did burada kurala uymaz. Won’t olsaydı şemsiye gerekmezdi. // Belki: It may rain.
+ing-dreams-5: Kara kedi uğursuzluk getirir diye inanmak. Gerçek mi? // Celebration kutlama, present hediye, habitat yaşam alanı. // Batıl inanç: superstition.
+ing-dreams-6: After that “ondan sonra” sözünü bul. Öncesinde üniversite var. // “After that, I will work abroad.” // Abroad yurt dışı demek: She will work abroad.
+ing-public-1: Kütüphaneye NEDEN gittim? Ödünç almak için. // “-mek için” İngilizcede to + yalın fiildir. // For borrow olmaz: to borrow some books.
+ing-public-2: Medicine “ilaç” demek. // Post office postane, bakery fırın, city hall belediye. // Eczane: chemist’s.
+ing-public-3: Why “neden” demek. Cevap amaç söylemeli. // At nine o’clock zaman, With my mother kişi, next to the bank yer. // Ekmek almak için: To buy some bread.
+ing-public-4: Fire “yangın”. Kimi ararız? // Museum müze, library kütüphane, department store mağaza. // İtfaiye: fire station.
+ing-public-5: Bankanın ve parkın ARASINDA. Cümlede and var. // Behind arkasında, opposite karşısında. // Between A and B, A ile B arasında demek.
+ing-public-6: Parcel “koli”. Bu sözcüğü metinde bul. // “Then he went to the post office to send a parcel.” // Cevap: To the post office.
+ing-environment-1: “It kills fish” balıkları öldürür demek. Bu davranış serbest mi? // Must ve have to “yapmalısın”, should “yapsan iyi olur” demek. // Yasak: We mustn’t throw rubbish.
+ing-environment-2: Kirliliği azaltmak için toplu taşıma kullanmalı. Özne She. // Mustn’t ve don’t have to anlamı bozar. // She ile have to değil has to: She has to use.
+ing-environment-3: Kâğıt, cam ve plastik kutularını düşün. // Pollute kirletmek, waste boşa harcamak, harm zarar vermek. // Geri dönüştürmek: recycle.
+ing-environment-4: Pazar günü. Erken kalkmak yasak mı, yoksa gerekmiyor mu? // Mustn’t yasak demek. İstersen erken kalkabilirsin, yasak değil. // Gerek yok: You don’t have to wake up early.
+ing-environment-5: Seçeneklerin anlamını bul: waste, bags, forests, planting. // Suyu boşa harcamak, daha çok poşet ve orman kesmek zararlıdır. // Ağaç dikmek yararlıdır: Planting trees.
+ing-environment-6: How “nasıl”. Okula neyle gidiyor? // “He goes to school by bike.” // Bisikletle: By bike.
+ing-planets-1: Than görürsen iki şey karşılaştırılıyor. // Biggest “en büyük”, big “büyük”. // Daha büyük: bigger than.
+ing-planets-2: Closest “en yakın”. Gezegenleri Güneş’ten başlayarak say. // İlk gezegen Merkür’dür. // Mercury.
+ing-planets-3: Neptün Güneş’e en uzak gezegen. // Near ve close “yakın” demek, hot “sıcak”. // Uzak: far from the Sun.
+ing-planets-4: Water sayılamaz. Tekil mi, çoğul mu davranır? // Cevapta “there is” var. // Soruda da is: Is there water on Mars?
+ing-planets-5: Satürn’ün resmini düşün. Çevresinde ne var? // Trees ağaç, cities şehir, oceans okyanus. // Halkalar: rings.
+ing-planets-6: Smaller “daha küçük”. Metinde bul. // “Mars is smaller and colder than Earth.” // Küçük olan: Mars.
+deneme-1-21: Metinde boyu ve saçı bul: taller, curly. // “She is taller than me”: uzun. // “Long, curly hair”: kıvırcık. // The tall girl with curly hair.
+deneme-1-22: Water “su”. Su sporunu ara. // Karate, basketbol ve koşu su sporu değildir. // Go swimming: yüzmeye gitmek.
+deneme-1-23: Cevap 1990 yılını söylüyor. Soru ne sormuş olmalı? // Where yeri, Who kişiyi sorar. // Did ile born kullanılmaz. // When was she born?
+deneme-1-24: Öneri cümlesinde should ya da shouldn’t olur. // “Lions are strong” ve “People hunt” yalnız bilgi verir. // Kürk almak hayvana zarar verir. // Ağaç kesmemeliyiz: We shouldn’t cut down trees.
+deneme-1-25: TRUE “doğru”. Her cümleyi metinle karşılaştır. // Futbol haftada iki kez, her gün değil. Tenis bazen. // Takım sporlarını seviyor. // “He never plays golf” metinde var. Doğru cümle bu.
+deneme-2-21: Prefer kalıbını hatırla. // Prefer A to B, A’yı B’ye tercih etmek demek. // Documentaries to sitcoms.
+deneme-2-22: Tells the truth “doğruyu söyler” demek. // Selfish bencil, clumsy sakar, bald kel. // Dürüst: honest.
+deneme-2-23: Ayılar evini kaybediyor, ÇÜNKÜ insanlar orman kesiyor. // İkinci bölüm neden bildiriyor. // Çünkü: because. So olsaydı ikinci bölüm sonuç olurdu.
+deneme-2-24: Cevabı metinde olan soruyu ara. // Evliliği, çocukları ve ölümü yazmıyor. // “She discovered a new plant”: What did she discover?
+deneme-2-25: Soru Did ile başlıyor ve cevap No. // Don’t geniş zaman, won’t gelecek, wasn’t “değildim” içindir. // No, I didn’t.
+deneme-3-21: Ada neyi seviyor? Neyi sevmiyor? // Hayvanlar ve doğa hakkında gerçek bilgileri seviyor. // Sitcom, quiz show ve haberleri sevmiyor. // Gerçek bilgiyi belgesel verir: A documentary.
+deneme-3-22: “Always on time” her zaman zamanında demek. Yani geç kalır mı? // Always seçilirse “hep geç kalırım” olur, anlam bozulur. // Never, am’den sonra gelir: I am never late.
+deneme-3-23: Than var, iki kişi karşılaştırılıyor. Rich kısa bir sıfat. // Kısa sıfat -er alır, more almaz. // Richer than my father.
+deneme-3-24: 2001 geçmişte. Write’ın geçmişi ne? // Write düzensizdir, writed olmaz. // Did varsa fiil yalın kalır, did wrote yanlıştır. // Doğrusu: She wrote.
+deneme-3-25: Extinct “bugün hiç kalmamış” demek. // Fil, panda ve kaplan hâlâ yaşıyor. // Mamut binlerce yıl önce yok oldu: Mammoth.
+deneme-4-21: Juice sayılamaz. // Many sayılabilenler içindir. // How often sıklık, how old yaş sorar. // Miktar: How much juice.
+deneme-4-22: Gelecek için hangi sözcüğü ararsın? // Live ve are bugünü, went geçmişi anlatır. // Will gelecektir: People will live on Mars.
+deneme-4-23: Toothache diş ağrısı, dentist diş hekimi. // Bakery fırın, bus station otogar, city hall belediye. // Diş hekimi hastanede bulunur: hospital.
+deneme-4-24: Kütüphanede ne yapmak yasak? // Orada kitap okunur, yemek yenmez, bağırılmaz. // Make noise gürültü yapmak: You mustn’t make noise.
+deneme-4-25: “En büyük” nasıl yazılır? // Big kısa bir sıfat, most almaz. // Than varsa the konmaz, the bigger than yanlıştır. // En üstünlük: the biggest.
+deneme-5-21: Paylaşıyor ve hediye veriyor. // Selfish bencil, tam tersi. Stubborn inatçı, clumsy sakar. // Cömert: generous.
+deneme-5-22: Saturday and Sunday kaç gün eder? // Her cumartesi ve pazar, haftada iki gün. // Twice iki kez demek: Twice a week.
+deneme-5-23: 2015 geçmişte, win yalın hâlde. // Was ve is yanında win yalın gelmez, does geniş zaman. // Did Aziz Sancar win?
+deneme-5-24: In danger “tehlikede”. Avlamalı mıyız? // Should, can ve have to avlamaya izin verir ya da zorlar. // Avlamamalıyız: shouldn’t hunt.
+deneme-5-25: Quiz shows için ne diyor? Soap operas için ne diyor? // Quiz shows eğlenceli (fun), soap operas sıkıcı (boring). // Yarışmayı tercih ediyor: Deniz prefers quiz shows to soap operas.
+deneme-6-21: İki yılı bul: doğduğu yıl ve taşındığı yıl. // Doğum 1980, taşınma 1995. // 1995 − 1980 = 15: Fifteen.
+deneme-6-22: Can’t stand “ayakta duramamak” değil, “katlanamamak” demek. // Katlanamıyorsa seviyor olamaz. // Hate nefret etmek: I hate horror films.
+deneme-6-23: Boyları sırala: 155, 160, 165. // Ece 155, Ali 160, Efe 165. // En kısa Ece, en uzun Efe. // Ece, Ali’den kısa: Ece is shorter than Ali.
+deneme-6-24: Why “neden”. İnsanlar sahilde ne bırakıyor? // “Many people leave rubbish there. Turtles eat plastic bags.” // Çöp bırakıldığı için: Because people leave rubbish on beaches.
+deneme-6-25: Racket “raket” demek. // Football’da raket yok, archery okçuluk, swimming yüzme. // Raket ve küçük sarı top: Tennis.
+deneme-7-21: Devamı “büyükannemi ziyaret etmeliyim”. Gelecek mi? // Bu bir özür, yani gelemiyor. // Diğer üç cevap daveti kabul eder. // I’m sorry, but I can’t.
+deneme-7-22: In the future “gelecekte” demek. // Did geçmiş, does geniş zaman. // Will + yalın fiil: will do.
+deneme-7-23: Postaneye NEDEN gittim? // “Göndermek için” to + yalın fiil ile söylenir. // To send a letter.
+deneme-7-24: Pazar günü geç uyanabiliriz. Erken kalkmak yasak mı, gereksiz mi? // Must ve have to zorunluluk, mustn’t yasak demek. // Gerek yok: don’t have to.
+deneme-7-25: Hottest “en sıcak”. Dikkat, en yakın olan en sıcak değil. // Merkür için “it isn’t the hottest” diyor. // “Venus is hotter than Mercury and all the other planets.” // Cevap: Venus.
+deneme-8-21: Başlangıç saatini ve süreyi bul. // Başlangıç 2 p.m., süre four hours, yani 4 saat. // 2 + 4 = 6: At 6 p.m.
+deneme-8-22: CEVAPLAYAMADIĞIMIZ soruyu arıyorsun. // Doğum yeri Rize, ilk koçu babası, yarış 2019. Bunlar metinde var. // Üniversite hiç geçmiyor: What did she study at university?
+deneme-8-23: Borrow books ve quiet place sana nereyi hatırlatıyor? // Borrow ödünç almak, quiet sessiz demek. // Kitap ödünç alınan sessiz yer: At the library.
+deneme-8-24: “Earth is bigger than Mars” cümlesini tersine çevir. // Dünya büyükse Mars küçüktür. // İki uydusu olan Mars’tır, Dünya’nın bir uydusu var. // Doğrusu: Mars is smaller than Earth.
+deneme-8-25: Save water “su tasarrufu” demek. // Uzun duş, her gün araba yıkamak ve açık musluk suyu harcar. // Turn off the tap, musluğu kapatmak demek. Doğrusu bu.
+ing1: Every day “her gün” demek. Özne She. // Geniş zamanda he, she, it ile fiile -s ya da -es eklenir. // Go + es: She goes to school.
+ing2: Now “şimdi” demek. Özne I. // Şimdiki zaman am, is, are + fiil-ing ile kurulur. // I ile am: I am reading.
+ing3: Three apples kaç tane? Tekil mi, çoğul mu? // Is tekil, are çoğul içindir. // Üç elma çoğul: There are three apples.
+ing4: But “ama” demek. Balık yüzebilir AMA… // Bisiklete binemez. // Yapamaz: can’t.
+ing5: Breakfast “kahvaltı”. Yanındaki saati bul. // “He has breakfast at half past seven.” // Half past seven yedi buçuk: At 7.30.
+ing6: Yesterday “dün” demek. // Watch düzenli bir fiil, geçmişte -ed alır. // We watched a film yesterday.

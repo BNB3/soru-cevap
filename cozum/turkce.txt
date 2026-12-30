@@ -1,0 +1,204 @@
+tur-kelime-1: Yolculuğun sonunda insanlar ne hâldeymiş? // “Adım atacak gücü kalmamıştı” diyor, yani çok yorulmuşlar. // Böyle bir yolculuk kısa ya da eğlenceli olamaz. // Meşakkatli: zorlu, yorucu.
+tur-kelime-2: “O ise” sözü iki kardeşin zıt olduğunu söyler. Devamı da ipucu veriyor. // Kardeşi çok konuşkan, o tam tersi. // “Kimseye söylemezdi” açıklaması var. // Ketum: sır saklayan.
+tur-kelime-3: Bir dedektif önce nereye bakar? İpuçlarına. // Sözcüğü atlamak anlamı kaçırtır, harf sayısı anlam vermez. // Önce cümledeki ipuçlarına bakılır, sonra sözlükten kontrol edilir.
+tur-kelime-4: En küçük kusuru bile görmek için nasıl çalışmak gerekir? // Acele eden kusuru kaçırır, korku ve merak da konuyla ilgili değil. // Dikkatli ve özenli çalışmış. Titizlik: özen.
+tur-kelime-5: “Tam tersine” diyor. Cömertin tersi ne? // Cömert, eli açık demektir. O seçenek tersi değil, aynısı. // Paylaşmayan kişi cimridir. Pinti: cimri.
+tur-kelime-6: Kimse kesin bir şey söyleyememiş. Sonuç net miymiş? // Açık olsaydı herkes anlardı. // Kesin değilse belirsizdir. Müphem: belirsiz.
+tur-cikarim-1: Her seçenek için sor: Metinde kanıtı var mı? // Fiyat, bayat ekmek ve yeni fırın hiç geçmiyor. // Ekmekleri parasız dağıtmış ve “sizin selamınızdandı” yazmış. // Demek ki mahalleliyle bağına değer veriyor.
+tur-cikarim-2: Eksik olan ekmeğin kendisi mi, başka bir şey mi? // Hasan Usta ekmeğin tadını selama bağlamıştı. // Markette bu selam ve yakınlık yok. // Özlenen şey fırındaki samimiyettir.
+tur-cikarim-3: Parmağınla metinde gösterebileceğin bilgiyi ara. // Özlem, tanışıklık ve duygusallık metinde yazmıyor, biz çıkarıyoruz. // “Ekmekleri parasız dağıttı” cümlesi aynen var.
+tur-cikarim-4: Sevindiğin bir sınavın kâğıdını saklar mıydın? // Kâğıt var, yani sınava girmiş. // Dibe koymuş ve hiç söz etmemiş, bir şeyi gizliyor. // Muhtemelen kötü geçmiştir.
+tur-cikarim-5: Tencere neden boşalmış, anne neden gülümsemiş? // Yemek yanmış olsaydı kalırdı. // Hepsi yenmiş ve anne memnun. Yemek beğenilmiş.
+tur-cikarim-6: “Devren satılık” ne demek? Dükkânı başkasına bırakmak. // Raflar yarı boş, yeni mal konmuyor. // Sahibi işi bırakmayı düşünüyor.
+tur-anahtar-1: Metin kimden ve hangi işinden söz ediyor? // Böylece, yalnızca, yediğimiz gibi sözler konu bildirmez. // Bal ve sebze yalnızca kısaca geçiyor. // Asıl konu arının polen taşıması: arı, polen, tozlaşma.
+tur-anahtar-2: “Anahtar” kapıyı açar. Bu kelimeler de konuyu açar. // Uzunluk, özel isim olmak ya da ilk cümlede geçmek gerekmez. // Önemli olan metnin konusunu yansıtmasıdır.
+tur-anahtar-3: Metin neyin neye etkisini anlatıyor? // Sırasında, yeterince, gün gibi sözler konu vermez. Okul hiç geçmiyor. // Uyku, beyni ve hafızayı etkiliyor: uyku, beyin, hafıza.
+tur-anahtar-4: Başlık metnin tamamını kapsamalı. // “Yalnızca bal yapmaz” diyerek konuyu baldan uzaklaştırıyor. // Anlatılan, arıların az bilinen işi. // Uygun başlık: Arıların Görünmeyen Emeği.
+tur-anahtar-5: Metin neye hazırlanmayı anlatıyor? // Evde, başlar, ve gibi sözler konuyu vermez. // Konu depreme hazırlık, araç da deprem çantası.
+tur-anahtar-6: “Olamaz” sorulmuş. Tek başına konu anlatmayan sözcüğü bul. // Bisiklet, çevre ve sağlık konuyla ilgili. // “Hem” yalnızca bir bağlaç, konu anlatmaz.
+tur-dusunce-1: Cümle hangi soruya cevap veriyor? “Deneme nedir?” // “Nedir?” sorusunun cevabı tanımdır. // Sayı, kıyas ya da başkasının sözü yok. Yol: tanımlama.
+tur-dusunce-2: Cümlede rakam var mı? // Yüzde 62 ve yarım saat bilgisi verilmiş. // Bunlar sayısal veridir.
+tur-dusunce-3: Kaç yer anlatılıyor? Aralarında ne yapılıyor? // Köy ve şehir var, “ise” ikisini ayırıyor. // Farkları söylenmiş: karşılaştırma.
+tur-dusunce-4: Tanık, sözüne güvenilen kişidir. Kimin sözü aktarılmış? // Birinde tanım, birinde benzetme, birinde yalnız bir bilgi var. // Atatürk’ün sözü düşünceyi desteklemek için verilmiş. Tanık gösterme budur.
+tur-dusunce-5: “Gibi” sözcüğünü gördün mü? // Göl, aynaya benziyor denmiş. // Bu bir benzetmedir.
+tur-dusunce-6: Önce genel bir söz, sonra adlar sayılıyor. // “Bazı hayvanlar” genel sözdür. // Ayı, kirpi, yarasa bunun örnekleridir. Yol: örnekleme.
+tur-sanat-1: Gülümsemeyi kim yapar? // Güneş gülümseyemez, bu insana ait bir özelliktir. // İnsan özelliği verilmiş: kişileştirme. // Güneş söz söylemediği için konuşturma değildir.
+tur-sanat-2: Bir ah ile dağ yıkılır mı? // Olamayacak kadar büyütülmüş bir söz var. // Bu abartmadır.
+tur-sanat-3: Karınca ne yapıyor? “…” içindeki sözü kim söylemiş? // Karınca konuşamaz, burada söz söylüyor. // Buna konuşturma denir.
+tur-sanat-4: İki şeyin birbirine benzetildiği cümleyi ara. // Kapı çalan bahar kişileştirme, “bin kere” abartmadır. // “Ceylan gibi” sözü çocuğu ceylana benzetiyor.
+tur-sanat-5: Bakış dağı delebilir mi? // Gerçekte olamaz, büyütülerek söylenmiş. // Abartma vardır.
+tur-sanat-6: Birbirinin zıddı olan iki sözcük bul. // Bir ile üç farklı sayılardır, zıt değildir. // Gülmek ile ağlamak zıttır: gülsem – ağlarım.
+tur-ikna-1: Reklam “herkes kullanıyor” demek istiyor. // Mantıklı bir neden ya da uzman yok. // “Milyonlarca kişi” sözü kalabalığa katılmanı istiyor: çoğunluğa uyma.
+tur-ikna-2: Bu cümleyi okuyunca ne hissettin? // Sayı, acele ya da kalabalık yok. // Kediye acıman isteniyor: duygulara seslenme.
+tur-ikna-3: “Çünkü” sözcüğünü gördün mü? // Çünkü’den sonra neden açıklanıyor. // Neden göstererek ikna etmek mantığa seslenmektir.
+tur-ikna-4: “Son 3 ürün” deyince içinden ne geçer? // Ürünün iyi olduğuna dair bir kanıt yok. // “Kaçıracağım” diye acele edersin. Kaygı oluşturur.
+tur-ikna-5: Ayakkabıyı kim giyiyormuş? // Herkesin tanıdığı bir sporcu. // Ona güvenip almamız isteniyor: tanınan kişiye başvurma.
+tur-ikna-6: Hangi sözcük kaç kez söylenmiş? // “Temiz” tekrar tekrar geçiyor, kanıt ya da uzman yok. // Tekrar edilen söz akılda kalır.
+tur-yazma-1: Belediye başkanı arkadaşın mı, resmî bir kişi mi? // Canım, selam ve hey samimi sözlerdir. // Resmî yazıda “Sayın” ile başlanır.
+tur-yazma-2: Mektuba başlamadan önce neyi bilmelisin? // Düzeltme ve sonuç en sonda gelir. // Önce neden ve kime yazdığın belirlenir, dil buna göre seçilir.
+tur-yazma-3: İki yere bak: “de” ve “mi”. // “Sen de” sözünde de dahi demektir, ayrı yazılır. // Soru eki mi ayrı yazılır: gelecek misin. // “Bizimle” tek sözcüktür.
+tur-yazma-4: Giriş tanıtır, sonuç toparlar. Ortada ne olur? // Hitap başta, bitiş sondadır. // Gelişmede düşünce nedenler ve örneklerle açıklanır.
+tur-yazma-5: Yazı biterken yeni bir konuya başlanır mı? // Hitap ve tanıtım baştadır. // Sonuçta ana düşünce kısaca toparlanır.
+tur-yazma-6: “Da” yerine “dahi” koymayı dene: Bence o dahi haklı. // Anlam bozulmadı, demek ki “da” ayrı yazılır ve kesme almaz. // “Haklı mı” olsaydı mı da ayrı yazılırdı. // Doğrusu: Bence o da haklı.
+lgs1-1: Mucitler doğru cevabı nerede buldu? Son cümleye bak. // “Aradıkları cevap, o yanlışların arasından çıktı.” // Demek ki hatalardan öğrenmişler. // Ampul yalnız örnek. Asıl düşünce: hatalar gelişmeyi sağlar.
+lgs1-2: Beş günü yan yana yaz, bildiklerini yerleştir. // Pazartesi Ali. // Banu, Ali’den hemen sonra: salı. // Çarşamba boş, perşembe Derya. // Cuma günü kalan kişi: Can.
+tur-yorum-1: “De” sözcüğü ne anlatıyor? “Ben de geldim” desen başkası da gelmiş olur. // Kazanmak, geçen yıl ya da ilk yarışma söylenmiyor. // “Elif de” sözü başkalarının da katıldığını gösterir.
+tur-yorum-2: Çiftçi yazın çalışmazsa kışın ne olur? // Cümle yalnız çiftçiyi anlatmıyor, herkese ders veriyor. // Zamanında çalışmayan sonra sıkıntı çeker.
+tur-yorum-3: Kapanan kitap nasıl “bitmez”? // Kitabın uzunluğu ya da baskı sayısı anlatılmıyor. // Okuduktan sonra da onu düşünürsün, etkisi sürer.
+tur-yorum-4: “Çıkarılamaz” sorulmuş. Her seçeneği cümleyle karşılaştır. // “En genç” diyor, demek büyükler var. // Erken geldiği yazıyor, “bile” sözü de bunun dikkat çektiğini gösteriyor. // Şampiyonluk hiç geçmiyor.
+tur-yorum-5: “Ancak” yerine “yalnızca” koyup oku. // Yalnızca düzenli çalışanlar kazanabilir. // O hâlde düzenli çalışmayan kazanamaz. // Çalışan herkesin kesin kazanacağı söylenmiyor.
+tur-yorum-6: “Bitirmeden” diyen kişi kitabı bitirmiş mi? // Sıkıcı olduğu ya da bugün alındığı yazmıyor. // Hâlâ okuyor, demek ki kitap henüz bitmemiş.
+tur-anlatim-1: Hangisini sayarak ya da bakarak kontrol edebilirsin? // “Başarılı”, “keyifli”, “etkileyici” kişiden kişiye değişir. // Üç bölüm olduğu sayılır. Bu nesneldir.
+tur-anlatim-2: Sözün hiç değişmeden verildiği cümleyi bul. // “Kazanacaklarını söyledi” cümlesinde söz değiştirilmiş. // Tırnak içindeki söz aynen verilmiş: doğrudan anlatım.
+tur-anlatim-3: Dolaylı anlatımda tırnak kalkar, “söyledi” gelir. // “İç” emri “içmemi” olur. // Doktor bol su içmemi söyledi.
+tur-anlatim-4: Cümle “ne anlatıyor” mu, “nasıl anlatıyor” mu? // Kısa cümle ve konuşma dili, anlatma biçimidir. // Anlatma biçimine üslup denir.
+tur-anlatim-5: İçerik, “Ne anlatılıyor?” sorusunun cevabıdır. // Sade dil, benzetme ve kısa cümle nasıl anlatıldığını söyler. // Göç eden ailenin yaşadıkları ise anlatılan şeydir.
+tur-anlatim-6: Hangi cümle “Pusula nedir?” sorusuna cevap verir? // Biri karşılaştırma, biri geçmişten bilgi, biri olaydır. // “Yön bulmaya yarayan araçtır” tanımdır.
+tur-islev-1: “Bana göre” yerine “bence” koy. // Kişi ne düşündüğünü söylüyor. // İşlevi görüş bildirmektir.
+tur-islev-2: Hastaya ne deriz? // Kolay gelsin çalışana, hayırlı olsun yeni bir işe söylenir. // Gözün aydın sevinçli haberde söylenir. // Hastaya “Geçmiş olsun” denir.
+tur-islev-3: Kişi emir mi veriyor, bir fikir mi sunuyor? // “Ne dersin?” karşıdakinin kararını sorar. // Birlikte müzeye gitmeyi öneriyor.
+tur-islev-4: Aynı sözcüğün yan yana iki kez geçtiği cümleyi ara. // “Çok yavaş” ve “oldukça dik” ikileme değildir. // “Yavaş yavaş” ikilemedir.
+tur-islev-5: “Katılmıyorum” diyen kişi ne yapıyor? // “Tam tersine” sözü de karşı çıktığını gösterir. // Amacı karşı görüş bildirmektir.
+tur-islev-6: Zil çalınca ortalık şenlenir. Hangi duygu bu? // Bu bir deyimdir, gerçek anlamıyla düşünülmez. // Çok sevinen kişi için söylenir.
+tur-baglanti-1: Yağmur yağdı. Peki sonra ne oldu? // Pikniğe gidememek, yağmurun sonucudur. // Çünkü nedeni başlatır, burada sonuç var. // Doğrusu: bu yüzden.
+tur-baglanti-2: Hızlı olması iyi, pilin uzun gitmesi de iyi. // Oysa ve buna rağmen zıtlık ister, burada zıtlık yok. // Bir iyi özelliğe başka bir iyi özellik ekleniyor: üstelik.
+tur-baglanti-3: Kısaca söylemek ne zaman yapılır? // Örnek için “örneğin”, neden için “çünkü” kullanılır. // Kısacası, söylenenleri özetler.
+tur-baglanti-4: Önce “sporun yararı var” dedi, sonra tek bir spor söyledi. // Yüzmek, sporlardan biridir. // Genel sözden sonra örnek gelir: Örneğin.
+tur-baglanti-5: Hangisi önce oldu? Otobüsü kaçırdı, sonra geç kaldı. // Geç kalmak sonuçtur. // Otobüsü kaçırmak nedendir. Çünkü, sonucu nedene bağlar.
+tur-baglanti-6: Soğuk havada ne giyilir? // Soğuk olunca kalın giyinmek beklenir. // İncecik giyinmek soğuğun sonucu olamaz, “bu yüzden” yanlıştır. // Orada “ama” kullanılmalı.
+tur-kavram-1: “Farz etmek” öyleymiş gibi düşünmektir. // Elektrik aslında bulundu. // Gerçek olmayan bir şeyi olmuş sayıyoruz: varsayım.
+tur-kavram-2: Onu tanıyor mu? “Hiç konuşmadım” diyor. // Tanımadan kesin karar vermiş. // Buna ön yargı denir.
+tur-kavram-3: Kişinin kendi hatasını söylediği cümleyi ara. // Diğer cümleler arkadaşla ilgili. // “Hata ettim” diyen kendini eleştiriyor.
+tur-kavram-4: Karşısındakine yararlı bir yol gösteriyor mu? // “Okursan daha kolay bulursun” iyi bir yol gösterir. // Bu bir öneridir.
+tur-kavram-5: “Galiba” sözü kesinlik mi bildirir? // Işıkların yanmaması bir ipucudur. // İpucuna bakıp kesin olmayan bir sonuca varıyor: tahmin.
+tur-kavram-6: Eserin iyi yanını söyleyen cümle hangisi? // İki saat sürmesi bilgidir, “izlemelisin” öneridir. // “Aceleye getirilmiş” olumsuzdur. // “Çok iyi desteklemiş” olumlu eleştiridir.
+tur-anlam-1: “İçin” yerine “amacıyla” koymayı dene. // Kar yağmak amacıyla yol kapanmaz, terlemek amacıyla hasta olunmaz. // Trene yetişmek amacıyla erken çıktı. Bu uyuyor, amaç-sonuç cümlesidir.
+tur-anlam-2: Dışarı çıkmak neye bağlı? // “Bitirirsen” sözündeki -se ekine bak. // Önce ödev bitmeli. Bu bir koşuldur.
+tur-anlam-3: Kişi dostuna kırılmış mı? // “Bir kez olsun sormadın” sözünde kırgınlık var. // Sevdiğin birine kırgınlığını söylemek sitemdir.
+tur-anlam-4: “Keşke” dediğinde ne hissedersin? // Bağırmış ve şimdi yapmamış olmayı istiyor. // Bu pişmanlıktır.
+tur-anlam-5: Cümlede iki kişi var, “daha” sözcüğü ne yapıyor? // Kardeş ile konuşan kişinin sabrı kıyaslanıyor. // Anlam: karşılaştırma.
+tur-anlam-6: Sınav henüz olmamış. Kişi neyi düşünüyor? // “Ya unutursam?” kötü bir şeyin olmasından korkmaktır. // Bu duygu kaygıdır.
+tur-noktalama-1: Ne gördüğünü söylemiş mi? // Söylemeden bırakmış, gerisini bizim düşünmemizi istiyor. // Tamamlanmayan sözün sonuna üç nokta konur.
+tur-noktalama-2: “Yanlış” sorulmuş. İkilemenin arasına bir şey girer mi? // Sıcak sıcak, eğri büğrü, adım adım doğru yazılmış. // İkilemenin arasına virgül konmaz: yavaş yavaş.
+tur-noktalama-3: İki grup var: sınıftakiler ve bahçedekiler. // Grupların içinde zaten virgül kullanılmış. // İki grubu ayırmak için daha güçlü işaret gerekir: noktalı virgül.
+tur-noktalama-4: Çantada yalnız üç eşya mı var? // Sayma işi bitmemiş, benzerleri de var. // Üç nokta örneklerin sürdüğünü gösterir.
+tur-noktalama-5: Yan yana kalıplaşmış iki sözcük ara. // “Çok güzel” ikileme değildir, çok yalnız derece bildirir. // “Çoluk çocuk” ikilemedir.
+tur-noktalama-6: Kaç dükkân var? Her dükkândan ne alınmış? // Kırtasiyeden kalem ve defter: aralarında virgül. // Marketten süt ve ekmek: aralarında virgül. // İki grubun arasında noktalı virgül olur.
+tur-ek-1: Sözcüğü parçala: defter - ler - im. // -ler birden çok olduğunu gösterir: çoğul eki. // -im “benim” demektir: iyelik eki. // Sıra: çoğul, sonra iyelik.
+tur-ek-2: “Yarın” sözcüğü sana hangi zamanı söyler? // Geldi geçmiş, geliyor şimdiki, gelir geniş zamandır. // Gelecek sözcüğünde -ecek eki gelecek zamandır.
+tur-ek-3: Fiilin sonundaki harfe bak: çıktı-k. // Ben: çıktım. Siz: çıktınız. Onlar: çıktılar. // Çıktık diyen biziz.
+tur-ek-4: Hangisinin başına “benim” gelebilir? // Bisikletler çoğul eki almış. // Bisiklete ve bisikletten hâl eki almış. // Benim bisikletim: iyelik eki.
+tur-ek-5: Dilek kipi istek, gereklilik ya da koşul bildirir. // Çalıştı, çalışıyor, çalışır bir zaman bildirir. // Çalışmalı “gerekir” demektir. Dilek kipidir.
+tur-ek-6: “Neyin kolu?” diye sor. // Kapı-nın kolu. // İki ismi birbirine bağlayan -nın ekine ilgi eki denir.
+tur-ozet-1: “Yapılmamalı” sorulmuş. Özet kimin düşüncesini anlatır? // Kendi cümlenle yazmak, ana düşünceyi seçmek ve sırayı korumak doğrudur. // Kendi yorumun metinde yoktur, özete eklenmez.
+tur-ozet-2: İyi özet: kim, ne oldu, nasıl çözüldü? // Erken kalkması yazmıyor, balıkçılık ve tehlike sözleri metinde yok. // Zehra, dede gecikti, çan çaldı, dede yolu buldu. Hepsi bir cümlede var.
+tur-ozet-3: Gerekçe, neden demektir. “Çünkü”yü ara. // “Hiç sevmedim” eleştiridir ama nedeni yok. // Kısa dizeler ve güçlü özlem neden olarak verilmiş.
+tur-ozet-4: Bu söz sana söylense hangisi sana yardım ederdi? // “Çok kötü” ve “bir daha yapma” kırar, yol göstermez. // İyi yanı söyleyip öneri veren söz en uygunudur.
+tur-ozet-5: Özet kısa bir kopyadır. Konu değişir mi? // Yeni kahraman eklenmez, konu değişmez. // Daha kısadır ama ana düşünce aynı kalır.
+tur-ozet-6: Hangi cümle bilgi, hangi cümle değerlendirme? // İki saat sürmesi ölçülebilir bir bilgidir. // “Işığı çok iyi kullanmış” bir değerlendirmedir ve nedeni de var.
+tur-siir-1: Uzakta birini bekleyen kişi ne hisseder? // “Bir haber bekler gözüm” ve “uzak düşmüş” sözlerine bak. // Sevdiklerinden uzak kalmanın duygusu özlemdir.
+tur-siir-2: Yazıda satır, şiirde? // Paragraf düz yazıda olur, kıta dört satırdır. // Şiirin bir satırına dize denir.
+tur-siir-3: Heceleri parmağınla say. Her hecede bir ünlü vardır. // Bir - ha - ber - bek - ler - gö - züm. // Toplam 7 hece.
+tur-siir-4: Kurala bağlı olmayana ne denir? // Mâni, koşma ve ninni genellikle ölçülü ve kafiyelidir. // Kurala bağlı olmayan şiir serbest şiirdir.
+tur-siir-5: Redif, dize sonunda aynen tekrarlanan sözdür. // İki dizenin sonunda da “olur” var. // “Kar” ve “dar” sözcüklerinde benzeyen “ar” ise kafiyedir. // Redif: olur.
+tur-siir-6: “Dörtlük” sözcüğü sana ne diyor? // Dize tek satırdır, kafiye ses benzerliğidir. // Dört dizeye kıta ya da dörtlük denir.
+tur-zaman-1: “Ne zaman başladı?” diye sor. // Cevap: ışıklar sönünce. // Ek, zaman bildiriyor.
+tur-zaman-2: Şu anda yapılan işi ara. // Yaptı ve yapmıştı bitmiş, yapacak daha başlamamış. // Yapıyor: iş sürüyor.
+tur-zaman-3: Ödev bitmeden çıkmayacak. Önce ne olmalı? // Dışarı çıkmak ödeve bağlı. // Önce ödev bitirilecek, sonra çıkılacak.
+tur-zaman-4: “Hâlâ” sözcüğü ne söyler? // Bir kez baktı, kapattı: iş bitmiş. Yaklaşacak: iş başlamamış. // Hâlâ bakıyor: iş devam ediyor.
+tur-zaman-5: “Ne zaman sınav var?” diye sor. // “Var” gelecek zaman eki almamış. // Geleceği “haftaya” sözü anlatıyor.
+tur-zaman-6: Eve gelme ile ekmek alma ne zaman oluyor? // Yolda gelirken alacak, iki iş aynı sırada. // -ken burada “o sırada” demektir.
+tur-isaret-1: “Yanlış” sorulmuş. Yemyeşil bir tek sözcük mü? // Bembeyaz, sapsarı ve upuzun bitişik yazılmış, doğru. // Pekiştirilen sözcükler bitişik yazılır: yemyeşil.
+tur-isaret-2: Bir kalem bile vermeyen kişi cömert midir? // Söylenenin tam tersi anlatılıyor. // (!) işareti alay bildirir.
+tur-isaret-3: İki yılın arası “den … e kadar” diye okunur. // Eğik çizgi, ünlem ve üç nokta bu anlamı vermez. // Başlangıç ile bitiş arasına kısa çizgi konur: 2018-2022.
+tur-isaret-4: Eğik çizgiyi zarfın üstünde nerede görürsün? // İsimlerin arasına virgül konur, ikileme bitişik ya da boşlukla yazılır. // Adreste bina 5, daire 3 ise 5/3 yazılır.
+tur-isaret-5: “Yaşasın!” sözünü nasıl söylersin? Sesin yükselir. // Sevinç güçlü bir duygudur. // Güçlü duygudan sonra ünlem konur.
+tur-isaret-6: Önce hecele: ka - lem - lik. // Satır sonunda sözcük hece yerinden bölünür. // Hece yerinden bölünen tek seçenek kalem-lik.
+tur-zitlik-1: Soğukta mont giyilir. Bu kişi giymiş mi? // Beklenenin tersini yapmış. // Zıtlık bildiren söz: rağmen.
+tur-zitlik-2: “Ancak” yerine “ama” koyup dene. // “Oraya ama akşam varırız” olmaz, orada anlam “en erken”dir. // “Çok koştu ama yetişemedi” olur. Zıtlık burada.
+tur-zitlik-3: İki şehir için farklı söylenen şeyi bul. // Çini tanımı ve süsledikleri yapılar ikisi için de aynı. // İznik’te kırmızı, Kütahya’da mavi öne çıkıyor. Fark renkte.
+tur-zitlik-4: İkinci şehre geçerken hangi küçük sözcük kullanılmış? // “Kütahya çinilerinde ise …” // “İse” iki şeyi karşılaştırır.
+tur-zitlik-5: Evde sanıyordu, öyle değilmiş. Bunu sonradan öğrenmiş. // Örnek, neden ya da sonuç bildirilmiyor. // Sonradan öğrenilen gerçek “meğerse” ile anlatılır.
+tur-zitlik-6: Kıyas için iki şey ve “daha” sözcüğü ara. // “Çok kitap okudum” cümlesinde kıyaslanan başka bir yıl yok. // “Geçen yıldan daha çok” iki yılı karşılaştırır.
+tur-ortuk-1: Komşular şarkıyı nasıl duymuş? // Ses o kadar yüksek ki komşulara gidiyor. // Anne asıl isteğini gizli söylüyor: Müziğin sesini kıs.
+tur-ortuk-2: Hiç düşünmeden anladığın cümle hangisi? // Diğer üçünde altında başka bir söz var. // “Yarın saat dokuzda okulda ol” ne isteniyorsa onu söylüyor.
+tur-ortuk-3: “Bile” sözcüğünü çıkarınca ne değişiyor? // Mert soruyu çözmüş, bu kesin. // “Bile” bunun beklenmediğini sezdirir.
+tur-ortuk-4: “Artık” diyorsan önceden durum farklıydı. // Şimdi oynamıyorlar. // Demek ki eskiden oynuyorlardı.
+tur-ortuk-5: Misafirlikte saate bakan biri ne düşünür? // Saatin bozuk ya da kayıp olduğunu gösteren bir şey yok. // Kibarca gitmek istediğini söylüyor.
+tur-ortuk-6: “Hava ne güzel!” sözünü yağmurda söylesen anlamı ne olur? // Aynı söz, duruma göre anlam değiştirir. // Bu yüzden söylendiği duruma bakılır.
+tur-zarf-1: Zarf fiili anlatır. “Nasıl koşuyordu?” diye sor. // Çocuk koşan kişidir, koşuyordu fiildir. // Nasıl? Hızlı. Zarf budur.
+tur-zarf-2: Fiile “Ne zaman?” diye sor. // Sessizce nasıl, az ne kadar, yukarı nereye sorusunun cevabı. // Ne zaman kalktı? Sabahleyin.
+tur-zarf-3: Yer-yön zarfı ek almaz. “Aşağı” sözcüğünün ekine bak. // Aşağı-ya, aşağı-da ve aşağı-dan ek almış, isim olmuş. // “Aşağı atladı” cümlesinde ek yok. Zarf budur.
+tur-zarf-4: “İyi” neyi anlatıyor? İsmi mi, fiili mi? // İyi insanlar, iyi oyuncu, iyi fikir: ismi anlatıyor, sıfattır. // “Nasıl oynadın?” İyi. Fiili anlatıyor, zarftır.
+tur-zarf-5: Cümle soru soruyor. Hangi sözcükle? // “Neden” saklama işinin sebebini soruyor. // Fiili soru yoluyla anlatan sözcük soru zarfıdır.
+tur-zarf-6: Fiile iki soru sor: Ne zaman? Ne kadar? // Ne zaman yoruldum? Dün: zaman zarfı. // Ne kadar yoruldum? Çok: miktar zarfı.
+tur-istek-1: Hangi cümlede kişi içinden bir şey diliyor? // “Olursa gideriz” koşul, diğerleri bilgidir. // “Ah, bir tatil olsa!” bir dilektir.
+tur-istek-2: Yemek yemiyorsa en azından ne yapsın? // Oysa, çünkü ve meğerse anlama uymuyor. // “Hiç olmazsa” anlamındaki söz: bari.
+tur-istek-3: Kitabı satmış. Şimdi mutlu mu? // “Keşke satmasaydım” yapılan işe üzülmektir. // Bu pişmanlıktır.
+tur-istek-4: “Hadi” ile başlayan cümle seni bir şeye çağırıyor. // Zorla değil, birlikte yapmak istiyor. // -elim eki istek bildirir.
+tur-istek-5: Bir işin öteki işe bağlı olduğu cümleyi ara. // Ah, keşke ve “şöyle bir” dilek bildirir. // Dinç kalkmak erken yatmaya bağlı. Bu koşuldur.
+tur-istek-6: Kibarca isteyen cümle hangisi? // “Kapat!” emirdir, “kapandı” bilgidir. // “Kapatır mısın?” soruyla kibarca istiyor: rica.
+tur-sayi-1: Yazıyla yazılan sayıların arasında ne olur? // Kesme, kısa çizgi ya da bitişik yazım yanlış. // Her sözcük ayrı yazılır: otuz iki.
+tur-sayi-2: “Yanlış” sorulmuş. Nokta zaten “-üncü” demektir. // 4. kat, 4’üncü kat ve dördüncü kat doğrudur. // Nokta ile -üncü eki birlikte yazılmaz.
+tur-sayi-3: Öğretmenin sözü hiç değiştirilmeden yazılmış. // Aynen aktarılan söz bir işaretin içine alınır. // Bu işaret tırnaktır.
+tur-sayi-4: Ayraç içini sil ve cümleyi oku. // “Ankara kalabalık bir şehirdir.” Cümle bozulmadı. // Ayraç içindeki söz ek açıklamadır.
+tur-sayi-5: “İkişer” paylaştırma bildirir. Rakamla yazılır mı? // Paylaştırma sayıları rakamla yazılmaz. // Yazıyla yazılınca da kesme konmaz: ikişer.
+tur-sayi-6: Saat, tarih ve ölçüyü nasıl yazarız? // Bin bir gece, dört gözle, iki yüzlü kalıplaşmış sözlerdir, yazıyla yazılır. // Saat rakamla yazılır: 14.30.
+tur-hikaye-1: “Nerede?” diye sor ve ilk cümleyi oku. // “O sabah iskelede sis vardı.” // Yer iskeledir.
+tur-hikaye-2: Bizi meraklandıran olay ne? // Dede her gün bu saatte dönermiş, bugün gecikmiş. // Sorun, dedenin siste gecikmesidir.
+tur-hikaye-3: Fiiller “ben” diye mi, “o” diye mi anlatıyor? // Arıyordu, başladı, buldu. Hepsi “o”. // Anlatıcı 3. kişidir.
+tur-hikaye-4: Zehra korkuyor muydu? Yine de ne yaptı? // “Korkusunu yenip” çanı çaldı. // Korkusunu yenen kişi cesurdur.
+tur-hikaye-5: Bölümün adı sorunun içinde saklı. // Serim tanıtır, düğüm merak uyandırır. // Sorunun çözüldüğü bölüm çözümdür.
+tur-hikaye-6: Pencereden kim baktı? // Baktım, fırladım: ben. // “Ben” diye anlatan 1. kişidir.
+tur-olumsuz-1: Uyumuş mu? Dinlenmiş mi? // “Hem … hem” iki işi de olumlu yapar. // “Ne … ne” iki işi de olumsuz yapar: uyumadı, dinlenmedi.
+tur-olumsuz-2: Sınır koyan sözcüğü ara. // “Herkes” sınır koymaz. “Gitmedim” olumsuzdur, sınırlama değildir. // “Yalnızca akrabalar” sözü başkalarını dışarıda bırakır.
+tur-olumsuz-3: “Güya” sözü inanmayı mı, inanmamayı mı gösterir? // Söz verilmiş ama yerine gelmemiş. // Demek ki yardım etmemiş.
+tur-olumsuz-4: Kahvaltı yapılmış mı? // “Yapmadan” yapmayarak demektir. // Ek olumsuzluk bildirir.
+tur-olumsuz-5: “Altıya kadar” dediyse altıdan sonra ne olur? // Söz süreyi altıda bitiriyor. // Yedide kütüphanede olmaz.
+tur-olumsuz-6: Fiilde olumsuzluk eki yok ama anlamı “hayır”. Hangisi? // “Bitirmedim” biçimce de olumsuz, “bitirdim” olumlu. “Bitti mi acaba?” gerçek bir sorudur. // “Kim bitirebilir?” sorusunun cevabı “kimse”dir. Anlamca olumsuzdur.
+deneme-1-1: Seksen yaşındaki biri bu ağacın cevizini yiyebilir mi? // Yiyemeyeceğini biliyor ama yine de dikiyor. // Başkaları onun için dikmiş, o da başkaları için dikiyor. // Emeğinin karşılığını hemen beklemiyor.
+deneme-1-2: Metinde sayı var mı? İki şey kıyaslanıyor mu? // “Elli kişi”, “otuzdan fazla araç”: sayısal veri. // Otobüs ile otomobil “ise” ile kıyaslanmış: karşılaştırma.
+deneme-1-3: “İçin” yerine “-den dolayı” koymayı dene. // “Üşümemek için” amaç, “çalışırsan” koşul, “daha uzun” karşılaştırmadır. // Yollar buzlandığından dolayı okullar tatil edildi. Bu neden-sonuçtur.
+deneme-1-4: “Yanlış” sorulmuş. Fiilin zamanına bak: sula-dı-k. // -k biz kişisini, bahçe-miz iyeliği, ağaç-lar çoğulu gösterir. Bunlar doğru. // -dı geçmiş zamandır, gelecek zaman değil.
+deneme-1-5: Her boşluk için iki yandaki düşünceye bak. // Kolay ama gürültülü: zıtlık, ancak. // Gürültü yorar, o yüzden köye kaçarız: sonuç, bu yüzden.
+deneme-2-1: Metin neyi neye bağlıyor? // Ekran uykuyu geciktiriyor. // Uykusuz beyin öğrendiklerini düzenleyemiyor. // Anahtarlar: uyku, ekran, öğrenme.
+deneme-2-2: Öneriyi kim yapıyor? // “Uzmanlar … önerir.” // Güvenilir kişinin sözü kullanılmış: uzman görüşüne başvurma.
+deneme-2-3: Dere türkü söyler mi, dağ dinler mi? // Bunları insan yapar. // İnsan özelliği doğaya verilmiş: kişileştirme.
+deneme-2-4: İki cümleyi ayrı ayrı incele. // Kara bulut ipucu, “başlar” tahmin. // “Düşüncesiz davrandım” diyen kendini eleştiriyor. // Sıra: tahmin, öz eleştiri.
+deneme-2-5: Şiir okuyanlar bir grup, şarkı söyleyenler bir grup. // Grupların içinde zaten virgül var. // İki grubu noktalı virgül ayırır.
+deneme-3-1: Özette olayın başı ve sonu olmalı, küçük ayrıntı olmamalı. // Mavi forma ayrıntıdır, koşmayı da bırakmamış. // Sonuncu oldu, çalıştı, birinci oldu. Bunu anlatan cümle özettir.
+deneme-3-2: İki dizeyi de hecele. // Yağ-mur ya-ğar in-ce in-ce: 8. // Gül a-çı-lır gün ge-lin-ce: 8. // “ince” ile “gelince” benzer seslerle bitiyor, ölçü de var.
+deneme-3-3: Sofra kurulurken misafirler gelmiş miydi? // “Gelmeden” daha gelmemişken demektir. // Önce sofra kuruldu, sonra misafirler geldi.
+deneme-3-4: Yazım yanlışı OLAN cümleyi arıyorsun. // Tertemiz, bembeyaz ve güpegündüz bitişik, doğru. // Mas mavi yanlış, doğrusu masmavi.
+deneme-3-5: Kapı ve anahtar gerçek mi, bir şeyi mi anlatıyor? // Kapı sorunu, anahtar çözümü anlatıyor. // “Vazgeçme” azimli ol demek. // Azimle her sorun çözülebilir.
+deneme-4-1: “Gelemez” sorulmuş. Aradı ama bulamadı: zıtlık. // Ama, fakat ve yine de zıtlık bildirir, uyar. // Çünkü neden bildirir, buraya gelemez.
+deneme-4-2: “Nereye?” sorusunun cevabı olup ek almayan sözcüğü bul. // Hemen ne zaman, montunu neyi sorusunun cevabıdır. // Nereye çıkınca? Dışarı. Ek almamış, yer-yön zarfıdır.
+deneme-4-3: Nokta ile ek yan yana gelmiş mi? // İkinci, 2’nci ve 2. doğru yazılmıştır. // 2.’nci hem nokta hem ek almış, yanlıştır.
+deneme-4-4: İki olumsuzluk yan yana gelirse ne olur? // “Yüzülür mü hiç?” yüzülmez demek. “Ne … ne” ve “güya” da olumsuzdur. // “Sevinmedim değil” sözünde iki olumsuzluk var. // Anlamı: sevindim. Olumludur.
+deneme-4-5: Sorun çözülmüş mü? // Karanlık, ses, korku: merak uyandırıyor. // Henüz çözülmemiş. Bu bölüm düğümdür.
+deneme-5-1: Dede işini ertelemezmiş. Savsaklayan ne yapar? // Savsaklayınca “yarın iki işin olur” diyor. // Demek iş yarına kalıyor: önemsemeyip geciktirmek.
+deneme-5-2: “Siz de onlara katılın” diyor. Onlar kim? // On aileden sekizi, yani çoğunluk. // Kalabalığa katılman isteniyor: çoğunluğa uyma.
+deneme-5-3: Hangisini kitabı açıp kontrol edebilirsin? // Akıcı, en güzel ve sevmeli kişisel görüştür. // Sayfa sayısı kanıtlanabilir. Nesneldir.
+deneme-5-4: Tırnak içindeki söz kimin? // Yunus Emre’nin sözü düşünceyi desteklemek için verilmiş. // Tanınan birinin sözünden yararlanmak tanık göstermedir.
+deneme-5-5: Bir iş öteki olmadan olmuyor mu? // “Gitmek için” amaç, “yorulduğu için” neden, “daha büyük” karşılaştırmadır. // Sinema, ödevin bitmesine bağlı. -se eki koşul bildirir.
+deneme-6-1: İlk gün ile bugünü karşılaştır. // İlk gün tek başınaydı. // Bugün ona yer ayırmışlar ve soru soruyorlar. // Yeni okuluna alışmaya başlamış.
+deneme-6-2: “Yanlış” sorulmuş. Önce heceleri say. // De-re a-kar taş-la-ra: 7 hece. // İki dize var, “taşlara” ile “kuşlara” benziyor, dere selam söylüyor. // 8 heceli demek yanlıştır.
+deneme-6-3: “Yaparken” sözündeki -ken ne anlatır? // Biri sürerken öteki de yapılmış. // İki iş aynı sırada olmuş.
+deneme-6-4: Eğik çizgiyi tarihte görmüş müydün? // Cümle sonuna ya da seslenmeden sonra eğik çizgi konmaz. // Gün, ay ve yıl arasına konur: 23/04/2026.
+deneme-6-5: “Rica etsem” ne zaman söylenir? // Tebrik, özür ya da uyarı yok. // Kişi pencerenin açılmasını kibarca istiyor.
+deneme-7-1: Neden serin olmuş? Pencere açık. // İsteğini açıkça söylemiyor. // Pencerenin kapanmasını istiyor.
+deneme-7-2: Fiile sor: Nasıl yanıtladı? // Küçük kızı, zor soruyu anlatıyor. Bunlar sıfattır. // Nasıl yanıtladı? Hızlıca. Durum zarfı budur.
+deneme-7-3: “Keşke” olmuş bir şey için mi, olmamış bir şey için mi söylenir? // Diğer üç cümle olmuş işleri anlatıyor. // Tatil uzun olmamış, kişi bunu istiyormuş.
+deneme-7-4: Her seçenekte sayının yazılışını kontrol et. // Yirmibeş yanlış, doğrusu yirmi beş. Üçyüz elli yanlış, doğrusu üç yüz elli. // 5.’inci hem nokta hem ek almış, yanlış. // 14.30’da doğru yazılmıştır.
+deneme-7-5: Çok çalışınca ne beklersin? // Yüksek not beklenir. // Not alamamış, beklenenin tersi olmuş. “Rağmen” bunu gösterir.
+deneme-8-1: Damla ile kitap okuyanın ortak yanı ne? // İkisi de küçük ama her gün tekrarlanan işler. // Sonunda büyük sonuç çıkıyor. // Ana düşünce: küçük ama düzenli adımlar büyük sonuç getirir.
+deneme-8-2: Dört sıra çiz, kesin olanları yerleştir. // 1. sıra Defne, 4. sıra Cem. // Kalan iki yer Ada ve Bora’nın. // Ada, Bora’dan önce: 2. sıra Ada.
+deneme-8-3: Hangi cümle tamamlanmamış, devam edebilir? // Başkent cümlesi bitmiş: nokta. Adın ne: soru işareti. // Alınanlar sayılıyor ve devamı var: üç nokta.
+deneme-8-4: “Yalnızca” gibi bir söz ara. // “Kimse girmedi” olumsuzdur ama sınır koymaz. “Ben de” ekleme bildirir. // “Yalnızca görevliler” sözü sınır koyar.
+deneme-8-5: “Gibi” sözcüğünü bul. // Şarkı söyleyen rüzgâr kişileştirme, bin kere abartmadır. // Ağlarken güldürmek karşıtlıktır. // Tilki gibi: benzetme.
+tur1: Elif ilk günlerde nasıldı, şimdi nasıl? // Önce sıkılıyordu, sonra zamanın geçtiğini fark etmez oldu. // Şimdi okumadan uyuyamıyor, yani alışkanlık olmuş. // Asıl düşünce: düzenli yapılan iş alışkanlığa dönüşür.
+tur2: “Çıkarılamaz” sorulmuş. Metinde kanıtı olmayanı bul. // Sıkıldığı, akşam okuduğu ve değiştiği yazıyor. // Hangi tür kitabı sevdiği hiç yazmıyor.
+tur3: Hangisinde gerçekten kırılan bir nesne yok? // Bardak, dal ve ceviz gerçekten kırılır. // Kalp kırılmaz, üzülür. Bu mecaz anlamdır.
+tur4: “Neden?” diye sor, cevap gerçekleşmiş bir olay olsun. // “Kazanmak için” amaç, “gelirsen” koşul, “kadar” karşılaştırmadır. // Maç neden ertelendi? Yağmur yağdığı için.
+tur5: De, mi ve “herkes” yazımına bak. // Bende yanlış, doğrusu ben de. Herkez yanlış, doğrusu herkes. // Gelecekmisin yanlış, doğrusu gelecek misin. // “Ben de izledim” doğru yazılmış.
+tur6: İki ayraç var: biri sıralamanın içinde, biri cümlenin sonunda. // Elma, armut: sıralananların arasına virgül konur. // Cümle bitmiş: nokta konur.

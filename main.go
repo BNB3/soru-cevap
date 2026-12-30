@@ -6,7 +6,7 @@
 package main
 
 import (
-	"embed"
+	_ "embed"
 	"encoding/json"
 	"fmt"
 	"io"
@@ -30,11 +30,6 @@ var konular json.RawMessage
 
 //go:embed icerik/testler.json
 var testler json.RawMessage
-
-// Hazır denemelerin kâğıt hâli. pdf.js üretir.
-//
-//go:embed pdf/*.pdf
-var pdfler embed.FS
 
 const shareName = "Cozgu-Kayitlar"
 
@@ -278,16 +273,6 @@ func handler() http.Handler {
 		w.Header().Set("Cache-Control", "no-store")
 		w.Header().Set("X-Frame-Options", "DENY")
 		w.Write(page)
-	})
-	m.HandleFunc("GET /pdf/{ad}", func(w http.ResponseWriter, r *http.Request) {
-		b, err := pdfler.ReadFile("pdf/" + r.PathValue("ad"))
-		if err != nil {
-			http.NotFound(w, r)
-			return
-		}
-		w.Header().Set("Content-Type", "application/pdf")
-		w.Header().Set("Content-Disposition", `attachment; filename="Cozgu-`+r.PathValue("ad")+`"`)
-		w.Write(b)
 	})
 	m.HandleFunc("GET /api/ping", func(w http.ResponseWriter, r *http.Request) {
 		writeJSON(w, map[string]bool{"ok": true})

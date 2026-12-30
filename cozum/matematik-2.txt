@@ -1,0 +1,130 @@
+mat-oran-1: Oran “kızların sınıf mevcuduna” diye sorulmuş. Mevcut kaç kişi? // Mevcut: 10 + 15 = 25. // Kızlar / mevcut = 10/25. // 5’e bölerek sadeleştir: 2/5. // 2/3, kızların erkeklere oranıdır.
+mat-oran-2: Birim oran, 1 saatte gidilen yoldur. // 4 saatte 320 km. // 1 saatte 320 ÷ 4 = 80 km. // Birim oran 80 km/saat.
+mat-oran-3: Birimleri eşitlemeden oran yazılmaz. 1 metre kaç cm? // 1 m = 100 cm. // Oran 40/100. // 20’ye bölerek sadeleştir: 2/5.
+mat-oran-4: Pay ve paydayı aynı sayıyla çarpınca oran değişmez. // 3 × 5 = 15 ve 4 × 5 = 20. Yani 3/4 = 15/20. // 12/15 = 4/5, 6/12 = 1/2 olur. // 9/16’da pay 3 ile, payda 4 ile çarpılmış, bu yüzden denk değil.
+mat-oran-5: Her paket için bir kalemin fiyatını bul. // 70 ÷ 10 = 7 TL. // 40 ÷ 5 = 8 TL. // 36 ÷ 4 = 9 TL. // 15 ÷ 2 = 7,5 TL. // En ucuzu 7 TL ile 10’lu pakettir.
+mat-oran-6: Mavi 2 iken 10 olmuş. Kaç katına çıkmış? // 10 ÷ 2 = 5 kat. // Beyaz da 5 katına çıkmalı: 5 × 5 = 25 litre. // 13 bulduysan 8 eklemişsindir. Oranda toplama değil çarpma yapılır.
+mat-oranti-1: Orantıda çapraz çarpımlar eşittir. // Çapraz çarp: 6 × x = 8 × 9. // 8 × 9 = 72. // x = 72 ÷ 6 = 12.
+mat-oranti-2: Önce bir işçinin kaç metre ördüğünü bul. // 1 işçi: 20 ÷ 4 = 5 metre. // 7 işçi: 7 × 5 = 35 metre.
+mat-oranti-3: Doğru orantıda y’yi x’e bölünce hep aynı sayı çıkar. // 4 ÷ 1 = 4, 8 ÷ 2 = 4, 12 ÷ 3 = 4. Hep aynı. // 4, 5, 6 satırında hep 1 artıyor ama bölümler 4, 2,5 ve 2. Bu doğru orantı değil. // 1, 4, 9 satırında bölümler 1, 2, 3 olur, o da değil.
+mat-oranti-4: Haritadaki her 1 cm için 5 km say. // 7 cm için 7 × 5 = 35 km.
+mat-oranti-5: Bir kurabiyeye kaç gram un düşüyor? // 250 ÷ 10 = 25 gram. // 24 kurabiye: 24 × 25 = 600 gram.
+mat-oranti-6: Biri 2 katına çıkınca öteki de tam 2 katına çıkan seçeneği ara. // 1 kalem 10 TL ise 2 kalem 20 TL eder. Bu doğru orantıdır. // Hız 2 katına çıkarsa süre yarıya iner, bu ters orantıdır. // Takside açılış ücreti olduğu için yol 2 katına çıkınca ücret tam 2 katı olmaz. // Yaş 2 katına çıkınca boy 2 katına çıkmaz.
+mat-yuzde-1: Önce %10’unu bul, bu kolaydır. // %10’u: 150 ÷ 10 = 15. // %30’u bunun 3 katı: 15 × 3 = 45.
+mat-yuzde-2: Soru indirimi değil, yeni fiyatı istiyor. // %10’u: 600 ÷ 10 = 60 TL. %20’si 120 TL. // Yeni fiyat: 600 − 120 = 480 TL. // 120 yalnızca indirim miktarıdır.
+mat-yuzde-3: Kesri yaz, sonra paydayı 100 yap. // Başarı: 20/25. // 25 × 4 = 100 olduğu için payı da 4 ile çarp: 20 × 4 = 80. // 80/100, yani %80.
+mat-yuzde-4: %40’tan önce %10’a, sonra %100’e git. // %40’ı 60 ise %10’u 60 ÷ 4 = 15. // %100’ü 15 × 10 = 150. // Sayı 60’tan büyük olmalı, 24 bu yüzden olamaz.
+mat-yuzde-5: İkinci yüzde, yeni fiyat üzerinden alınır. // Zam: 100 TL’nin %10’u 10 TL. Yeni fiyat 110 TL. // İndirim: 110 TL’nin %10’u 11 TL. // Son fiyat: 110 − 11 = 99 TL. Başa dönmez.
+mat-yuzde-6: Yüzde kızlar için verilmiş, erkekler soruluyor. // %10’u 4 kişi, %60’ı 6 × 4 = 24 kız. // Erkekler: 40 − 24 = 16.
+mat-olasilik-1: 4’ten büyük demek 4 dâhil değil demektir. // Zarda 6 sonuç var. // 4’ten büyük olanlar 5 ve 6, yani 2 sonuç. // Olasılık 2/6, sadeleşince 1/3. // 4’ü de sayarsan 1/2 bulursun, bu yanlıştır.
+mat-olasilik-2: Olay ile tümleyeninin olasılıkları toplamı 1’dir. // 1’i 7/7 diye yaz. // 7 − 2 = 5, yani 5/7.
+mat-olasilik-3: İstenen durum sayısını, tüm durum sayısına böl. // Torbada 4 + 6 = 10 top var. // Yeşil olan 6: olasılık 6/10. // 2’ye bölünce 3/5.
+mat-olasilik-4: Olasılık en az kaç, en çok kaç olabilir? // İmkânsız olayın olasılığı 0, kesin olayın 1’dir. // Diğer bütün olasılıklar ikisinin arasındadır. // 1,2 sayısı 1’den büyük, olasılık olamaz.
+mat-olasilik-5: Ünlü harfler a, e, ı, i, o, ö, u, ü. // K, İ, T, A, P: 5 kart var. // Ünlüler İ ve A: 2 kart. // Olasılık 2/5.
+mat-olasilik-6: Bütün sonuçları yaz. Birinci para ve ikinci para ayrı ayrı düşünülür. // Sonuçlar: YY, YT, TY, TT. Toplam 4. // İkisi de tura olan yalnız TT, yani 1 sonuç. // Olasılık 1/4. YT ve TY’yi tek sayarsan yanlışlıkla 1/3 bulursun.
+mat-olay-1: Ayrık olaylar aynı anda gerçekleşemez. Ortak sonuç ara. // 3 tek sayıdır, 2 çift sayıdır. Bu seçeneklerde ortak sonuç var. // 4’ten küçükler 1, 2, 3. Tekler 1, 3, 5. Ortak olan 1 ve 3. // Çiftler 2, 4, 6. 5 bunların içinde yok. Bu iki olay ayrıktır.
+mat-olay-2: Her olayın kaç sonucu olduğunu say. // 1 gelmesi 1 sonuç, asal gelmesi 2, 3, 5 yani 3 sonuç. // Tek gelmesi 3 sonuç, 5’ten küçük gelmesi 4 sonuç. // Çift gelmesi 3 sonuç, 6 gelmesi 1 sonuç. // 3’ten küçük 1, 2 ve 4’ten büyük 5, 6. İkisi de 2 sonuç, olasılıklar eşit.
+mat-olay-3: Bir şey aynı anda hem olup hem olmayabilir mi? // Tümleyen, olayın gerçekleşmemesidir. // İkisi birlikte olamaz, yani ortak sonuçları yoktur. Ayrıktırlar. // Olasılıkları her zaman eşit değildir ve toplamları 0 değil 1’dir.
+mat-olay-4: İki listeyi yaz, ikisinde de olanı bul. // Çift sayılar: 2, 4, 6, 8, 10. // 5’in katları: 5, 10. // Her iki listede olan 10’dur.
+mat-olay-5: Sayısı eşit olan renkleri ara. // Kırmızı 3, mavi 3, sarı 2 top. // Kırmızı ve mavinin sayısı aynı, olasılıkları da aynı: 3/8. // Sarının olasılığı 2/8’dir, daha azdır.
+mat-olay-6: Bir öğrencide iki özellik birden bulunabilir mi? // Bir öğrenci aynı anda hem 12 hem 13 yaşında olamaz. // İki ayda doğamaz, iki sınıfta birden olamaz. Bunlar ayrıktır. // Ama hem kız hem gözlüklü olabilir. Bu iki olay ayrık olmayabilir.
+mat-cebir-1: Yalnız benzer terimler toplanır. x’li ya da a’lı terimleri bir yana, sayıları bir yana al. // a’lı terimler: 5a − 2a = 3a. // Sayılar: 3 + 4 = 7. // Sonuç 3a + 7. Bunu 10a yapamazsın, çünkü 3a ile 7 benzer değildir.
+mat-cebir-2: Ayracın önündeki 3, içerideki her terimle çarpılır. // 3 × x = 3x. // 3 × 2 = 6, işaret eksi. // Sonuç 3x − 6.
+mat-cebir-3: x yerine 4 yaz. 2x, 2 çarpı x demektir. // 2 × 4 = 8. // 8 + 5 = 13. // 29 bulduysan 2x’i 24 sanmışsındır.
+mat-cebir-4: Karenin 4 eş kenarı var. // Çevre: 4 × (x + 2). // 4 × x = 4x ve 4 × 2 = 8. // Sonuç 4x + 8.
+mat-cebir-5: Ayracın önündeki eksi, içerideki her terimin işaretini değiştirir. // Ayracı aç: 6x + 4 − 2x − 1. // x’liler: 6x − 2x = 4x. // Sayılar: 4 − 1 = 3. // Sonuç 4x + 3. 4x + 5 bulduysan 1’in işaretini değiştirmemişsindir.
+mat-cebir-6: Defterlerin parasını ve kalemin parasını ayrı yaz. // Bir defter x TL, 5 defter 5x TL. // Kalem 20 TL. // Toplam 5x + 20. 5x ile 20 benzer olmadığı için 25x olmaz.
+mat-denklem-1: x’i yalnız bırak. −9’u yok etmek için ne yaparsın? // İki tarafa 9 ekle: x = 14 + 9. // 14 + 9 = 23. // Kontrol: 23 − 9 = 14.
+mat-denklem-2: Önce +1’den kurtul, sonra 4’e böl. // İki taraftan 1 çıkar: 4x = 28. // 4’e böl: 28 ÷ 4 = 7. // Kontrol: 4 × 7 + 1 = 29.
+mat-denklem-3: x’lileri bir tarafa, sayıları öteki tarafa topla. // İki taraftan 2x çıkar: 3x − 4 = 11. // İki tarafa 4 ekle: 3x = 15. // x = 15 ÷ 3 = 5. // Kontrol: 5 × 5 − 4 = 21 ve 2 × 5 + 11 = 21.
+mat-denklem-4: Cümleyi denkleme çevir. “3 katının 4 eksiği” nasıl yazılır? // Denklem: 3x − 4 = 20. // 4 ekle: 3x = 24. // 3’e böl: x = 8. // Kontrol: 8 × 3 − 4 = 20.
+mat-denklem-5: Küçük olana x de. Ali ne olur? // Kardeş x, Ali 2x. // Toplam: x + 2x = 3x = 21. // x = 21 ÷ 3 = 7. Bu, kardeşin yaşıdır. // Ali: 2 × 7 = 14. Soru Ali’yi istiyor.
+mat-denklem-6: Çevrenin yarısı, bir kısa ve bir uzun kenarın toplamıdır. // 26 ÷ 2 = 13. // Kısa kenar x, uzun kenar x + 3: 2x + 3 = 13. // 2x = 10, x = 5 cm. // Kontrol: 5 + 8 = 13.
+mat-esitsizlik-1: “Fazlası” toplama, “küçüktür” ise < demektir. // Sayının 2 fazlası: x + 2. // 9’dan küçük: < 9. // İfade x + 2 < 9. 2x < 9 “2 katı” demek olurdu.
+mat-esitsizlik-2: Denklem gibi çöz. x’in yanındaki 3’ten kurtul. // İki tarafı 3’e böl: 15 ÷ 3 = 5. // 3 pozitif olduğu için işaret değişmez: x < 5.
+mat-esitsizlik-3: ≥ işareti “büyük ya da eşit” demektir. // x, 4’e eşit olabilir. // 4’ten küçük olamaz. // En küçük değer 4’tür. İşaret > olsaydı 5 olurdu.
+mat-esitsizlik-4: Eksi bir sayıya bölünce eşitsizlik işaretine ne olur? // İki tarafı −3’e böl: 12 ÷ (−3) = −4. // Eksi sayıya böldüğün için < işareti > olur. // x > −4. // Dene: x = 0 için 0 < 12 doğru, 0 da −4’ten büyük.
+mat-esitsizlik-5: Toplam ağırlık 320’yi geçmemeli. // 320 ÷ 80 = 4. // 4 kişi tam 320 kg eder, “en çok 320” olduğu için binebilir. // 5 kişi 400 kg eder, olmaz.
+mat-esitsizlik-6: Önce x’i bul, sonra 0’dan büyük tam sayıları say. // 1 çıkar: 2x ≤ 8. // 2’ye böl: x ≤ 4. // Pozitif tam sayılar 1, 2, 3, 4. Toplam 4 tane. 0 pozitif değildir.
+mat-ispat-1: n yerine 1 ve 2 yaz, seçenekleri dene. // n = 1: n + 1 = 2, çift çıktı. // n = 2: 3n = 6, çift çıktı. // 2n her zaman çifttir. // Çift bir sayının 1 fazlası tektir: 2n + 1 her zaman tek olur.
+mat-ispat-2: 3’ün katı olup tek olmayan bir sayı bul. // 3, 9 ve 15 hem 3’ün katı hem tek. Cümleyi çürütmez. // 6 da 3’ün katı ama çift. // Tek bir ters örnek cümleyi çürütür.
+mat-ispat-3: Sonuç 2 çarpı bir tam sayı. Böyle sayılara ne denir? // Toplam 2(n + m + 1) diye yazılmış. // 2 ile çarpılan her tam sayı çifttir. // Dene: 3 + 5 = 8, 7 + 1 = 8. Her zaman çift çıkar.
+mat-ispat-4: Üç sayıyı topla. n’leri ve sayıları ayrı topla. // n + n + n = 3n. // 1 + 2 = 3. // Toplam 3n + 3. Dene: 4 + 5 + 6 = 15 ve 3 × 4 + 3 = 15.
+mat-ispat-5: “Her zaman doğrudur” diyen birini susturmak için kaç örnek yeter? // Cümle “her zaman” diyorsa, tutmayan bir örnek bile onu bozar. // Bu yüzden 1 ters örnek yeter.
+mat-ispat-6: Her sayının karesini al, kendisiyle karşılaştır. // 2 × 2 = 4, 5 × 5 = 25, (−3) × (−3) = 9. Hepsi kendisinden büyük. // 1 × 1 = 1. Kendisine eşit, büyük değil. // Cümleyi 1 çürütür.
+mat-algoritma-1: Bu şeklin iki ucundan “evet” ve “hayır” okları çıkar. // Oval başlangıç ve bitişi gösterir. // Paralelkenar bilgi alma ve yazdırmayı, dikdörtgen işlemi gösterir. // Karar için eşkenar dörtgen kullanılır.
+mat-algoritma-2: Adımları sırayla uygula. // Sayı 6. 3 ile çarp: 6 × 3 = 18. // 4 çıkar: 18 − 4 = 14.
+mat-algoritma-3: Önce toplama yapılıyor, sonra hepsi 5 ile çarpılıyor. // Sayıya 2 ekle: x + 2. // Hepsini 5 ile çarp: 5(x + 2). // Ayraç koymazsan 5x + 2 olur, bu yalnız x’i çarpar.
+mat-algoritma-4: Sondan başa git ve ters işlem yap. // Son adım 1 eklemekti, 1 çıkar: 21 − 1 = 20. // Ondan önce 4 ile çarpılmıştı, 4’e böl: 20 ÷ 4 = 5. // Kontrol: 5 × 4 + 1 = 21.
+mat-algoritma-5: 50, 50’den küçük mü? // 50, 50’ye eşittir, küçük değildir. // Koşul sağlanmadı, “değilse” kısmına geç. // Ekrana “geçti” yazılır.
+mat-algoritma-6: Çift sayıyı tek sayıdan ayıran şey nedir? // Çift sayılar 2’ye kalansız bölünür. // Karar kutusundaki soru evet ya da hayır diye cevaplanmalı. // Doğru soru: 2’ye bölümünden kalan 0 mı? // 3 de 2’den büyük ve pozitiftir ama tektir, öbür sorular işe yaramaz.
+mat-daire-1: Dairenin alanı π × yarıçap × yarıçaptır. // 4 × 4 = 16. // 3 × 16 = 48 cm². // 24 çevredir: 2 × 3 × 4 = 24.
+mat-daire-2: Sana çap verilmiş. Önce yarıçapı bul. // Yarıçap: 20 ÷ 2 = 10 cm. // 10 × 10 = 100. // Alan: 3,14 × 100 = 314 cm². // Çapı kullanırsan yanlışlıkla 1256 bulursun.
+mat-daire-3: Geriye doğru git: önce π’ye böl. // 108 ÷ 3 = 36. // Hangi sayının kendisiyle çarpımı 36? 6 × 6 = 36. // Yarıçap 6 cm’dir. 36 yarıçapın karesidir.
+mat-daire-4: Yarıçapı 1 ve 2 olan iki daire düşün. // Yarıçap 1: alan 3 × 1 × 1 = 3. // Yarıçap 2: alan 3 × 2 × 2 = 12. // 12 ÷ 3 = 4. Alan 4 katına çıkar.
+mat-daire-5: En büyük dairenin çapı, karenin kenarına eşittir. // Karenin alanı: 10 × 10 = 100 cm². // Yarıçap 5 cm. Daire: 3 × 5 × 5 = 75 cm². // Dışarıda kalan: 100 − 75 = 25 cm².
+mat-daire-6: Büyük daireden küçük daireyi çıkar. // Büyük: 3 × 5 × 5 = 75 m². // Küçük: 3 × 3 × 3 = 27 m². // Yol: 75 − 27 = 48 m². Yarıçapları çıkarıp 2 ile hesaplarsan 12 bulursun, bu yanlıştır.
+mat-dilim-1: Tam daire 360 derecedir. // Kesri yaz: 120/360. // 120’ye böl: 1/3. // 360 ÷ 120 = 3, yani 3 dilim daireyi tamamlar.
+mat-dilim-2: Önce bütün dairenin alanını bul, sonra dilimin kaçta kaç olduğuna bak. // Yarıçap 4 cm: 3 × 4 × 4 = 48 cm². // Açı 90 derece, dairenin 1/4’ü. // 48 ÷ 4 = 12 cm².
+mat-dilim-3: Yay, çevrenin bir parçasıdır. Alan değil çevre hesapla. // Çevre: 2 × 3 × 12 = 72 cm. // 360 ÷ 30 = 12, yani yay çevrenin 1/12’si. // 72 ÷ 12 = 6 cm.
+mat-dilim-4: 360 dereceyi dilimlere paylaştır. // 360 ÷ 8 = 45 derece.
+mat-dilim-5: 72 derece dairenin kaçta kaçıdır? // 360 ÷ 72 = 5, yani dilim dairenin 1/5’i. // 100 ÷ 5 = 20 cm².
+mat-dilim-6: Dilimin çevresi üç parçadır: yay ve iki yarıçap. // Dairenin çevresi: 2 × 3 × 4 = 24 cm. // Yay bunun 1/4’ü: 24 ÷ 4 = 6 cm. // İki yarıçap: 4 + 4 = 8 cm. // Toplam: 6 + 8 = 14 cm. Yalnız yayı bulursan 6’da kalırsın.
+mat-yamuk-1: İki tabanı topla, yükseklikle çarp, ikiye böl. // Tabanlar: 8 + 14 = 22. // 22 × 4 = 88. // 88 ÷ 2 = 44 cm². 88’de durma, ikiye bölmeyi unutma.
+mat-yamuk-2: Köşegenler çarpılıp ikiye bölünür. // 12 × 7 = 84. // 84 ÷ 2 = 42 cm².
+mat-yamuk-3: Bu soruda köşegen değil, kenar ve yükseklik verilmiş. // Eşkenar dörtgen bir paralelkenardır. Alanı taban × yüksekliktir. // 9 × 6 = 54 cm². İkiye bölmüyoruz.
+mat-yamuk-4: Formülü yaz, bilmediğin yere h koy. // Tabanlar: 7 + 13 = 20. // 20 × h ÷ 2 = 60, yani 10 × h = 60. // h = 60 ÷ 10 = 6 cm.
+mat-yamuk-5: Önce alan, sonra para. // Tabanlar: 20 + 30 = 50. // 50 × 16 = 800, 800 ÷ 2 = 400 m². // Tohum: 400 × 5 = 2000 TL.
+mat-yamuk-6: Alanı 2 ile çarparsan köşegenlerin çarpımını bulursun. // 48 × 2 = 96. // Diğer köşegen: 96 ÷ 8 = 12 cm. // Kontrol: 8 × 12 = 96, 96 ÷ 2 = 48.
+deneme-1-6: Zemin kat 0’dır. İnmek eksi, çıkmak artıdır. // 3 − 5 = −2. Asansör zeminin 2 kat altında. // −2 + 4 = 2. // Asansör 2. kattadır.
+deneme-1-7: Hepsini ondalık yaz. Eksilerde 0’a uzak olan küçüktür. // a = −3/5 = −0,6. // b = −0,5 ve c = −0,7. // En soldaki −0,7, sonra −0,6, sonra −0,5. // Sıra: c < a < b.
+deneme-1-8: Kalan kumaş, bütünün kaçta kaçı? // İlk satıştan sonra kumaşın 2/3’ü kalır. // Bunun 1/4’ü satılınca 3/4’ü kalır: 2/3 × 3/4 = 6/12 = 1/2. // Yarısı 12 metre ise tamamı 12 × 2 = 24 metre.
+deneme-1-9: 8 küp yan yana gelip büyük küp olunca her ayrıtta kaç küp olur? // 2 × 2 × 2 = 8. Her ayrıtta 2 küp var. // Büyük ayrıt: 2 × 3 = 6 cm. // Bir yüz: 6 × 6 = 36 cm². // 6 yüz: 36 × 6 = 216 cm².
+deneme-1-10: Hacmi litreye çevir, sonra dakikaya böl. // Hacim: 60 × 50 × 40 = 120 000 cm³. // 120 000 ÷ 1000 = 120 litre. // Süre: 120 ÷ 8 = 15 dakika.
+deneme-2-6: Önce 5/8’i ondalık yaz. // 5 × 125 = 625 ve 8 × 125 = 1000. 5/8 = 0,625. // 0,2 = 0,200. // 0,625 + 0,200 = 0,825. Virgülleri alt alta tut, 0,645 bulursan 2’yi yanlış basamağa eklemişsindir.
+deneme-2-7: Önce çarpma, sonra toplama yapılır. // İki eksinin çarpımı artıdır: 1 × 4 = 4, 2 × 5 = 10. Kesir 4/10 = 2/5. // Topla: 2/5 + 3/5 = 5/5 = 1.
+deneme-2-8: Önden bakınca küpler yan yana üç sütun olur. // Kule 4 küp yüksekliğinde. // Yanındaki iki küp 1’er yüksekliğinde. // 4 + 1 + 1 = 6 kare.
+deneme-2-9: Taş, hacmi kadar suyu yukarı iter. // Taban alanı: 30 × 20 = 600 cm². // Yükselme: 1200 ÷ 600 = 2 cm. // Yeni yükseklik: 10 + 2 = 12 cm.
+deneme-2-10: Çevredeki bütün kenarların uzunluğu aynı. // 14 kenar var ve her biri 5 cm. // 14 × 5 = 70 cm.
+deneme-3-6: Soru sorulan kişiler şehirdeki herkese benziyor mu? // Spor salonuna gidenler zaten spor yapıyor. // Spor yapmayanlara hiç sorulmamış. // Bu örneklem şehri temsil etmez.
+deneme-3-7: Dört ölçüyü de hesapla, sonra seçeneklere bak. // Toplam: 4 + 6 + 6 + 8 + 11 = 35. Ortalama 35 ÷ 5 = 7. // En çok tekrar eden 6, tepe değer 6. // Ortadaki sayı 6, ortanca 6. Açıklık 11 − 4 = 7. // Doğru cümle: ortalama 7, tepe değer 6.
+deneme-3-8: Ortalama mutlak sapma, notların ne kadar dağıldığını gösterir. // Ortalamalar eşit, bu yüzden başarı farkı söylenemez. // A’nın sapması 3, notlar ortalamaya yakın. // B’nin sapması 9, notlar daha dağınık. // A sınıfının notları birbirine daha yakındır.
+deneme-3-9: Yansımada boyut değişmez. // Dikdörtgenin alanı: 4 × 9 = 36 cm². // Görüntünün alanı da 36 cm²’dir. 26 çevresidir.
+deneme-3-10: Geriye doğru git. Her açıortay açıyı ikiye bölmüştü. // En küçük açı 20 derece. Bölünmeden önce 20 × 2 = 40 derece. // Ondan önce 40 × 2 = 80 derece. // İlk açı 80 derecedir.
+deneme-4-6: 1 dakikada kaç şişe dolduruyor? // 90 ÷ 6 = 15 şişe. // 14 dakikada 14 × 15 = 210 şişe.
+deneme-4-7: İkinci indirim, indirimli fiyat üzerinden yapılır. %35 indirim gibi hesaplama. // 800’ün %25’i 1/4’üdür: 800 ÷ 4 = 200. // Yeni fiyat: 800 − 200 = 600 TL. // 600’ün %10’u 60: 600 − 60 = 540 TL.
+deneme-4-8: Açılış ücretini önce çıkar. // Yalnız yol için ödenen: 215 − 40 = 175 TL. // Her km 25 TL: 175 ÷ 25 = 7 km. // Kontrol: 7 × 25 + 40 = 215.
+deneme-4-9: 5 kırmızı top, bütün topların 1/3’ü. // Bütün toplar: 5 × 3 = 15. // Mavi toplar: 15 − 5 = 10. // 15 bütün topların sayısıdır, soru maviyi istiyor.
+deneme-4-10: Önce bütün bahçenin alanı. // 3 × 10 × 10 = 300 m². // Dörtte biri: 300 ÷ 4 = 75 m².
+deneme-5-6: Artış toplama, düşüş çıkarmadır. // Öğlen: −6 + 9 = 3 derece. // Akşam: 3 − 5 = −2 derece.
+deneme-5-7: 20’yi kaçla çarparsan 100 olur? // 20 × 5 = 100, payı da 5 ile çarp: 7 × 5 = 35. // 35/100 = 0,35.
+deneme-5-8: “İçinde kaç tane var?” sorusu bölmedir. // 3/4 ÷ 1/8 işlemini yap. // İkinciyi ters çevirip çarp: 3/4 × 8 = 24/4. // 24 ÷ 4 = 6 bardak.
+deneme-5-9: Üç farklı yüzün alanını bul, topla, iki katını al. // 8 × 5 = 40, 8 × 4 = 32, 5 × 4 = 20. // 40 + 32 + 20 = 92. // 92 × 2 = 184 cm². 160 hacimdir.
+deneme-5-10: Soru boş kısmı istiyor. // Hacim: 50 × 40 × 30 = 60 000 cm³, yani 60 litre. // 3/5’i dolu ise 2/5’i boş. // 60 ÷ 5 = 12, 12 × 2 = 24 litre. 36 dolu kısımdır.
+deneme-6-6: Her ayrıta kaç şekerleme sığar? // 40 ÷ 5 = 8, 30 ÷ 5 = 6, 20 ÷ 5 = 4. // 8 × 6 × 4 = 192.
+deneme-6-7: Üst yüz yok, 5 yüz var. // Taban: 20 × 10 = 200 cm². // Yan yüzler: 20 × 5 = 100, iki tanesi 200. 10 × 5 = 50, iki tanesi 100. // Toplam: 200 + 200 + 100 = 500 cm².
+deneme-6-8: Ortalamadan toplamı bul. // 5 × 72 = 360. // Dört not: 70 + 75 + 68 + 80 = 293. // Beşinci not: 360 − 293 = 67.
+deneme-6-9: Doğru, nokta ile görüntüsünün tam ortasındadır. // A doğruya 7 cm uzakta. // Yansıması da öbür tarafta 7 cm uzakta. // Aralarındaki uzaklık: 7 + 7 = 14 cm.
+deneme-6-10: Orta dikmedeki noktanın iki uca uzaklığı eşittir. // PA = 13 cm verilmiş. // PB = PA olduğu için PB de 13 cm. // 10 cm bilgisi burada gerekmez.
+deneme-7-6: İki paket için de bir defterin fiyatını bul. // 96 ÷ 3 = 32 TL. // 150 ÷ 5 = 30 TL. // Tanesi ucuz olan 5’li paket daha hesaplı.
+deneme-7-7: %35’i parçalara ayır: %30 ve %5. // %10’u 24, %30’u 24 × 3 = 72. // %5’i 24 ÷ 2 = 12. // 72 + 12 = 84 öğrenci. 156 servisle gelmeyenlerdir.
+deneme-7-8: Önce iki ayracı da aç. İkinci ayracın önünde eksi var. // 3 ile çarp: 6x − 3. // Eksiyi dağıt: − x − 4. // x’liler: 6x − x = 5x. Sayılar: −3 − 4 = −7. // Sonuç 5x − 7.
+deneme-7-9: Önce geriye kaç TL kaldığını bul. // 500 − 120 = 380 TL. // 8 defter 45 × 8 = 360 TL, para yeter. // 9 defter 45 × 9 = 405 TL, para yetmez. // En çok 8 defter.
+deneme-7-10: Tabanları topla, yükseklikle çarp, ikiye böl. // 10 + 16 = 26. // 26 × 7 = 182. // 182 ÷ 2 = 91 cm².
+deneme-8-6: İndirim, zamlı fiyat üzerinden hesaplanır. // Zam: 600’ün %20’si 120. Yeni fiyat 600 + 120 = 720 TL. // İndirim: 720’nin %10’u 72, %20’si 144. // Son fiyat: 720 − 144 = 576 TL.
+deneme-8-7: Kısa kenara x de. Çevrenin yarısını kullan. // 54 ÷ 2 = 27. // x + 2x = 3x = 27, x = 9 m. // Uzun kenar: 2 × 9 = 18 m. // Alan: 9 × 18 = 162 m².
+deneme-8-8: 12’ye kadar 3’er 3’er say. // 3, 6, 9, 12. Toplam 4 kart. // Bütün kartlar 12: olasılık 4/12. // 4’e bölünce 1/3.
+deneme-8-9: Dairenin çapı 20 cm. Yarıçapı kaç? // Kare: 20 × 20 = 400 cm². // Yarıçap 10 cm. Daire: 3 × 10 × 10 = 300 cm². // Kalan: 400 − 300 = 100 cm².
+deneme-8-10: 1 kişiye kaç gram un düşüyor? // 300 ÷ 4 = 75 gram. // 14 kişi: 14 × 75 = 1050 gram.
+mat1: Çarpma, toplama ve çıkarmadan önce yapılır. // 4 × 3 = 12. // İşlem 24 − 12 + 2 oldu. Soldan sağa git: 24 − 12 = 12. // 12 + 2 = 14.
+mat2: Üs, sayının kaç kez kendisiyle çarpıldığını gösterir. // 2 × 2 × 2 = 8. // 5 × 5 = 25. // 8 + 25 = 33. 2³ sayısı 2 × 3 değildir.
+mat3: 5’e bölünmede son basamağa, 3’e bölünmede rakamların toplamına bak. // Sonu 0 ya da 5 olanlar: 125, 130, 135. // Rakam toplamları: 1 + 2 + 5 = 8, 1 + 3 + 0 = 4, 1 + 3 + 5 = 9. // 9, 3’ün katı. Aranan sayı 135.
+mat4: Paydaları eşitle. 4, 3, 8 ve 12 sayıları 24’te buluşur. // 3/4 = 18/24. // 2/3 = 16/24, 5/8 = 15/24, 7/12 = 14/24. // Payı en büyük olan 18/24, yani 3/4.
+mat5: Paydalar farklı, önce eşitle. // Ortak payda 6: 1/2 = 3/6, 1/3 = 2/6. // Payları topla: 3 + 2 = 5. Sonuç 5/6. // Paydaları toplama, 2/5 bu yüzden yanlıştır.
+mat6: Okunan sayfayı bul, sonra bütünden çıkar. // Beşte biri: 40 ÷ 5 = 8 sayfa. // Beşte üçü: 8 × 3 = 24 sayfa okunmuş. // Kalan: 40 − 24 = 16 sayfa.
+mat7: Virgülleri alt alta getir. // 3,5 sayısını 3,50 diye yaz. // 3,50 + 0,75 = 4,25.
+mat8: %25, dörtte bir demektir. // İndirim: 80 ÷ 4 = 20 TL. // Yeni fiyat: 80 − 20 = 60 TL. // 20 yalnız indirimdir.
+mat9: Oranda sıra önemlidir. Önce kızlar, sonra erkekler. // Kesir: 12/18. // 6’ya böl: 12 ÷ 6 = 2, 18 ÷ 6 = 3. // Sonuç 2/3. Ters yazarsan 3/2 olur, bu erkeklerin kızlara oranıdır.
+mat10: Alan için kısa kenar gerekli. Çevrenin yarısını kullan. // 26 ÷ 2 = 13 cm, bir uzun ve bir kısa kenarın toplamı. // Kısa kenar: 13 − 8 = 5 cm. // Alan: 8 × 5 = 40 cm².
+mat11: Tümler açıların toplamı 90, bütünler açıların toplamı 180 derecedir. // 90 − 35 = 55 derece. // 145 bulduysan bütünlerini hesaplamışsındır.
+mat12: Topla, kaç sayı varsa ona böl. // 6 + 8 + 10 + 12 = 36. // 4 sayı var: 36 ÷ 4 = 9.

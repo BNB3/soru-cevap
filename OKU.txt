@@ -9,9 +9,9 @@
 Kayıtlar bu bilgisayarda durur: %LOCALAPPDATA%\Cozgu
 Yeni sürüm eski kayıtları silmez.
 
-DENEMELERİ KÂĞITTA ÇÖZMEK
-Testler > Denemeler > PDF indir. Dosya İndirilenler klasörüne iner.
-Cevap anahtarı son sayfadadır.
+İNTERNET SİTESİ
+python site.py çalışınca site/ klasörü oluşur, olduğu gibi yayımlanır.
+Sitede kayıtlar tarayıcıda durur. Öğrenci Paylaşım > Sonuçlarımı gönder ile bağlantı yollar.
 
 ÇIKMIŞ SINAVLAR
 Testler > Çıkmış sınavlar. Kitapçık MEB'in sitesinden açılır, internet gerekir.
@@ -22,6 +22,7 @@ Konu sırası ve kaynaklar: sira.py
 Konular ve sorular: yeni_*.py, mevcut.py, icerik.py, sade.py
 Denemeler: denemeler.py
 Çıkmış sınavların cevap anahtarları: cikmis.py
+Çözüm botunun ipucu ve adımları: cozum/*.txt
 Değiştirince: python icerik.py
 Sonra: go build -ldflags "-H windowsgui" -o Cozgu.exe .
-Denemeler değiştiyse uygulamayı aç, node pdf.js çalıştır, sonra yeniden go build.
+Site için: python site.py

@@ -439,6 +439,21 @@ assert sorted(q['puan'] for q in prova['sorular']) == [10, 12, 12, 14, 14, 14, 2
 import re
 for q in prova['sorular']:
     assert sum(int(re.search(r'\((\d+)\)$', o)[1]) for o in q['olcut']) == q['puan'], q['id']
+# Çözüm botu: cozum/*.txt içinde her satır "soru kimliği: ipucu // adım // adım"
+COZUM = {}
+for ad in sorted(os.listdir('cozum')):
+    for satir in open(f'cozum/{ad}', encoding='utf-8'):
+        if satir.strip():
+            kimlik, metin = satir.strip().split(': ', 1)
+            assert kimlik in ids and kimlik not in COZUM, (ad, kimlik)
+            COZUM[kimlik] = metin.split(' // ')
+            assert len(COZUM[kimlik]) >= 2 and all(COZUM[kimlik]), (ad, kimlik)
+for t in TEST:
+    for q in t['sorular']:
+        if q['id'] in COZUM:
+            q['cozum'] = COZUM[q['id']]
+        else:
+            assert q.get('tip'), ('çözümü yok', q['id'])
 json.dump(KONU, open('icerik/konular.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump(TEST, open('icerik/testler.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(KONU), 'konu,', len(TEST), 'test,', len(ids), 'soru')

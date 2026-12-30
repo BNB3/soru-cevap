@@ -1,0 +1,177 @@
+fen-is-1: Fende iş için iki şey gerekir: kuvvet ve o yönde yol. // Çantayı tutup beklerken çanta yol almaz. // İtilen duvar kıpırdamaz, yol yine 0. Ders çalışmak da fen anlamında iş değildir. // Market arabası itildiği yönde ilerler. İş yapılmıştır.
+fen-is-2: İş, kuvvet ile yolun çarpımıdır. // Kuvvet 30 N, yol 4 m. // 30 × 4 = 120 J.
+fen-is-3: Kinetik enerji iki şeye bağlıdır: kütle ve sürat. Burada hangisi farklı? // Süratler eşit verilmiş. // Farklı olan kütledir, kamyon daha ağırdır. // Kütlesi büyük olanın kinetik enerjisi de büyüktür.
+fen-is-4: Kitaplar duruyor. Farklı olan yalnız yükseklik. // Duran cismin kinetik enerjisi yoktur, o seçeneği ele. // Kitaplar özdeş, ağırlıkları eşit. // Daha yüksekte olanın çekim potansiyel enerjisi daha büyüktür: 3. raftaki.
+fen-is-5: Çantayı kaldırmak için en az ağırlığı kadar kuvvet gerekir. // Kuvvet 50 N, yol 2 m. // 50 × 2 = 100 J.
+fen-is-6: Esneklik için cismin gerilmesi ya da sıkışması gerekir. // Raftaki kitapta çekim potansiyel enerjisi vardır. // Akan suda kinetik enerji vardır. // Gerilmiş lastikte esneklik potansiyel enerjisi depolanır. Bırakınca fırlar.
+fen-enerji-1: Top düşerken yüksekliği ve sürati nasıl değişir? // Yükseklik azalır, potansiyel enerji azalır. // Sürat artar, kinetik enerji artar. // Sürtünme olmadığı için toplam aynı kalır.
+fen-enerji-2: Toplam enerji, potansiyel ile kinetiğin toplamıdır. // Toplam 120 J, potansiyel 45 J. // Kinetik: 120 − 45 = 75 J.
+fen-enerji-3: Enerji yok olmaz, başka bir türe dönüşür. // Bisiklet yavaşlıyor, kinetik enerjisi azalıyor. // Frenler sürtündüğü için ısınıyor. // Kinetik enerji ısı enerjisine dönüşmüştür.
+fen-enerji-4: Yay gerilmişken enerji nerede? Ok uçarken nerede? // Gerilen yayda esneklik potansiyel enerjisi birikir. // Yay bırakılınca ok hareket eder, kinetik enerji kazanır. // Dönüşüm: esneklik potansiyelden kinetiğe.
+fen-enerji-5: Salıncak aşağı inerken yükseklik azalır. Sürat ne olur? // En yüksekte çekim potansiyel enerjisi en büyüktür. // İnerken bu enerji azalır, salıncak hızlanır. // Çekim potansiyel enerjisi kinetik enerjiye dönüşür.
+fen-enerji-6: Ellerini hareket ettiriyorsun ve eller birbirine sürtünüyor. // Hareketin enerjisi kinetik enerjidir. // Sürtünme bu enerjinin bir kısmını ısıya çevirir. Isı yoktan oluşmaz.
+fen-sindirim-1: Ağızda hangi besinin sindirimi başlıyordu? Geriye kalanları düşün. // Ağızda karbonhidratın kimyasal sindirimi başlar. // Yemek borusunda ve kalın bağırsakta besin sindirilmez. // Proteinin kimyasal sindirimi midede başlar.
+fen-sindirim-2: Besinlerin en çok emildiği organı düşün. // Emilim, besinin kana geçmesidir. // Villus denen küçük çıkıntılar yüzeyi büyütür. // Bunlar ince bağırsaktadır.
+fen-sindirim-3: Mekanik sindirimde enzim yoktur, besin yalnız küçülür. // Üç seçenekte “enzimle” yazıyor. Bunlar kimyasal sindirimdir. // Dişlerle parçalamada enzim yoktur. Bu mekanik sindirimdir.
+fen-sindirim-4: Safra tek bir besin türüyle ilgilenir. // Safrayı karaciğer üretir ve safra ince bağırsağa dökülür. // Yağları küçük damlalara ayırır. // Damlalar küçülünce enzimler yağı daha kolay parçalar.
+fen-sindirim-5: Safranın döküldüğü organı hatırla. // Ağızda karbonhidrat, midede protein sindirimi başlar. // Yağın kimyasal sindirimi ince bağırsakta, pankreas enzimiyle başlar.
+fen-sindirim-6: Kalın bağırsağa geldiğinde besinlerin çoğu zaten emilmiştir. Geriye ne kalır? // Oksijeni akciğer verir, safrayı karaciğer üretir. // Kalın bağırsak posadaki suyu ve mineralleri geri emer. // Kalan posa dışarı atılır.
+fen-sindirim-7: Lokmanın yolunu ağzından başlayarak parmağınla izle. // Ağızdan sonra yutak, sonra yemek borusu gelir. // Ardından mide, ince bağırsak ve kalın bağırsak gelir. // Karaciğerin olduğu seçeneği ele, besin oradan geçmez.
+fen-sindirim-8: Bu iki organ yardımcı organdır. Besin içlerinden geçer mi? // Safrayı yalnız karaciğer üretir. // Villuslar ince bağırsaktadır. // İki organ da salgısını ince bağırsağa gönderir.
+fen-dolasim-1: Vücudun askerleri hangi hücrelerdir? // Alyuvar oksijen taşır. // Kan pulcukları kanamayı durdurur. // Mikroplarla akyuvarlar savaşır.
+fen-dolasim-2: Atardamar ve toplardamar adlarına bak. Hangisi “atar”? // Atardamar kanı kalpten dışarı atar. // Toplardamar kanı toplayıp kalbe getirir. // Kılcal damarlar ikisini birbirine bağlar.
+fen-dolasim-3: Büyük dolaşım bütün vücuda gider. Kalbin en güçlü bölümü hangisi? // Kanı kalpten karıncıklar gönderir, kulakçıkları ele. // Sağ karıncık kanı akciğere gönderir. Bu küçük dolaşımdır. // Sol karıncık kanı aortla bütün vücuda gönderir. Büyük dolaşım burada başlar.
+fen-dolasim-4: Hastanın kan ihtiyacı başka bir yerden karşılanabilir mi? // Kan herkese verilebilir, akrabalık gerekmez. Yalnız kan grubu uymalı. // Bağışçının kanı kendini yeniler. // Kan fabrikada yapılamaz. Bu yüzden hastalar bağışa muhtaçtır.
+fen-dolasim-5: Madde geçebilmesi için damar duvarı nasıl olmalı? // Atardamar ve toplardamarın duvarı kalındır. // Kılcal damarların duvarı çok incedir. // Oksijen ve besin buradan hücrelere geçer.
+fen-dolasim-6: Koşarken kasların neye ihtiyacı artar? // Kaslar daha çok oksijen ve besin ister. // Bunları kan taşır. // Kalp daha hızlı atar, nabız artar.
+fen-solunum-1: İçeri hava dolacaksa göğüs boşluğu büyümeli mi, küçülmeli mi? // Diyafram kasılır ve düzleşir. // Göğüs boşluğu genişler, akciğerler büyür. // Hava içeri dolar.
+fen-solunum-2: Akciğerin en ucundaki küçük hava keseciklerini düşün. // Gırtlak, soluk borusu ve bronş havayı taşır. // Alveollerin duvarı çok incedir ve çevresinde kılcal damarlar vardır. // Oksijen kana alveolden geçer.
+fen-solunum-3: Hücreler oksijeni kullanınca hangi gaz oluşur? // Oksijenin bir kısmı vücutta kullanılır, bu yüzden azalır. // Azot neredeyse aynı kalır. // Hücrelerde oluşan karbondioksit dışarı atılır, bu yüzden artar.
+fen-solunum-4: Hava burundan girer. Yemek borusu havanın yolu değildir. // Yemek borusu olan seçeneği ele. // Burundan sonra yutak, sonra gırtlak gelir. // Ardından soluk borusu ve akciğer gelir.
+fen-solunum-5: “Yanlış” sorulmuş. Oksijen kana nerede geçiyordu? // Burun havayı ısıtır, nemlendirir ve tozu tutar. // Oksijen kana akciğerdeki alveollerde geçer. // Bu, burnun görevi değildir.
+fen-solunum-6: Akciğerin kendi kası var mı? // Akciğerde kas yoktur, tek başına genişleyemez. // Diyafram ve kaburga kasları kasılıp göğüs boşluğunu büyütür. // Akciğer de onunla birlikte genişler.
+lgs1-6: Sürtünme yoksa toplam enerji değişir mi? // K en üst nokta. Durduğu için kinetik enerjisi 0. // L en alt nokta. Orada en hızlıdır, kinetik enerjisi en büyüktür. // Toplam enerji her yerde aynıdır. K’deki L’dekine eşittir.
+lgs1-7: Öğrenci neyi değiştirmiş? Neyi aynı tutmuş? // Top aynı, kum aynı. // Yalnız yükseklik değişmiş: 50 cm ve 100 cm. // Demek ki yüksekliğin etkisini araştırıyor. Çukurun derinliği enerjiyi gösteriyor.
+lgs1-8: Koşarken kasların enerji ihtiyacı artar. // Enerji için oksijen ve besin gerekir. // Solunum oksijeni alır, kalp kanla taşır. // İkisi de hızlanır ve kaslara daha çok oksijen ile besin gider.
+fen-bosaltim-1: Kan burada süzülür, atıklar idrara geçer. // İdrar borusu idrarı taşır, kese depolar. // Kanı süzen organ böbrektir.
+fen-bosaltim-2: Önce boru, sonra kese, en son kanal. // İdrar böbrekte oluşur. // İdrar borusu onu idrar kesesine götürür. // İdrar kanalı da vücuttan dışarı çıkarır.
+fen-bosaltim-3: Seçeneklerin her biri başka bir organda. Hangisi böbrekte? // Alveol akciğerde, villus ince bağırsaktadır. // Nöron sinir hücresidir. // Böbreğin süzme birimi nefrondur.
+fen-bosaltim-4: Ter hangi organdan çıkar? // Terle su, tuz ve biraz üre atılır. // Ter bezleri derinin içindedir. // Deri bu yüzden boşaltıma yardım eder.
+fen-bosaltim-5: Böbrek süzerken büyük parçalar kanda kalır. // Su, tuz ve üre idrarda normaldir. // Kan hücreleri ve protein büyüktür, süzgeçten geçmemeli. // İdrarda görülürlerse doktora gitmek gerekir.
+fen-bosaltim-6: Karaciğer zehirli bir maddeyi daha zararsız yapar. // Ter derinin, pompalama kalbin, depolama idrar kesesinin işidir. // Karaciğer amonyağı üreye çevirir. // Üre kanla böbreğe gider ve atılır.
+fen-organ-1: Adı bir renk ile başlıyor ve “yeşil” sağlığı simgeliyor. // Kızılay kan bağışı ve yardım, AFAD afet işi yapar. // TEMA toprağı korur. // Bağımlılıkla Yeşilay mücadele eder.
+fen-organ-2: Böbrekler atıkları neyle birlikte dışarı atar? // Atıklar suyla birlikte idrar olur. // Tuz, gereksiz ilaç ve idrar tutmak böbreği yorar. // Yeterli su içmek böbreğe yardım eder.
+fen-organ-3: Hangi organdan vücudumuzda iki tane var? // Kalp ve mide birer tanedir. Kalbini veren insan yaşayamaz. // Böbrekten iki tane vardır ve bir tanesiyle yaşanabilir. // Bu yüzden canlı verici böbreğini verebilir.
+fen-organ-4: Bir bağışçının kaç organı başkasına yarar? // Bağış akraba olmayanlara da yapılır ve herkesi ilgilendirir. // Organ fabrikada üretilmez. // Bir bağışçının kalbi, böbrekleri ve karaciğeri farklı hastalara umut olur.
+fen-organ-5: Oksijeni kim alır, kim taşır? // Solunum sistemi havadan oksijeni alır. // Dolaşım sistemi oksijeni kanla kaslara taşır. // İkisi birlikte çalışır.
+fen-organ-6: Akciğere en çok ne zarar verir? // Kapalı ve havasız yer, hareketsizlik akciğere iyi gelmez. // Ağızdan solunca hava süzülmez ve ısınmaz. // Sigara dumanından uzak durmak akciğeri korur.
+fen-uzay-1: 2024’te uzay istasyonuna giden kişiyi hatırla. // Aziz Sancar Nobel ödüllü bilim insanıdır, Cahit Arf matematikçidir. // Ali Kuşçu yüzyıllar önce yaşamış bir gök bilimcidir. // Uzaya giden ilk Türk Alper Gezeravcı’dır.
+fen-uzay-2: “SAT” uydu demektir. Televizyon yayını hangisiyle gelir? // GÖKTÜRK-2, RASAT ve İMECE yer gözlem uydusudur. // TÜRKSAT uyduları yayın ve haberleşme içindir.
+fen-uzay-3: Yıldızları en iyi nerede görürsün? // Şehir ışığı yıldızları görünmez yapar. // Sis ve duman görüntüyü bozar. // Işığı az, yüksek ve temiz havalı tepe en uygunudur.
+fen-uzay-4: Uzaydaki çöpler çok hızlı döner. // Uzay çöpü denizleri, mevsimleri ya da yıldızları etkilemez. // Hızlı giden küçük bir parça bile uyduya çarpınca zarar verir.
+fen-uzay-5: Uzak yerlere gidip bilgi gönderen, içinde insan olmayan araç. // Yapay uydu bir gezegenin çevresinde döner. // Uzay istasyonunda insan yaşar. Gözlemevi yeryüzündedir. // Uzak gezegenlere uzay sondası gönderilir.
+fen-uzay-6: Kirliliği yapan şey işi bitmiş uydulardır. // Teleskopu kapatmak ya da uyduyu boyamak çöpü azaltmaz. // Daha çok uydu bırakmak çöpü artırır. // İşi biten uydu yörüngeden çıkarılırsa çöp azalır.
+fen-yildiz-1: Hangisi hangisinin içinde? // Güneş bir yıldızdır. // Samanyolu, Güneş gibi milyarlarca yıldızı içerir. // Evren bütün gök adaları içerir. // Küçükten büyüğe: Güneş, Samanyolu, evren.
+fen-yildiz-2: Yıldızın yapılması için gaz ve toz gerekir. // Kara delik, büyük bir yıldızın ömrünün sonunda oluşabilir. // Takımyıldız yalnız bir görüntüdür. // Yıldızlar gaz ve toz bulutunda, yani bulutsuda doğar.
+fen-yildiz-3: Adında “yıl” var ama zaman ölçmez. // Işık yılı, ışığın bir yılda gittiği yoldur. // Yol uzaklık demektir. // Bu yüzden uzaklık ölçer.
+fen-yildiz-4: Musluktaki renkleri unut, yıldızlarda durum terstir. // Kırmızı yıldızların yüzeyi en soğuk olanlardır. // Sonra turuncu, sarı ve beyaz gelir. // En sıcak olan mavidir.
+fen-yildiz-5: Güneş kendi ışığını kendisi üretir. Böyle cisimlere ne denir? // Işığını Ay’dan almaz, tam tersine Ay’ı Güneş aydınlatır. // Gezegen değildir ve evrenin merkezinde değildir. // Orta büyüklükte bir yıldızdır.
+fen-yildiz-6: Büyük Ayı’yı düşün. Yıldızlar gerçekten yan yana mı? // Bazı yıldızlar birbirinden çok uzaktır, yalnız yakın görünür. // Gece görülürler ve uydu değildirler. // Dünya’dan bakınca bir şekle benzetilirler.
+fen-kirilma-1: Su havadan yoğundur. Yoğun ortama geçen ışık yavaşlar. // Işık az yoğundan çok yoğuna geçiyor. // Yavaşlayınca normale doğru yaklaşır. // Şekilde de sudaki ışın normale daha yakındır.
+fen-kirilma-2: Bir araba asfalttan kuma girince ne olur? // Işık her ortamda aynı hızla gitmez. // Ortam değişince hızı değişir. // Eğik geliyorsa bu yüzden yönü de değişir.
+fen-kirilma-3: Kırılma için ışığın eğik gelmesi gerekir. // Dik gelen ışın, normalin üzerindedir. // Hızı değişir ama yönü değişmez. // Aynı doğrultuda devam eder.
+fen-kirilma-4: Işığın bir ortamdan başka ortama geçtiği seçeneği bul. // Aynada ve duvarda ışık geri döner. Bu yansımadır. // Gölge, ışığın engele takılmasıyla oluşur. // Kaşıkta ışık sudan havaya geçer ve kırılır.
+fen-kirilma-5: Çok yoğundan az yoğuna geçiş, havadan suya geçişin tersidir. // Işık havada hızlanır. // Hızlanınca normalden uzaklaşır.
+fen-kirilma-6: Suyun içindeki cisimler yüzeye daha yakın görünür. // Paradan gelen ışık sudan çıkarken kırılır. // Göz parayı olduğundan yukarıda görür. // Para aslında göründüğünden daha derindedir.
+fen-mercek-1: Büyüteçle kâğıda ışık toplandığını düşün. // Kalın kenarlı mercek ışığı dağıtır. // Düz cam ve düz ayna ışığı toplamaz. // Işığı bir noktada toplayan ince kenarlı mercektir.
+fen-mercek-2: Uzağı görememe kusuruna miyop denir. Bu kusurda ışık dağıtılmalı. // Miyop gözde görüntü ağ tabakanın önünde oluşur. // Işığı biraz dağıtan mercek gerekir. // Bu, kalın kenarlı mercektir.
+fen-mercek-3: Büyüteç yazıyı büyük gösterir. Hangi mercek büyütür? // Kalın kenarlı mercek küçük gösterir. // Düz ayna aynı boyda gösterir. // Büyüten, ince kenarlı mercektir.
+fen-mercek-4: Şekilde ışınların buluştuğu yerdeki harfe bak. // Normal, yüzeye dik çizilen çizgidir. // Gelme noktası ışığın yüzeye değdiği yerdir. // Işınların toplandığı noktaya odak noktası denir, F ile gösterilir.
+fen-mercek-5: Cam şişe hangi araç gibi davranabilir? // Camın bazı yerleri ince kenarlı mercek gibi olur. // Güneş ışığını bir noktada toplar. // Kuru yapraklar o noktada ısınıp tutuşabilir.
+fen-mercek-6: Tarif edilen mercek hangisi? Ortası ince, kenarları kalın. // Bu, kalın kenarlı mercektir. // Işığı dağıtır ve cisimleri küçük gösterir.
+fen-atom-1: Çevrede dönen parçacığı ele. // Elektronlar çekirdeğin çevresindedir. // Çekirdekte artı yüklü proton ve yüksüz nötron bulunur.
+fen-atom-2: Şekildeki bütün katmanların elektronlarını say. // Birinci katmanda 2 elektron var. // İkinci katmanda 4 elektron var. // Toplam: 2 + 4 = 6.
+fen-atom-3: Her elementin değişmeyen bir sayısı vardır. // Nötron sayısı aynı elementin atomlarında bile farklı olabilir. // Proton sayısı ise değişmez. // Atomun türünü proton sayısı belirler.
+fen-atom-4: Hangi parçacığın adı “nötr” sözcüğüne benziyor? // Proton artı, elektron eksi yüklüdür. // Molekül bir parçacık değil, atom grubudur. // Yüksüz olan nötrondur.
+fen-atom-5: Model neden değişti? Atom mu değişti, bilgimiz mi? // Atomlar aynı kaldı. // Yeni deneylerle yeni kanıtlar bulundu. // Bilim insanları modeli bu kanıtlara göre geliştirdi.
+fen-atom-6: Artılarla eksileri karşılaştır. // 11 proton 11 artı yük demektir. // 11 elektron 11 eksi yük demektir. // Eşit oldukları için atom nötrdür.
+fen-element-1: Bileşikte en az iki farklı element vardır. // O₂ yalnız oksijen, N₂ yalnız azot, Fe yalnız demirdir. // H₂O’da hidrojen ve oksijen vardır. Bu bileşiktir.
+fen-element-2: Harfin yanında sayı yoksa 1 tane demektir. // N’nin yanında sayı yok: 1 azot. // H₃: 3 hidrojen. // Toplam: 1 + 3 = 4 atom.
+fen-element-3: O, H, Fe birer nedir? // Formül bileşikler içindir, örneğin H₂O. // Elementler bir ya da iki harfli sembolle gösterilir.
+fen-element-4: Kaç çeşit atom var? Kaç tane atom var? // Çeşit bir: yalnız oksijen. Yani element. // Sayı iki: iki atom bağlı. Yani molekül. // O₂ element molekülüdür.
+fen-element-5: Tuz, sodyum ve klordan oluşur. // CO₂ karbondioksit, H₂O su, NH₃ amonyaktır. // Sodyum Na, klor Cl. Birlikte NaCl.
+fen-element-6: “Çeşit” sorulmuş, atom sayısı değil. // Büyük harfleri say: C, H, O. // Karbon, hidrojen ve oksijen, 3 çeşit. // 24, toplam atom sayısıdır: 6 + 12 + 6 = 24.
+fen-periyodik-1: Altının sembolü Latince “aurum” adından gelir. // Ag gümüş, Al alüminyum, Ar argondur. // Altın Au’dur.
+fen-periyodik-2: Yatay sıranın adı periyottur. Dikeyin adı ne? // Yatay sıralar periyottur. // Dikey sütunlara grup denir. // Aynı gruptaki elementler benzer özellik gösterir.
+fen-periyodik-3: Tek harfli sembol. Sodyum, neon ve nikel iki harflidir. // Sodyum Na, neon Ne, nikel Ni. // N ise azottur.
+fen-periyodik-4: Her elementin kutusunda sırayla artan bir sayı vardır. // Bu sayı atom numarasıdır. // Atom numarası proton sayısıdır. // Tablo buna göre dizilir.
+fen-periyodik-5: İki harfli sembollerde büyük küçük harf kuralı vardır. // İlk harf her zaman büyük yazılır. // İkinci harf her zaman küçük yazılır. // Doğrusu Mg.
+fen-periyodik-6: “Yanlış” sorulmuş. Fe hangi metaldir? // Cu bakır, S kükürt, Hg cıva. Bunlar doğru. // Fe demirdir. // Florun sembolü F’dir, bu eşleştirme yanlış.
+fen-karisim-1: Homojen karışımın her yeri aynı görünür. // Salatada parçalar ayrı ayrı görünür. // Kumlu suda kum dibe çöker. Ayran beklerse ayrılır. // Tuz suda eşit dağılır, tuzlu su homojendir.
+fen-karisim-2: Formül hangi maddelerde vardı? // Karışımda maddeler özelliğini korur ve fiziksel yolla ayrılır. // Formül element molekülleri ve bileşikler içindir. // Karışımın belirli bir formülü yoktur.
+fen-karisim-3: Eşit dağılmış karışımın özel bir adı vardır. // Su ve alkol yeni bir madde oluşturmaz, bileşik değil. // Her yeri aynı, heterojen değil. // Homojen karışıma çözelti denir.
+fen-karisim-4: “Erime” ile “çözünme” farklı şeylerdir. // Erimek, katının ısıyla sıvı olmasıdır. Buz erir. // Şeker suda küçük taneciklere ayrılıp dağılır. // Buna çözünme denir.
+fen-karisim-5: “Ortak” olan isteniyor. Seçenekler karışıma da uymalı. // Karışımın formülü yoktur. // Karışım belirli oranda olmak zorunda değildir ve fiziksel yolla ayrılır. // İkisinde de birden çok cins atom bulunabilir.
+fen-karisim-6: Hangisinde maddeleri gözünle ayırt edebilirsin? // Tuzlu su, sirke ve havanın her yeri aynıdır. // Zeytinyağı suyun üstünde ayrı durur. // Bu karışım heterojendir.
+fen-cozunme-1: Hızı artıran üç şey: sıcaklık, küçük tanecik, karıştırma. // Soğuk su çözünmeyi yavaşlatır. // Küp şeker toz şekerden yavaş çözünür. // Üçü birden olan seçenek: sıcak su, toz şeker, karıştırma.
+fen-cozunme-2: Su şekerin neresinden çözmeye başlar? // Su yalnız değdiği yüzeyi çözer. // Küp şekerin içi suya değmez. // Toz şekerin suya değen yüzeyi çok daha fazladır.
+fen-cozunme-3: İki kapta farklı olan tek şey ne? // Su miktarı, sıcaklık ve tuz aynı. // Yalnız biri karıştırılıyor. // Araştırılan etken karıştırmadır.
+fen-cozunme-4: Bağımlı değişken, sonunda ölçtüğün şeydir. // Ela’nın değiştirdiği şey sıcaklıktır. Bu bağımsız değişkendir. // Şeker ve su miktarı aynı tutulur. // Ölçtüğü şey çözünme süresidir. Bağımlı değişken budur.
+fen-cozunme-5: Deneyde yalnız araştırdığın şeyi değiştirirsin. // Araştırılan: tanecik boyutu. // Sıcaklık, su miktarı ve karıştırma aynı kalmalı. // Birinde küp, diğerinde toz şeker kullanılır.
+fen-cozunme-6: “Artırmaz” sorulmuş. // Isıtmak, karıştırmak ve ezmek hızı artırır. // Soğuk suda çözünme yavaşlar.
+fen-ayirma-1: İki sıvı birbirine karışmıyor, biri üstte duruyor. // Sıvılar elenmez, mıknatısla da çekilmez. // Üstte yağ, altta su durur. // Ayırma hunisinin musluğu açılınca önce su akar, yağ kalır.
+fen-ayirma-2: Tuz suda çözünmüş. Süzgeç onu tutabilir mi? // Çözünmüş tuz süzgeçten geçer. // Su ısıtılınca buharlaşıp uçar. // Kapta tuz kalır.
+fen-ayirma-3: İkisi de sıvı ve birbirine karışıyor. Isıtınca ne olur? // Alkol 78 derecede, su 100 derecede kaynar. // Önce alkol buharlaşır, sonra soğutulup toplanır. // Kullanılan fark kaynama noktasıdır.
+fen-ayirma-4: Talaş tahtadır. Suda yüzer mi, batar mı? // Talaşın yoğunluğu sudan azdır, yüzer. // Kum suya batar. // Üstteki talaş kolayca alınır.
+fen-ayirma-5: Musluk en altta. Altta hangi sıvı durur? // Yoğunluğu büyük olan sıvı dibe iner. // Musluk açılınca önce alttaki akar.
+fen-ayirma-6: Bu kez tuzu değil, suyu istiyoruz. // Buharı uçurursan su kaybolur, elinde tuz kalır. // Damıtmada buhar soğutulup yeniden su yapılır. // Tuz kapta kalır, saf su toplanır.
+fen-yuk-1: Aynı yükler iter, zıt yükler çeker. // Artı ile eksi birbirini çeker. // Yüklü cisim nötr cismi de çeker. // İki negatif aynı yüktür, birbirini iter.
+fen-yuk-2: Elektronun yükü ne? Eksiler azalırsa ne kalır? // Nötr cisimde artı ve eksi eşittir. // Elektron verince eksiler azalır. // Artılar fazla kalır, cisim pozitif olur.
+fen-yuk-3: Proton artı, elektron eksi. Hangisi fazla? // 12 artı, 15 eksi var. // Eksiler 3 tane fazla. // Cisim negatif yüklüdür.
+fen-yuk-4: Çekirdekteki parçacıklar yerinden kolay ayrılmaz. // Proton ve nötron çekirdektedir. // Elektronlar dışarıdadır ve geçebilir. // Yer değiştiren elektrondur.
+fen-yuk-5: İtme hangi yükler arasında olur? // İtme yalnız aynı cins yükler arasında olur. // L negatif. // K de negatif olmalı.
+fen-yuk-6: Yüklü çubuk iki tür cismi çeker. İkisini de düşün. // Zıt yükler birbirini çeker. // Yüklü çubuk nötr kâğıt parçalarını da çeker. // Bu yüzden kesin bir şey söylenemez: zıt yüklü veya nötr olabilir.
+fen-elektriklenme-1: Sürtünmede elektron birinden ötekine geçer. // Elektron alan negatif olur. // Elektron veren pozitif olur. // Yükleri zıttır.
+fen-elektriklenme-2: Dokununca yük paylaşılır. // Fazla elektronların bir kısmı nötr küreye geçer. // İkisinde de fazla elektron olur. // Küreler özdeş olduğu için ikisi de eşit negatif yüklenir.
+fen-elektriklenme-3: Yapraklar neden açılırdı? // Yapraklar aynı yükle yüklenince birbirini iter ve açılır. // Nötr elektroskopta itme yoktur. // Yapraklar kapalı durur.
+fen-elektriklenme-4: Cisimler birbirine değmeden olan yolu ara. // Sürtünmede ve dokunmada cisimler birbirine değer. // Etkide yüklü cisim yalnız yaklaştırılır.
+fen-elektriklenme-5: “Değildir” sorulmuş. Hangisinde elektron geçişi yok? // Tarak, kazak ve yıldırımda yük birikir. // Mıknatıs demiri manyetik kuvvetle çeker. // Bu elektriklenme değildir.
+fen-elektriklenme-6: Araçta biriken yük kıvılcım çıkarırsa ne olur? // Hareket eden araç sürtünmeyle yüklenir. // Zincir bu yükü toprağa iletir. Buna topraklama denir. // Yakıtın tutuşma tehlikesi azalır.
+fen-besin-1: Enerjiyi Güneş’ten alıp besin yapan kim? // Otçullar bitki yer, etçiller hayvan yer. // Bitkiler kendi besinini yapar. // Zincir üreticiyle başlar.
+fen-besin-2: Her basamakta enerjinin çoğu harcanır. // En altta üretici vardır, enerji en çok oradadır. // Yukarı çıktıkça enerji azalır. // En üstteki yılanda enerji en azdır.
+fen-besin-3: İlaç vücuttan atılmaz, yiyen canlıya geçer. // Çekirge çok buğday, fare çok çekirge yer. // Her basamakta ilaç birikir. // En üstteki yılanda en çok birikir.
+fen-besin-4: Yere düşen yaprak zamanla ne olur, kim yapar? // Otçul ve etçil canlılar başka canlıları yer. // Bazı bakteri ve mantarlar ölüleri parçalar. // Bunlara ayrıştırıcı denir.
+fen-besin-5: Bir üst basamağa enerjinin yalnız onda biri geçer. // 10 000’i 10’a böl. // 10 000 ÷ 10 = 1000 birim.
+fen-besin-6: Birçok zincir birbirine karışınca neye benzer? // Fareyi hem yılan hem baykuş yer. Zincirler birbirine bağlanır. // Ortaya örümcek ağına benzeyen bir şekil çıkar. // Buna besin ağı denir.
+fen-surdur-1: Tişörtün pamuğu için de su harcanır. // Yalnız içtiğimiz su değil, kullandığımız her şey sayılır. // Ürünlerin yapımında harcanan su dolaylı sudur. // İkisinin toplamı su ayak izidir.
+fen-surdur-2: Hangi davranışta daha az su akar? // Açık hortum, damlayan musluk ve akan suda bulaşık suyu boşa harcar. // Makine dolunca çalışırsa daha az yıkama yapılır. // Daha az yıkama daha az su demektir.
+fen-surdur-3: Hem bugün hem gelecek düşünülmeli. // Hiç kullanmamak mümkün değildir. // Hemen tüketmek gelecektekilere bir şey bırakmaz. // Kaynakları gelecek nesilleri düşünerek kullanırız.
+fen-surdur-4: Bir günlük suyu gün sayısıyla çarp. // 15 × 30 = 450 litre.
+fen-surdur-5: Kirli su doğaya dökülürse ne olur? // Arıtma suyu yok etmez, temizler. // Temizlenen su sulamada yeniden kullanılabilir. // Irmaklar ve denizler de kirlenmez.
+fen-surdur-6: Boşa çalışan bir şeyi kapatan davranışı ara. // Pencere açıkken ısı dışarı kaçar. // Buzdolabının kapağı açık kalırsa motor daha çok çalışır. // Işığı kapatmak enerji tasarrufu sağlar.
+deneme-1-11: Yangın Dünya’da. Uzaydan Dünya’ya bakan araç hangisi? // Uzay sondası uzak gezegenlere gider. // Mercekli teleskopla gökyüzüne bakılır. // Haberleşme uydusu yayın taşır. // Dünya’nın görüntüsünü yer gözlem uydusu alır.
+deneme-1-12: Üçü için de kuvvet × yol hesapla. // Aslı: 10 × 4 = 40 J. // Berk: 20 × 3 = 60 J. // Cem: duvar kıpırdamadı, yol 0. İş 0 J. // En çok işi Berk yaptı.
+deneme-1-13: Enerji yok olmaz. Sürtünme ne üretir? // Kızak yavaşladı, kinetik enerjisi azaldı. // Yol düz olduğu için potansiyel enerji artmadı. // Sürtünme bu enerjiyi ısıya çevirdi.
+deneme-1-14: Safranın hangi besine yardım ettiğini hatırla. // Safra yağları küçük damlalara ayırır. // Safra kesesi yoksa safra depolanamaz, yağ zor sindirilir. // Doktor yağlı besinleri azaltmasını ister.
+deneme-1-15: Toplardamar götürür mü, getirir mi? Kan akciğerden geliyor. // Toplardamar kanı kalbe getirir. “Götürür” diyenleri ele. // Kan akciğerde oksijen almıştır. // Bu damar oksijence zengin kanı kalbe getirir.
+deneme-2-11: Işık çok hızlı ama yine de yüzlerce yıl yolda kalmış. // Aynı hızla giden bir şey yol uzunsa geç gelir. // Yıldız çok uzakta olduğu için ışığı bize geç ulaşır.
+deneme-2-12: Baştaki toplam enerji ne kadar? // Başta toplam: 100 + 0 = 100 J. // Sürtünme yok, toplam hep 100 J. // Yolun ortasında: 100 − 30 = 70 J.
+deneme-2-13: Merdiven çıkarken kasların neye ihtiyacı var? // Oksijen kana alveollerden geçer. // Sigara alveollere zarar verir. // Kana az oksijen geçer, kaslar çabuk yorulur.
+deneme-2-14: Böbreğin en önemli görevi neydi? // Böbrek kanı süzer ve atıkları ayırır. // Diyaliz makinesi bu işi böbreğin yerine yapar.
+deneme-2-15: Kan pulcuklarının işi nedir? // Oksijeni alyuvar taşır, mikropla akyuvar savaşır. // Kan pulcukları pıhtı yapıp kanamayı durdurur. // Az olursa kanama geç durur.
+deneme-3-11: İki sisteme de yarayan tek davranışı bul. // Hareketsizlik, çok tuz ve az su zararlıdır. // Sigara hem akciğere hem damarlara zarar verir. // Sigaradan uzak durup yürümek ikisini de korur.
+deneme-3-12: Villusların işi neydi? // Villuslar besinin kana geçtiği yüzeyi büyütür. // Yutma, safra ve proteinin sindirimi onlarla ilgili değildir. // Zarar görürlerse besinlerin kana geçişi azalır.
+deneme-3-13: Cam ile havadan hangisi yoğun? Işık nerede daha hızlı gider? // Hava camdan az yoğundur. Işık havada hızlanır. // Hızlanan ışın normalden uzaklaşır. // Hızı artar, normalden uzaklaşır.
+deneme-3-14: Kütleler eşit. Farklı olan ne? // Kinetik enerji kütleye ve sürate bağlıdır. // Kütleler eşit, K daha hızlı. // K’nin kinetik enerjisi daha büyüktür.
+deneme-3-15: Akciğerin altında duran kas hangisi? // Balonlar akciğeri, alttaki zar diyaframı gösterir. // Zar aşağı çekilince içerisi genişler ve balonlar şişer. // Diyafram da soluk alırken aşağı iner.
+deneme-4-11: Nötr atomda hangi iki sayı eşittir? // Nötr atomda proton sayısı elektron sayısına eşittir. // Proton 9, o hâlde elektron da 9. // Nötron sayısı yükü değiştirmez.
+deneme-4-12: Sıra önemli: element, bileşik, karışım. // Demir tek cins atomdur: element. // Su H₂O’dur: bileşik. // Hava birçok gazdan oluşur: karışım. // Diğerlerinde ilk sıradaki madde element değil.
+deneme-4-13: Kum suda çözünmez, tuz çözünür. // Önce süz: kum süzgeçte kalır, tuzlu su geçer. // Sonra suyu buharlaştır: tuz kalır. // Önce buharlaştırırsan kum ile tuz yine karışık kalır.
+deneme-4-14: Yük topuzdan yapraklara iner. // İki yaprak da aynı cins yüklenir. // Aynı yükler birbirini iter. // Yapraklar açılır.
+deneme-4-15: Zinciri sırala: bitki, küçük balık, büyük balık, kuş. // Zehirli madde vücuttan atılamaz ve birikir. // Her canlı, yediği bütün canlıların zehrini alır. // En üstteki balıkçılda en çok birikir.
+deneme-5-11: En büyük olan her şeyi içine alandır. // Evren en büyüktür. // Samanyolu evrenin içinde, Güneş Sistemi Samanyolu’nun içindedir. // Dünya da Güneş Sistemi’ndedir.
+deneme-5-12: Kuvvet ile yolu çarp. // 15 × 6 = 90 J.
+deneme-5-13: En alt noktada salıncak yavaş mı, hızlı mı? // En altta yükseklik en azdır, potansiyel enerji en küçüktür. // Potansiyel enerji kinetiğe dönüşmüştür. // Sürat ve kinetik enerji en büyüktür.
+deneme-5-14: Hava girecekse yer açılmalı. // Diyafram kasılınca düzleşir. // Göğüs boşluğu genişler ve hava dolar. // Kubbeleşme soluk verirken olur.
+deneme-5-15: Seçeneklerde “yalnızca” sözüne dikkat et. // Kalp dışında böbrek, karaciğer gibi organlar da nakledilir. // Organ satılmaz ve bağış için doktor olmak gerekmez. // Bir bağışçı birden çok hastaya umut olabilir.
+deneme-6-11: Ekmekte hangi besin çoktur? // Ekmekte nişasta vardır, nişasta bir karbonhidrattır. // Tükürük nişastayı daha küçük, tatlı parçalara ayırır. // Yani karbonhidratın kimyasal sindirimi ağızda başlar.
+deneme-6-12: Kanı uzağa göndermek için daha güçlü kas gerekir. // Sağ karıncık kanı yakındaki akciğere gönderir. // Sol karıncık bütün vücuda gönderir. // Daha çok kuvvet gerektiği için kası kalındır.
+deneme-6-13: Vücutta su az. Böbrek suyu atar mı, saklar mı? // Ter ile çok su kaybedilmiş. // Böbrek suyu tutar, idrar azalır. // Atıklar az suda kaldığı için rengi koyu olur.
+deneme-6-14: Yükseklik aynı, ağırlık farklı. // Kutular duruyor, kinetik enerjileri yok. // Aynı yükseklikte ağır olanın enerjisi fazladır. // 4 kg’lık kutunun çekim potansiyel enerjisi büyüktür.
+deneme-6-15: Kirliliğin yeri uzay. Duman ve plastik nerede? // Duman havayı, plastik denizi kirletir. // Uzayda ise işi bitmiş uydular ve roket parçaları döner. // Uzay kirliliğini bunlar oluşturur.
+deneme-7-11: Işık iki farklı ortamdan geçiyor. // Kalemin sudaki bölümünden gelen ışık, sudan havaya geçer. // Geçerken yön değiştirir, yani kırılır. // Göz kalemi başka yerde görür. Kalem gerçekte kırık değildir.
+deneme-7-12: Hangi araç ışığı bir noktada toplar? // Kalın kenarlı mercek ışığı dağıtır. // Düz ayna ve prizma ışığı bir noktada toplamaz. // İnce kenarlı mercek toplar. O nokta çok ısınır.
+deneme-7-13: Karşılaştırılan iki bardakta yalnız sıcaklık farklı olmalı. // 1 ve 3: sıcaklık aynı, şekerin türü farklı. // 2 ve 3: ikisi de farklı. // 1 ve 2: şeker aynı, yalnız sıcaklık farklı. Doğru ikili bu.
+deneme-7-14: B’den başla, çünkü onun yükünü biliyorsun. // B negatif. A ile çekişiyor, A zıt yüklü: pozitif. // B ile C itişiyor, C aynı yüklü: negatif.
+deneme-7-15: “Yanlış” sorulmuş. F hangi elementin sembolü? // He helyum, Na sodyum, C karbon. Bunlar doğru. // F flordur. Fosforun sembolü P’dir.
+deneme-8-11: Yalnız yüksekliğin farklı olduğu iki deneyi bul. // 1 ve 2: yükseklik aynı, kütle farklı. // 2 ve 3: ikisi de farklı. // 1 ve 3: kütle 2 kg aynı, yükseklik 1 m ve 3 m. Doğru ikili bu.
+deneme-8-12: Tek bir heterojen karışım bile o seçeneği eler. // Ayranın, salatanın ve çamurlu suyun her yeri aynı değildir. // Bunların geçtiği üç seçeneği ele. // Kolonya, hava ve tuzlu su homojendir.
+deneme-8-13: Kurbağa kimi yiyordu? // Kurbağa çekirge yer. Kurbağa olmayınca çekirgeler çoğalır. // Çoğalan çekirgeler otu azaltır, ot hemen artmaz. // Yılanın besini kurbağa olduğu için yılanlar azalır.
+deneme-8-14: Koşunca ikisi de artmış. Kasların neye ihtiyacı var? // Koşan kas daha çok enerji harcar. // Enerji için oksijen gerekir. // Akciğer daha çok oksijen alır, kalp daha hızlı taşır.
+deneme-8-15: Hangi sayı küçük? O önce kaynar. // Alkol 78 derecede, su 100 derecede kaynar. // Isınırken önce 78 dereceye ulaşılır. // Önce alkol buharlaşıp ayrılır.
+fen1: Tutulan Güneş. Güneş’i bizden kim gizler? // Güneş’i görmemizi Ay engeller. // Ay, Güneş ile Dünya’nın arasına girer. // Sıra: Güneş – Ay – Dünya.
+fen2: Aynı yöne iten iki kişi birbirine yardım eder. // Aynı yönde kuvvetler toplanır. // 10 + 6 = 16 N. // Zıt yönde olsaydı 10 − 6 = 4 N olurdu.
+fen3: Sürat, 1 saniyede alınan yoldur. // Yolu zamana böl. // 120 ÷ 20 = 6 m/s.
+fen4: Taneciklerinin arasında en çok boşluk olan hangisi? // Katı ve sıvı tanecikleri birbirine yakındır, sıkışmaz. // Gazlarda tanecikler arasında çok boşluk vardır. // Hava dolu şırınganın pistonu kolay itilir.
+fen5: Yoğunluk, 1 cm³’ün kütlesidir. // Kütleyi hacme böl. // 60 ÷ 20 = 3 g/cm³.
+fen6: Villusların olduğu organı düşün. // Yutak ve yemek borusu besini yalnız taşır. // Mide besini parçalar. // Emilimin çoğu ince bağırsakta olur.

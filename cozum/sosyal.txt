@@ -1,0 +1,143 @@
+sos-kuresel-1: “Olumsuz” sorulmuş. Hangisi bir kayıp anlatıyor? // Ticaretin artması, bilgiye hızlı ulaşmak ve kolay ulaşım yararlıdır. // Yerel kültürlerin zayıflaması ise bir kayıptır.
+sos-kuresel-2: Küre, Dünya demektir. // Küresel sorun tek bir şehirde ya da ülkede kalmaz. // Etkisi sınırları aşar ve bütün dünyayı ilgilendirir.
+sos-kuresel-3: Adında “iş birliği” geçen kurumu ara. // TDK dil, TÜİK istatistik, TEMA toprak ve ağaç ile ilgilenir. // Başka ülkelerde okul ve su kuyusu yapan kurum TİKA’dır.
+sos-kuresel-4: Zor durumdaki insana karşılık beklemeden yardım ediliyor. // Bu bir ticaret değildir ve Türkiye soruna uzak durmamıştır. // İnsanlara yardımı öne alan dış politikaya insani dış politika denir.
+sos-kuresel-5: Bir film aynı gün her yerde. Dünya sanki tek bir yer olmuş. // Yerelleşme tersini anlatır, göç ve kuraklık konuyla ilgisizdir. // Ülkelerin birbirine bağlanmasına küreselleşme denir.
+sos-kuresel-6: Hangisi bütün dünyayı etkiler? // Lamba, bank ve boya küçük bir yeri ilgilendirir. // İklim değişikliği her ülkeyi etkiler.
+sos-cihan-1: İskân sözcüğü “yerleştirme” demektir. // İstimalet gönül kazanma, lonca esnaf örgütü, kapitülasyon ticaret ayrıcalığıdır. // Aileleri fethedilen yere yerleştirmek iskândır.
+sos-cihan-2: Halkın gönlünü kazanan politikayı ara. // Tımar toprakla, devşirme asker yetiştirmeyle, iskân yerleştirmeyle ilgilidir. // Dine ve geleneğe karışmayıp hoş davranmak istimalettir.
+sos-cihan-3: Tımar sahibi topraktan vergi alır. Karşılığında ne yapar? // Aldığı vergiyle atlı asker besler. // Devlet bu askerler için hazineden para ödemez.
+sos-cihan-4: Yeni yere yerleşen insanlar orada kalıcı olur. // Yerleşen halk toprağı işler ve bölgeyi korur. // Bu yüzden fethedilen yerler elde kalır, fetihler kalıcı olur.
+sos-cihan-5: İstanbul haritada nerede? İki kara parçasının tam ortasında. // Osmanlı’nın hem Anadolu’da hem Rumeli’de toprağı vardı, Bizans arada duruyordu. // Fetihle bu engel kalktı ve iki taraf birbirine bağlandı.
+sos-cihan-6: Sana iyi davranan birine ne hissedersin? // Vergi azalıyor, inanca karışılmıyor. Halk memnun olur. // Amaç halkın gönlünü kazanmaktır, yani istimalet.
+sos-yenilik-1: Milliyetçilik hangi olaydan sonra Avrupa’ya yayıldı? // Coğrafi Keşifler yeni yolları, Rönesans sanatı, Reform kiliseyi ilgilendirir. // Fransız İhtilali milliyetçiliği yaydı. Osmanlı’daki milletler kendi devletini istedi.
+sos-yenilik-2: II. Mahmut eski askerî ocağı kaldırdı. // Matbaa Lale Devri’nde, Nizam-ı Cedit III. Selim döneminde kuruldu. // Kanun-i Esasi II. Abdülhamit dönemindedir. // Yeniçeri Ocağı’nı 1826’da II. Mahmut kaldırdı.
+sos-yenilik-3: 1839’da ne cumhuriyet ne de seçim hakkı vardı. // Cumhuriyet, halifeliğin kalkması ve kadınlara seçme hakkı çok sonradır. // Tanzimat herkesin kanun önünde eşit olduğunu söyledi.
+sos-yenilik-4: Fabrika malı ucuz, el işi pahalı. Halk hangisini alır? // Avrupa’nın ucuz malları Osmanlı pazarına girdi. // El tezgâhları yarışamadı ve yerli küçük üretim zayıfladı.
+sos-yenilik-5: Matbaayı İbrahim Müteferrika kurdu. Yıl 1727. // Kuruluş Dönemi daha eski, Tanzimat ve II. Meşrutiyet daha yenidir. // 1727, Lale Devri’ne denk gelir.
+sos-yenilik-6: Başka bir şehre gidip orada olanları görmek ne işe yarar? // Elçiler Avrupa’da gördüklerini yazdı. // Amaç oradaki gelişmeleri tanıyıp örnek almaktı.
+lgs1-9: Metindeki söz ne veriyor? Can, mal ve ibadet güvenliği. // Bu söz halka güven verir. // Göç ettirme ya da devşirme metinde yok. // Kendini güvende gören halk devlete bağlanır.
+sos-iletisim-1: Ben dili kendi duygunu söyler, karşındakini suçlamaz. // “Sen hep…” ve “Ne kadar kabasın” suçlamadır. // “Bir daha konuşma” emirdir. // “Üzülüyorum” diyen kişi kendi duygusunu anlatır.
+sos-iletisim-2: “Ben onun yerinde olsam ne hissederdim?” // Ön yargı dinlemeden karar vermektir. // Kendini başkasının yerine koymaya empati denir.
+sos-iletisim-3: Hangisinde ses ya da yazı yok? // Konuşma ve şarkıda ses, mektupta yazı var. // Gülümsemek sözsüz mesaj verir.
+sos-iletisim-4: “Zorlaştırır” sorulmuş. // Göz teması, sakin konuşma ve soru sormak iletişime yardım eder. // Söz kesilince kişi dinlenmediğini hisseder.
+sos-iletisim-5: Herkesin katılabileceği çözüm hangisi? // Bağırmak, tek başına karar vermek ve ayrılmak sorunu çözmez. // Herkesi dinleyip ortak çözüm aranır.
+sos-iletisim-6: “Kitle” çok sayıda insan demektir. // Televizyon ve gazete aynı mesajı milyonlara ulaştırır. // Bunlara kitle iletişim araçları denir.
+sos-firsat-1: Bu çizgiler elle ya da ayakla hissedilir. Kim buna ihtiyaç duyar? // İşitme engelliler görerek yolunu bulur. // Görme engelliler kabartmayı bastonla ve ayakla hisseder.
+sos-firsat-2: Hangisi birinin bir yere ulaşmasını kolaylaştırır? // Asansörü ve alt yazıyı kaldırmak, kapıyı daraltmak zorlaştırır. // Rampa, tekerlekli sandalye kullananların otobüse binmesini sağlar.
+sos-firsat-3: Dokunarak okunan, kabartma noktalı yazı. // Mors sesli ya da ışıklı işaretlerdir, işaret dili elle konuşmaktır. // Kabartma noktalı yazı Braille alfabesidir.
+sos-firsat-4: Sana sormadan kolunu çekseler ne hissederdin? // Bağırmak ve çekmek kişiyi korkutur. // Önce yardım isteyip istemediği sorulur.
+sos-firsat-5: İşaret dilini kim kullanır? // Görme engelli kişi sesi duyar, işarete ihtiyacı olmaz. // İşitme engelliler haberi işaretlerle görerek anlar.
+sos-firsat-6: Çevrenin engel olduğu yeri bul. // Rampa, sesli ışık ve alt yazı engeli kaldırır. // Yalnız merdiven olan bina, sandalyedeki kişiye engel olur.
+sos-milli-1: Hangisi bütün milleti ilgilendirir? // Doğum günü, tatil planı ve forma rengi küçük bir grubu ilgilendirir. // Vatanın savunulması herkesin meselesidir.
+sos-milli-2: “Tekâlif” yükümlülükler demektir. Yıl 1921. // Tanzimat 1839, Kanun-i Esasi 1876, Lozan 1923’tür. // Sakarya Savaşı öncesinde halktan Tekâlif-i Milliye Emirleri ile yardım istendi.
+sos-milli-3: Zor günde birbirine destek olmanın adı ne? // Tasarruf az harcamak, rekabet yarışmaktır. // Birlikte yardım etmek dayanışmadır.
+sos-milli-4: Can düşünüyor mu, yapıyor mu? // “Yardım etmeliyiz” düşüncesi tutumdur. // Koli taşımak yapılan bir iştir, yani davranıştır.
+sos-milli-5: Birlikte bir işi başaran insanlar birbirine nasıl bakar? // Ortak amaç insanları yakınlaştırır. // Bunun sonucu toplumsal güvenin artmasıdır.
+sos-milli-6: O gece seçilmiş yönetim devrilmek istendi. // Halk seçtiği yönetime sahip çıktı. // Korunan şey demokrasi ve millî iradedir.
+sos-kultur-1: Sinan’ın üç dönemi var: çıraklık, kalfalık, ustalık. // Şehzade Camii çıraklık, Süleymaniye kalfalık eseridir. // Ustalık eserim dediği yapı Edirne’deki Selimiye Camii’dir.
+sos-kultur-2: Malını halkın yararına bırakmak. // Enderun saray okulu, lonca esnaf örgütü, divan yönetim kuruludur. // Bu bağışla kurulan kuruma vakıf denir.
+sos-kultur-3: Esnafın bağlı olduğu örgütü ara. // Medrese okul, külliye yapı topluluğu, vakıf hayır kurumudur. // Esnafı denetleyen örgüt loncadır.
+sos-kultur-4: Kitapların içindeki küçük resimler. // Hat güzel yazı, ebru su üstünde desen, çini süslü seramiktir. // Kitap resmine minyatür denir.
+sos-kultur-5: Camiyle birlikte okul, hastane ve aşevi yan yana. // Kervansaray yolcular, bedesten alışveriş içindir. // Bu yapı topluluğunun adı külliyedir.
+sos-kultur-6: Saray içindeki okulu ara. // Sıbyan mektebi ilkokul, darüşşifa hastane, lonca esnaf örgütüdür. // Devlet adamı yetiştiren saray okulu Enderun’dur.
+sos-nitelik-1: Vatandaş mahkemeye gidip hakkını almış. // Devletin yaptığı işlem de kanuna uymak zorundadır. // Devletin kanuna bağlı olması hukuk devletidir.
+sos-nitelik-2: Yönetenleri halk seçiyor. Bu yönetimin adı ne? // Laiklik inançla, sosyal devlet yardımla ilgilidir. // Oy kullanmak demokratik devletin gereğidir.
+sos-nitelik-3: İnanç ve ibadet özgürlüğü geçiyor. // Sosyal devlet ihtiyacı olanı korur. Monarşi tek kişinin yönetimidir. // İnanç özgürlüğünü laik devlet korur.
+sos-nitelik-4: Sosyal devlet, ihtiyacı olan vatandaşa destek olur. // Seçim demokratik devletle, bağımsız mahkeme hukuk devletiyle ilgilidir. // Yaşlılara maaş bağlamak sosyal devlet işidir.
+sos-nitelik-5: “Beklenmez” sorulmuş. // Eşitlik, bağımsız mahkeme ve hak aramak hukuk devletinde vardır. // Kimse kanundan üstün olamaz.
+sos-nitelik-6: Devletin temel kanunu hangisi? // Bu temel kanuna Anayasa denir. // Cumhuriyetin nitelikleri 2. maddesinde yazar.
+sos-yonetim-1: Kanun yapmanın adı yasamadır. Yasama kimin görevi? // Mahkemeler yargıyla, valilik ve belediye hizmetle ilgilenir. // Kanunları TBMM yapar.
+sos-yonetim-2: Yürütme, kanunları uygulamaktır. // TBMM yasama, Anayasa Mahkemesi yargıdır. Muhtar yalnız mahalleden sorumludur. // Yürütme görevi Cumhurbaşkanı’nındır.
+sos-yonetim-3: Güçler ayrı ellerde. // Kuvvetler birliği tam tersidir, hepsi tek elde toplanır. // Ayrı kurumlarda olmasına kuvvetler ayrılığı denir.
+sos-yonetim-4: Anlaşmazlığa mahkeme bakar. Mahkeme hangi güçtür? // Yasama kanun yapar, yürütme uygular. // Anlaşmazlığı yargı çözer.
+sos-yonetim-5: Hangisine oy veriyoruz? // Vali ve kaymakam atanır, hâkim de seçimle gelmez. // Belediye başkanını halk seçer.
+sos-yonetim-6: 2018’de sayı 550’den arttı. // 81 il sayısıdır, karıştırma. // Milletvekili sayısı 600’dür.
+sos-demokrasi-1: Anayasa ile fermanı ayır. Yıl 1876. // Tanzimat ve Islahat fermandır, padişahın yazılı emridir. // Kanun-i Esasi Osmanlı’nın ilk anayasasıdır.
+sos-demokrasi-2: Önce belediye, sonra milletvekili seçimi hakkı geldi. // Belediye seçimleri için yıl 1930’dur. // Milletvekili seçme ve seçilme hakkı 1934’te geldi.
+sos-demokrasi-3: Olayların yıllarını yaz. // TBMM’nin açılması 1920. // Saltanatın kaldırılması 1922. // Cumhuriyet’in ilanı 1923. Sıra bu.
+sos-demokrasi-4: Dondurmacıda tek çeşit mi istersin, çok çeşit mi? // Farklı partiler farklı düşünceleri savunur. // Halk istediğini seçebilir.
+sos-demokrasi-5: Hanedan, padişah ailesidir. Yönetim ailenin elinden ne zaman çıktı? // Matbaa, tımar ve Lale Devri egemenlikle ilgili değildir. // 1922’de saltanat kaldırıldı ve padişahlık bitti.
+sos-demokrasi-6: 1839’da parti, cumhurbaşkanı ya da kadın milletvekili yoktu. // Bu üçü Cumhuriyet dönemindedir. // Tanzimat herkesi kanun önünde eşit saydı.
+sos-sorun-1: Demokraside yönetim nasıl değişir? // Partiler, oy ve özgür basın demokrasinin parçasıdır. // Yönetimi zorla devirmek halkın oyunu yok sayar.
+sos-sorun-2: “Çoğul” birden fazla demektir. // Herkesin aynı düşünmesi çoğulculuk değildir. // Farklı düşüncelerin bir arada olması çoğulculuktur.
+sos-sorun-3: Haber yanlışsa paylaşınca ne olur? // Başlık tek başına yanıltabilir. // Önce güvenilir bir kaynaktan doğrulanır.
+sos-sorun-4: Sınıf başkanını yalnız üç kişi seçse ne olur? // Oy vermeyenlerin isteği bilinmez. // Halkın isteği yönetime tam yansımaz.
+sos-sorun-5: Demokrasi yalnız çoğunluğu mu korur? // Azınlıkta kalan da vatandaştır, oy verir ve konuşur. // Hakları korunur, görüşünü söyleyebilir.
+sos-sorun-6: Hem karşı çıkıp hem saygılı kalmak mümkün. // Kavga, küsmek ve kâğıt saklamak demokratik değildir. // Görüş nedenleriyle ve saygıyla söylenir.
+sos-kalkinma-1: “İktisat” ekonomi demektir. // Erzurum, Sivas ve Amasya Millî Mücadele ile ilgilidir. // Ekonomi hedefleri İzmir İktisat Kongresi’nde konuşuldu.
+sos-kalkinma-2: Kısaltmayı aç: G, A, P. // G güneydoğu, A Anadolu, P proje. // Proje Güneydoğu Anadolu bölgesindedir.
+sos-kalkinma-3: Aşar, tarladan çıkan üründen alınan vergiydi. // Üründen vergi veren kişi çiftçidir. // Kalkınca köylü rahatladı.
+sos-kalkinma-4: İhtiyacımızı kendimiz yaparsak başkasından almamız gerekir mi? // Yerli üretim artınca iş alanları da artar. // Dışarıdan alma ihtiyacı, yani dışa bağımlılık azalır.
+sos-kalkinma-5: Ülkeyi ileri götüren seçeneği ara. // Fabrika kapatmak ve orman kesmek zarar verir. // Yerli uydu üretmek kalkınma hamlesidir.
+sos-kalkinma-6: Kalkınmış ülkede yaşam nasıldır? // İşsizlik ve düşük okuryazarlık gelişmemişliği gösterir. // Eğitim ve sağlık hizmetlerinin iyi olması beklenir.
+sos-dongu-1: Ürün yapılmıyor, yenmiyor, taşınıyor. // Yetiştirmek üretim, yemek tüketimdir. // Markete taşımak dağıtımdır.
+sos-dongu-2: Yeni bir ürün ortaya çıkan seçeneği bul. // Yemek ve satın almak tüketim, taşımak dağıtımdır. // Sütten peynir yapmak üretimdir.
+sos-dongu-3: Aldığın oyuncak bozuk çıkarsa mağazaya ne gösterirsin? // Fiş ürünü ucuzlatmaz ya da sağlamlaştırmaz. // Alışverişin kanıtıdır, hakkını aramanı sağlar.
+sos-dongu-4: Kimse almazsa satıcı ne yapar? // Tüketim azalınca ürünler satılmaz. // Önce üreticinin satışı düşer, sonra üretim azalır.
+sos-dongu-5: “Bilinçli” düşünerek alan demektir. // Hemen almak, tarihe bakmamak ve fiş almamak bilinçsizliktir. // Bilinçli tüketici fiyatları karşılaştırır.
+sos-dongu-6: Gelişmiş ülkede fabrikalar nasıl çalışır? // Gelişmiş ülke üretir, yatırım yapar ve ulaşımı güçlüdür. // Üretimde teknolojiden çok yararlanır.
+sos-gelecek-1: “Aykırı” sorulmuş. Hangisi dürüst değil? // Kaynak göstermek, tekrarlamak ve izin almak doğrudur. // Sonucu değiştirmek aldatmaktır, etiğe aykırıdır.
+sos-gelecek-2: Kanıt, gerçekten görülen bir bilgidir. // Rüya kanıt değildir. “Kesin” ve “eminim” sözleri de kanıt vermez. // Alışverişin her yıl artması gerçek bir bilgidir. Öngörü buna dayanıyor.
+sos-gelecek-3: “Olumsuz” sorulmuş. // Erken teşhis, hızlı haberleşme ve uzaktan eğitim yararlıdır. // Elektronik atıklar doğaya zarar verir.
+sos-gelecek-4: Evinin anahtarını herkese verir misin? // Kısa ve aynı şifre kolay bulunur, bilinmeyen bağlantı tehlikelidir. // Güçlü şifre kullanılır ve kimseyle paylaşılmaz.
+sos-gelecek-5: Başkasının emeğini kendinin gibi göstermek. // Empati anlamak, öngörü tahmin etmektir. // Kaynak göstermeden almaya intihal denir.
+sos-gelecek-6: Aracı kullanan kişiye ne olur? // Yollar ve yolculuk devam eder. // Sürücüye daha az gerek kalır, bu meslekte değişim olur.
+sos-bilimler-1: “Kazı” sözcüğü hangi bilimi hatırlatıyor? // Hukuk kanunları, psikoloji davranışı, ekonomi üretimi inceler. // Kazı yapan bilim arkeolojidir.
+sos-bilimler-2: Duygularla ilgilenen kişiye psikolog denir. // Coğrafya yeryüzünü, arkeoloji kazıyı ele alır. // Duygu ve davranışı psikoloji inceler.
+sos-bilimler-3: Tek kişiyi değil, aileleri ve toplumu inceliyor. // Arkeoloji eski eserleri inceler. Kimya ve astronomi fen bilimidir. // Toplumu inceleyen bilim sosyolojidir.
+sos-bilimler-4: Üretim, tüketim, para. Hangi bilim? // Tarih geçmişi, felsefe düşünceyi, psikoloji davranışı inceler. // Bunları ekonomi inceler.
+sos-bilimler-5: “Sosyal” toplumla ilgili demektir. // Yıldız, element ve bitki fen bilimlerinin konusudur. // Sosyal bilimlerin ortak konusu insan ve toplumdur.
+sos-bilimler-6: Bu sorunun cevabı deneyle ya da haritayla bulunur mu? // “Adil olmak nedir?” düşünerek tartışılır. // Bu tür soruları felsefe sorar.
+sos-problem-1: Neyi çözeceğini bilmeden başlayabilir misin? // Uygulama, değerlendirme ve paylaşma sonra gelir. // Önce problem tanımlanır.
+sos-problem-2: Cevabı sayı olan soruyu ara. // “En iyi” ve “güzel” kişiye göre değişir. // “Kaç kişi” sorusunun cevabı sayılarak bulunur.
+sos-problem-3: Önce ve sonra ölçüyor. Neyi görmek istiyor? // İki sayıyı karşılaştırınca atık azalmış mı görür. // Amacı çözümün işe yarayıp yaramadığını anlamaktır.
+sos-problem-4: Tek başına çözmek zorunda değilsin. // Paylaşmak ve katılmak zorbalığı büyütür, susmak da çözmez. // Güvendiğin bir yetişkine ya da öğretmene söylenir.
+sos-problem-5: Toprak ve ağaç ile ilgilenen kuruluş. // Yeşilay bağımlılıkla, Kızılay yardımla, AKUT kurtarmayla ilgilenir. // Ağaçlandırma yapan TEMA’dır.
+sos-problem-6: Hem belediye hem vatandaş bir şey yapmalı. // Okula gitmemek ya da görmezden gelmek çözüm değildir. // Yaya geçidi istemek ve kurallara uymak ortak çözümdür.
+deneme-1-16: Suçlama var mı, duygu var mı? // “Hep sen…” ve “senin gibi” suçlar, “Hemen topla” emreder. // “Zorlanıyorum” diyen kişi kendini anlatır.
+deneme-1-17: Rampa, ses ve kabartma kimlere yarar? // Tekerlekli sandalye kullananlar ve görme engelliler düşünülmüş. // Amaç herkesin müzeden yararlanmasıdır.
+deneme-1-18: Bir ülkedeki sorun ötekini de durdurmuş. // Fabrika parçayı başka ülkeden alıyor, yani ticaret var. // Bu, ekonomilerin birbirine bağlı olduğunu gösterir.
+deneme-1-19: Oraya yerleşen aileler ne yapar? Toprağı eker, orada yaşar. // Bu iskân politikasıdır. // Zamanla fethedilen yer Türk yurdu olur.
+deneme-1-20: Matbaa ne basar? // Kitap elle yazılınca az, matbaada basılınca çok olur. // Kitaplar çoğalır, bilgi yayılır.
+deneme-2-16: Cephaneyi taşıyanlar asker değil, kadınlar. // Demek ki yalnız askerler mücadele etmedi. // Topyekûn, hep birlikte demektir. Bütün halk katıldı.
+deneme-2-17: İki küs arkadaşı barıştırmaya çalışan kişi ne yapar? // Türkiye tarafların görüşmesine yardım ediyor. // Buna ara buluculuk denir.
+deneme-2-18: Hizmet ücretsiz. Kim karşılıksız yardım ederdi? // Lonca esnafla, Enderun eğitimle, divan yönetimle ilgilidir. // Karşılıksız hizmeti vakıflar verirdi.
+deneme-2-19: “Çok uluslu” devleti parçalayan düşünce uluslarla ilgilidir. // Hümanizm insanı, merkantilizm değerli madeni, feodalite toprak beylerini anlatır. // Her millet kendi devletini isteyince milliyetçilik etkili oldu.
+deneme-2-20: Tımar iki işe yarıyordu: toprak ekiliyor, asker yetişiyordu. // Bozulunca toprak iyi işlenmez, üretim düşer. // Tımar sahibi asker besleyemez, asker sayısı da azalır.
+deneme-3-16: Her binanın işini söyle: medrese, hastane, aşevi. // Medrese eğitim, hastane sağlık, aşevi yardım içindir. // Hepsi birlikte düşünülmüştür.
+deneme-3-17: 1839 Tanzimat, 1876 Kanun-i Esasi. // Tanzimat kanun önünde eşitlik getirdi. // Kanun-i Esasi ile halk meclise temsilci seçti. // İkisi de halka yeni haklar tanıdı.
+deneme-3-18: Hâkim özgürce karar veriyor. Hangi devlet niteliği? // Laiklik inançla, sosyal devlet yardımla ilgilidir. // Bağımsız yargı hukuk devletinin temelidir.
+deneme-3-19: Eşitlik herkese aynı şeyi vermektir. Fırsat eşitliği herkesin aynı sonuca ulaşabilmesidir. // Aynı tabure verilirse kısa çocuk yine göremez. // İhtiyacına göre yüksek tabure verilirse o da maçı izler.
+deneme-3-20: Karşındaki ne anlamış, nasıl öğrenirsin? // Bağırmak ve suçlamak yanlış anlamayı düzeltmez. // Ne anladığını sorar, sonra mesajını açıklarsın.
+deneme-4-16: Kanun yapılmış, şimdi uygulanıyor. // Yasama yapar, yargı karar verir. // Uygulayan güç yürütmedir.
+deneme-4-17: Millet yönetime ne zaman sahip çıktı? // Yeniçeri, Lale Devri ve Nizam-ı Cedit padişah dönemindeki olaylardır. // 23 Nisan 1920’de TBMM açıldı ve millet kendini yönetti.
+deneme-4-18: Bu kişi iki hata yapıyor. Hangileri? // Doğrulamadan paylaşınca yanlış bilgi yayılır. // Yalnız kendi görüşünü okuyunca farklı görüşleri duymaz.
+deneme-4-19: Yakıtı en çok ne kullanır? Kamyonlar. // Kamyonlar ürünü taşır, bu dağıtımdır. // Taşıma pahalanınca ürün de pahalanır.
+deneme-4-20: Üç ipucu var: antik kent, dönem, ticaret. // Antik kentte kazı: arkeoloji. // Geçmiş dönem: tarih. // Ticaret ve para: ekonomi.
+deneme-5-16: Ece konuşurken Mert ne yapıyor? // Telefonuna bakıyor ve başka bir şey söylüyor. // Ece emir vermedi, ikisi aynı anda da konuşmadı. // Sorun Mert’in etkin dinlememesidir.
+deneme-5-17: Herkes yardıma koşmuş. // Tasarruf az harcamak, rekabet yarışmaktır. // Zor günde destek olmaya dayanışma denir.
+deneme-5-18: Havanın sınırı var mı? // Bir ülkenin bacasından çıkan gaz bütün dünyaya yayılır. // Neden de etki de sınırları aşar, bu yüzden birlikte çözülür.
+deneme-5-19: Diline ve inancına karışılmayan halk ne hisseder? // Halk yeni yönetimden korkmaz. // Osmanlı yönetimini daha kolay benimser.
+deneme-5-20: Elçi gittiği yerde görür ve yazar. // Elçiler Avrupa’daki yenilikleri anlattı. // Amaç oradaki gelişmeleri tanımaktı.
+deneme-6-16: El yazması kitap ve küçük resim. // Hat yazı, ebru su üstünde desen, çini seramiktir. // Kitap resimleri minyatürdür.
+deneme-6-17: Kabartmayı kim hisseder ve ona ihtiyaç duyar? // Görme engelli kişi yolu bastonla ya da ayağıyla bulur. // Sarı yollar öncelikle onlar içindir.
+deneme-6-18: Devşirilen çocuk büyüyünce ne olurdu? // Eğitilir, asker ya da devlet görevlisi olurdu. // Amaç orduya ve yönetime eğitimli insan yetiştirmekti.
+deneme-6-19: Makine günde yüz kumaş, el tezgâhı bir kumaş dokur. // Fabrika malı hızlı ve ucuz üretilir. // El tezgâhı bu fiyatla yarışamadı.
+deneme-6-20: “Olumsuz” ve “kültür” sözlerine dikkat et. // Kültür tanımak, arkadaş edinmek ve hızlı bilgi olumludur. // Yerel geleneklerin unutulması olumsuzdur.
+deneme-7-16: Devlet eğitim veriyor ve yaşlıya destek oluyor. // Laik devlet inançla, üniter devlet ülkenin bütünlüğüyle ilgilidir. // Vatandaşın ihtiyacını gözeten sosyal devlettir.
+deneme-7-17: Seçim günü sandıkta kim oy verir? // Bakanlar ya da mahkeme seçmez. // Cumhurbaşkanını halk doğrudan oyuyla seçer.
+deneme-7-18: Kendi yapan başkasına muhtaç olur mu? // Üretim ve mühendis ihtiyacı artar, bitmez. // Dışa bağımlılık azalır.
+deneme-7-19: Metinde azalan ne, yeni gelen ne? // Paketlemede daha az kişi çalışıyor. // Robot bakımı ve programlama için yeni kişiler aranıyor. // Bazı işler azalıyor, yenileri çıkıyor.
+deneme-7-20: Sorun belli. Çözmeden önce neyi bilmek gerekir? // Birini suçlamak çözüm değildir, değerlendirme en sondadır. // Önce suyun nerede ve ne kadar harcandığı araştırılır.
+deneme-8-16: Seyahat gezi demektir. Gezen kişi ne yazar? // Evliya Çelebi savaş planı ya da kanun yazmadı. // Gezdiği yerlerin yaşayışını anlattı. O dönemi buradan öğreniriz.
+deneme-8-17: Her olayın yanına yılını yaz. // Tanzimat 1839, Kanun-i Esasi 1876. // TBMM 1920, Cumhuriyet 1923. // Eskiden yeniye sıra budur.
+deneme-8-18: Domates başka bir ürün oluyor. // Kamyonla taşımak dağıtım, yemekte kullanmak tüketimdir. // Salçaya dönüşmesi üretimdir.
+deneme-8-19: Harita, ova ve nüfus sözcüklerine bak. // Psikoloji davranışı, hukuk kanunu, felsefe düşünceyi inceler. // İnsan ile yer ilişkisini coğrafya inceler.
+deneme-8-20: Oy vermeyenlerin isteği nereden bilinecek? // Katılım 85’ten 55’e inmiş, yani daha çok kişi oy vermemiş. // Halkın görüşü yönetime daha az yansır.
+sos1: Güneş doğudan doğar. Yüzün doğuda. // Arkan batıdır. // Sağ elin güneyi, sol elin kuzeyi gösterir.
+sos2: Dünya’nın tam ortasından geçen, 0 derece paraleli. // Başlangıç meridyeni Dünya’yı doğu ve batı diye böler. // Kuzey ve güney diye bölen Ekvator’dur.
+sos3: Yazın deniz tatili, kışın yağmur. Neresi? // Karadeniz’de her mevsim yağmur yağar. // Karasal iklimde kış çok soğuktur. // Tarif edilen Akdeniz iklimidir.
+sos4: Çivi yazısını kim buldu? // Lidyalılar parayı buldu. // Hitit ve Urartu Anadolu uygarlığıdır. // Mezopotamya’da yazıyı Sümerler buldu.
+sos5: Ekmeği düşün: fırın, market, sofra. // Önce üretilir. // Sonra dağıtılır, en son tüketilir.
+sos6: Hak sana verilendir, sorumluluk senin yapman gerekendir. // Eğitim, tedavi ve oyun haktır. // Eşyaları özenli kullanmak senin görevindir.
