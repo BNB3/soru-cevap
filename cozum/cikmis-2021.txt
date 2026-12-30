@@ -1,0 +1,100 @@
+tur-1 C: Pota, madenlerin eritilip yeni biçim aldığı kaptır. Yazar aldıklarına ne yapıyor? // Halk şiirlerini ve masallarını alıp çağdaş bir şekle sokuyor. // Yani onları kendi yazış biçimine göre yeniden şekillendiriyor. Cevap C.
+tur-2 B: Zamana meydan okuyan yapı yıkılır mı, ayakta mı kalır? // Taş ve mermer dayanıklıdır, yapı yüzyıllarca ayakta kalır. // Bu, kalıcı demektir. Cevap B.
+tur-3 A: Hamur gibi yoğurup yeniden şekil vermek neyi anlatır? // Coğrafyanın insanı değiştirdiği söyleniyor. // A’da da olaylar kişide değişim yaratmış. Cevap A.
+tur-4 A: “Pozitif bakmak” yerine hangi söz gelebilir? // Pozitif, olumlu demektir. // Hayata olumlu bakanın mutlu olduğunu söyleyen cümle A’dır. Cevap A.
+tur-5 C: Uzaktan bakınca iş kolay görünüyor. Hangi atasözünde “uzak” anlamı var? // Davulun sesi yakından kulağı rahatsız eder, uzaktan güzel gelir. // Dışarıdan bakan da işin zorluğunu bilmez. Cevap C.
+tur-6 B: Telefon geliştirildi, ama yaygınlaşmadı. Araya zıtlık bildiren söz gerekir. // Ama, ancak ve fakat zıtlık bildirir, üçü de uyar. // “Kısaca” özet için kullanılır, anlamı bozar. Cevap B.
+tur-7 C: “Örneğin, ancak, bunun sonucunda” ile başlayan cümleler ilk cümle olamaz. // İlk cümle 2: doğal malzeme kullanıldı. Örneği 1’de. // Sonra 4’te doğayla bağ koptu, 3’te bunun sonucu geldi. // Sıra 2, 1, 4, 3. Cevap C.
+tur-8 D: 7,5 milyon yıllık olan ne: baraj mı, fosil mi? // Fosil o kadar eskidir. A ve C bunu baraja vermiş. // B’de sıra ters, kazı fosil bulununca başlamış gibi. // Hepsi doğru yerde olan D’dir. Cevap D.
+tur-9 A: Her dörtlükte zıt anlamlı iki sözcük ara. // 1. dörtlükte iyi ile kötü, 2. dörtlükte yaşlı ile genç var. // Zıt sözcükleri birlikte kullanmak karşıtlık sanatıdır. Cevap A.
+tur-10 D: Yazar neye üzülüyor: hayvanlara ilgi olmasına mı, dillere ilgi olmamasına mı? // Hayvanlar haber oluyor, yok olan diller olmuyor. // Yazar, dil kaybının önemsenmemesinden yakınıyor. Cevap D.
+tur-11 C: Yazara göre para mutluluğun kendisi mi, ona giden yolda bir yardımcı mı? // Bir noktadan sonra para yetmiyor, yalnızca çabaları gerçekleştirmeye yarıyor. // Yani para araçtır, amaç değildir. Cevap C.
+tur-12 D: Konuşan kişi danstan şikâyet ediyor mu? // Ders almış (A), kendi fikirlerini katmış (B), kıyafetlere sevgisini yansıtmış (C). // Hayatının zorlaştığına dair bir söz yok. Cevap D.
+tur-13 C: Seçenekleri metinde ara. // Ortamın ruhuna sinmesi A, taklit olmaması B, sanatına sinmesi D. // Özgürlük ve başarı ilişkisi geçmiyor. Cevap C.
+tur-14 A: Yazar geçmişe takılmıyor, vakit kaybetmiyor. O hâlde ne yapar? // “Eskiyle uğraşmak yerine” sözünden sonra yeni bir iş gelmeli. // Yeni ve daha iyi bir hikâyeye başlaması uygundur. B ve C geçmişle uğraşıyor. Cevap A.
+tur-15 B: Metinde yazarın beğenisini gösteren söz var mı? // “Zengin içerik” ve “iyi bir kaynak” sözleri kişisel görüştür. // Hayal, tanım ve sayı yok. Cevap B.
+tur-16 A: Hangi cümlede “için, maksadıyla” gibi bir amaç yok? // 2’de uyum sağlamak için, 3’te korunmak için, 4’te farklılaştırmak maksadıyla deniyor. // 1. cümle yalnızca araştırma yapıldığını söylüyor. Cevap A.
+tur-17 C: “Kesinlikle” denince abartılı ve metinde olmayan bilgiyi ele. // Önce nereyi gezdiği yazmıyor, bütün dünya denmiyor, ulaşım sınırlıymış. // Gördüklerini günü gününe yazmış, yani beklememiş. Cevap C.
+tur-18 D: Metin malzeme seçimini mi, malzeme geliştirmeyi mi anlatıyor? // Seçimi anlatıyor: amaca uygunluk, teknolojik altyapı, kullanıcı beklentisi. // Yeni malzeme geliştirmenin teknolojiye bağlı olduğu söylenmiyor. Cevap D.
+tur-19 A: Bir kişinin doğumundan ölümüne yaşamı anlatılıyor. Kim anlatıyor? // Başkası anlatıyor: “dünyaya geldi, gözlerini yumdu”. // Başkasının yazdığı yaşam öyküsü biyografidir. Kendi yazsaydı otobiyografi olurdu. Cevap A.
+tur-20 B: Olay, zaman, yer ve kişiyi ara. // Kişiler: Muzaffer Bey ve anlatan. Yer: zemin katın köşesi. Olay: sohbet. // Saat, gün ya da mevsim yok. Cevap B.
+tur-21 D: Birinci metin bir kitap hakkında ne yapıyor, ikincisi neyi gösteriyor? // Birincisi kitabı tanıtıyor, bilgi veriyor: açıklama. // İkincisi duvarları, kapıyı, gökyüzünü gözümüzde canlandırıyor: betimleme. Cevap D.
+tur-22 B: Her soruya metinden yanıt vermeye çalış. // Süre yaşa göre değişir (A), dikkat önemlidir (C), oyun ve şiir gibi etkinlikler yapılabilir (D). // Neden dinlediğimiz, yani amaç anlatılmıyor. Cevap B.
+tur-23 C: Merak, bilmek istemek ve biraz da kaygılanmaktır. // A özlem, B heyecan, D gurur bildiriyor. // C’de kişi gelmeyen birinin nerede olduğunu merak ediyor. Cevap C.
+tur-24 B: Önce hikâye ve deneme çubuklarını, sonra masal ile şiiri karşılaştır. // Roman 30, hikâye 20, deneme 25, şiir 10 olmalı. Masal şiirden az. // A’da hikâye 15, C’de masal şiire eşit, D’de masal şiirden çok. Cevap B.
+tur-25 B: Görseldeki dört bilgiyi seçeneklerle eşleştir. // Kullanım yükselmiş (A), en çok giyim alınmış (C), e-devlet %51,5 yani yarıdan fazla (D). // İletişim becerisiyle ilgili bilgi yok. Cevap B.
+mat-1 C: Birinci işlemi hesapla, ikincisinde dağılma özelliğini kullan. // Yıldız: 2 + 7 − 2 = 7. // −4 hem 5 ile hem −3 ile çarpılmış, daire −3. // 7 + (−3) = 4. Cevap C.
+mat-2 B: Aynı sayı kaç kez yan yana çarpılmış? // −5, 5 kez çarpılmış. // Üslü yazarken negatif sayı parantez içinde olur: (−5)⁵. Cevap B.
+mat-3 D: Önce bölme ve çarpma, sonra çıkarma. // −16 ÷ 2 = −8. −2 × (−3) = 6. // −8 − 6 = −14. Cevap D.
+mat-4 C: Denizaltının yeri negatif sayıyla gösterilir. // Fark: 8537 − (−248). // 8537 + 248 = 8785. Cevap C.
+mat-5 C: Her noktada kartı −2 ile karşılaştır. Büyükse büyükten küçüğü çıkar, küçükse topla. // A: −5 küçük, −2 + (−5) = −7. // B: 2 büyük, 2 − (−2) = 4. // C: −4 küçük, −2 + (−4) = −6. // Yazılanlar −7, 4 ve −6. −4 yok. Cevap C.
+mat-6 A: 377’yi 90’a böl ve kalanın tekrar edip etmediğine bak. // 377 ÷ 90 = 4, kalan 17. Sonra 1 gelir, ardından hep 8: 4,1888... // Yalnızca 8 tekrar ettiği için çizgi 8’in üstündedir. Cevap A.
+mat-7 C: Eşitliğin her parçası −2’ye eşit. // Üçgen bölü −3 eşittir −2: üçgen 6. // 10 bölü kare eşittir −2: kare −5. // 6 + (−5) = 1. Cevap C.
+mat-8 D: Eksi ile eksi yan yana gelince artı olur. // −2/3 + 3/2. // −4/6 + 9/6 = 5/6. Cevap D.
+mat-9 D: Dört sayıyı hesapla. Negatif olan en küçüktür. // (−1/2)² = 1/4, (1/3)² = 1/9, (1/3)³ = 1/27, (−1/2)³ = −1/8. // Büyükten küçüğe: 1/4, 1/9, 1/27, −1/8. Cevap D.
+mat-10 A: Sıra: önce kare, sonra bölme, en son çıkarma. // (−1/2)² = 1/4. 3/4 ÷ 1/4 = 3. // 1/2 − 3 = −5/2. // Negatif ve tam sayı değil, yani negatif bir rasyonel sayı. Cevap A.
+mat-11 B: Çekmecelerin toplam kısalması, kapakların uzamasıdır. // Başta kapak: 2 − 3/5 = 7/5 m. // İki çekmece 1/10’ar kısalır: 2/10 = 1/5 m. // 7/5 + 1/5 = 8/5 = 1 tam 3/5 m. Cevap B.
+mat-12 D: Üç borunun toplamından üst üste gelen kısımları çıkar. // Toplam: 3 × (x + 2) = 3x + 6. // İki yerde 5’er cm iç içe: 10 çıkar. // 3x + 6 − 10 = 3x − 4. Cevap D.
+mat-13 C: n yerine 8 yaz. // 6 × 8 = 48. // 48 − 3 = 45. Cevap C.
+mat-14 D: İki kefede de olan aynı şekilleri sil. // İki yanda 3’er üçgen var, silinir. Birer kare de silinir. // Solda dikdörtgen, sağda bir kare ve bir daire kalır: 4 + 2 = 6 kg. Cevap D.
+mat-15 B: Parantezleri aç. −2 ile −x çarpınca 2x olur. // 3x − 6 + 2x − 4 = −14x + 28. // 5x − 10 = −14x + 28, 19x = 38. // x = 2. Cevap B.
+mat-16 A: Kısa kenar 3 pay, uzun kenar 4 pay. Çevrede kaç pay var? // 2 × (3 + 4) = 14 pay, 21 cm. Bir pay 1,5 cm. // Kenarlar 4,5 cm ve 6 cm. Bir fotoğraf: 4,5 × 6 = 27 cm². // 8 fotoğraf: 8 × 27 = 216 cm². Cevap A.
+mat-17 B: 11’den 33’e kaçla çarparak geçilir? // 11 × 3 = 33. // 6 × 3 = 18. Cevap B.
+mat-18 A: Usta artınca iş daha kısa sürer. Bu ters orantıdır. // Toplam iş: 8 × 36 = 288. // 288 ÷ 12 = 24 gün. Cevap A.
+mat-19 C: Elma 3 pay, portakal 5 pay olsun. Fark nereden kapanmış? // Portakal elmadan 2 pay fazlaydı. 30 kg daha fazla satılınca eşitlendi. // 2 pay 30 kg, 1 pay 15 kg. // Toplam 8 pay: 8 × 15 = 120 kg. Cevap C.
+mat-20 B: %20 ile %8’in farkı yüzde kaç eder? // %12. // %36, 108 ise %12 bunun üçte biridir: 108 ÷ 3 = 36. Cevap B.
+mat-21 B: Çamaşır makinesi peşin (indirim), bulaşık makinesi taksitli (artış). // Çamaşır: 3000’in %5’i 150, 3000 − 150 = 2850 TL. // Bulaşık: 4000 + 200 = 4200, bir taksit 4200 ÷ 5 = 840 TL. // Toplam 2850 + 840 = 3690 TL. Cevap B.
+mat-22 A: AB ile LC paralel. 66°’nin iç ters açısı nerede? // İç ters açı KLC açısıdır: 66°. // LM bunu ikiye böler: 33°. // KML ile MLC de iç ters açıdır: 33°. Cevap A.
+mat-23 C: Düzgün beşgenin bir iç açısı 108°, eşkenar üçgenin 60°. // EAF açısı: 108 − 60 = 48°. // AE ile AF eşit olduğundan üçgen ikizkenar: (180 − 48) ÷ 2 = 66°. // DEF: 108 − 66 = 42°. Cevap C.
+mat-24 B: Yamuğun alanı: iki taban toplanır, yükseklikle çarpılır, 2’ye bölünür. // 112 × 2 ÷ 4 = 56, tabanların toplamı. // 56 − 19 = 37 cm. Cevap B.
+mat-25 A: Tam çember 360°. ACB yayı kaç derece kalır? // 360 − 252 = 108°. // Çevre: 2 × 3 × 5 = 30 cm. // 30 × 108 ÷ 360 = 9 cm. Cevap A.
+fen-1 D: Türksat haberleşme uydusudur. Gözlem uydularından ilki hangisi? // Göktürk-2 ve Rasat 2003’ten sonra fırlatılmıştır. // 2003’te fırlatılan ilk gözlem uydumuz Bilsat’tır. Cevap D.
+fen-2 B: Kirliliğe hangi şey sebep oluyor? // Gereksiz lambalar geceyi aydınlatır, yıldızlar görünmez. // Buna ışık kirliliği denir. Cevap B.
+fen-3 C: Gözlemevi şehir ışığına yakın mı, uzak mı olmalı? // Şehir ışığı gözlemi bozar, III yanlış. // Depremden uzak ve temiz havalı olması gerekir: I ve II. Cevap C.
+fen-4 D: Gündüz gördüğümüz yıldız hangisi? // Çoban Yıldızı aslında Venüs gezegenidir, Halley kuyruklu yıldızdır, Kuzey Yıldızı çok uzaktır. // Dünya’ya en yakın yıldız Güneş’tir. Cevap D.
+fen-5 C: Newton ve dinamometre hangisine aittir? // Ağırlık: birimi newton (II), aleti dinamometre (III). // Kütle: değişmeyen madde miktarı (I), birimi kilogram (IV). Cevap C.
+fen-6 B: Kinetik enerji hareket enerjisidir. Yükseklik hangi enerjiyi etkiler? // Yükseklik çekim potansiyel enerjisini etkiler, III yanlış. // Kinetik enerji kütle ve sürate bağlıdır: I ve II. Cevap B.
+fen-7 C: Kuvvetler aynı. İşi ne belirler? // Yol uzadıkça iş artar. // En uzun yol 4 m, Suna. Cevap C.
+fen-8 B: Kütlenin etkisi araştırılıyor. Yükseklik aynı mı kalmalı? // Yükseklikleri eşit, kütleleri farklı iki bilye ara. // K: m ve 2h. M: 2m ve 2h. Cevap B.
+fen-9 A: Araç durunca hareket enerjisi nereye gitti? // Lastik ısındığına göre kinetik enerji ısıya dönüştü. Cevap A.
+fen-10 C: Sivri ön kısım havayı ve suyu yarar. Geniş paraşüt ne yapar? // Paraşüt direnci artırır, kanat ise uçağın havada kalmasını sağlar. // Hızlı tren (II) ve sürat teknesi (IV) direnci azaltır. Cevap C.
+fen-11 C: Kırmızı elma hangi ışığı yansıtır? Ortamda o ışık var mı? // Yalnızca kırmızıyı yansıtır, mavi ışığı soğurur. // Gözümüze ışık gelmediği için siyah görünür. Cevap C.
+fen-12 A: Beyaz ve siyah cisim ışığa ne yapar? // Çoğunu yansıtan K beyaz, çoğunu soğuran L siyahtır. // Bir kısmını yansıtan M yeşil gibi bir renktir. Cevap A.
+fen-13 A: Düz yüzeyde görüntü cisimle aynı boydadır. Geniş alan gösteren hangisi? // K düz ayna. // L geniş görüş sağladığı için tümsek ayna. Cevap A.
+fen-14 D: Okları dışa bakan çizim ince kenarlı mı, kalın kenarlı mı mercektir? // I ince kenarlıdır, ışığı toplar: öteki yandaki odak L’den geçer. // II kalın kenarlıdır, ışığı dağıtır: kırılan ışının uzantısı K’den geçer. Cevap D.
+fen-15 A: K devresinde ampuller tek yolda, L’de ayrı kollarda. // K seri, L paralel: I doğru, III yanlış. // Paralelde her ampul pilin gerilimini tam alır, daha parlak yanar: II doğru, IV yanlış. Cevap A.
+fen-16 B: Katmanlarda dolanan ve çekirdekte bulunan parçacığı düşün. // Dıştakiler elektron, çekirdekteki artılar proton olmalı. // Çizimde ikisi ters yazılmış. Cevap B.
+fen-17 D: I. modelde kaç renk, II. modelde kaç renk top var? // I: 1 cins, 3 atom. II: 2 cins, 3 atom. // Atom sayıları eşit ama çeşitleri eşit değil. D yanlıştır. Cevap D.
+fen-18 D: Hem molekül hem bileşik olmalı: ayrı bir grup ve en az iki cins atom. // A ve C tek cins atomdan, element. B düzenli dizilmiş, molekül değil. // D’de bir büyük ve dört küçük farklı atom var. Cevap D.
+fen-19 B: Gazoza kabarcık veren gaz hangisidir? // Karbondioksittir. // Formülü CO₂’dir. HCl hidrojen klorürdür. Cevap B.
+fen-20 A: Sıcaklık için şeker türü ve miktarı aynı, sıcaklık farklı olmalı. // I ve III: ikisi de 20 g toz şeker, 25 °C ve 50 °C. // Temas yüzeyi için sıcaklık ve miktar aynı: I ve II, toz ve küp. // IV 30 g olduğu için karşılaştırmaya uymaz. Cevap A.
+fen-21 B: Huninin musluğu altta. Önce hangi sıvı akar? // Alttaki L daha yoğundur ve önce akar. // Yoğunluk farkı kullanılır, hunide K kalır. Cevap B.
+fen-22 D: Canlıda en küçük yapı birimi hangisi? // Sıra: hücre, doku, organ, sistem. // Kalp kası hücresi, kalp kası dokusu, kalp, dolaşım sistemi. Cevap D.
+fen-23 A: Hazırlıkta çekirdek zarı duruyor mu? // Hazırlıkta çekirdek belli, kromozomlar daha görünmüyor. // B’de zar parçalanıyor, C’de kromozomlar ortada, D’de ayrılıyor. Cevap A.
+fen-24 C: Döllenme, türün kromozom sayısını iki katına mı çıkarır, yoksa eski hâline mi getirir? // Mayoz 2n’yi n yapar, döllenme n’yi yeniden 2n yapar. // Böylece tür içinde sayı sabit kalır. C yanlıştır. Cevap C.
+fen-25 D: Mayozla hangi hücreler oluşur? // Üreme hücreleri oluşur. // Farklı genetik yapı, yarı kromozom ve çeşitlilik doğrudur. Vücut hücresi olmaları yanlıştır. Cevap D.
+sos-1 B: Sözlü iletişimde konuşma olur. Hangisinde söz söyleniyor? // Baş sallamak, el öpmek ve gülümsemek sözsüzdür. // “Geçmiş olsun” demek sözlüdür. Cevap B.
+sos-2 D: Hangi sorun dinleyenin değil, konuşanın? // Dikkatsiz dinleme, yanlış yorumlama ve soru sormama dinleyenle ilgilidir. // Hep aynı tonla konuşmak konuşanın sorunudur. Cevap D.
+sos-3 C: Ayşe Genel Ağ ile ne hazırlamış? // Ödev hazırlamış. // Ödev eğitimle ilgilidir. Cevap C.
+sos-4 C: Aranacak yer bir ev. Hangi hak evi korur? // Kimsenin evine izinsiz ya da karar olmadan girilemez. // Bu, konut dokunulmazlığıdır. Cevap C.
+sos-5 D: Osman Bey haksızlık karşısında kimin yanında durmuş? // Türk ya da Bizanslı ayırmadan hakkı yenenin yanında. // Bu adalettir. Cevap D.
+sos-6 A: Aydınlanma Çağı 17 ve 18. yüzyılda. Hangi olay ondan sonra? // Haçlı Seferleri, Reform ve Coğrafi Keşifler daha öncedir. // Bilimdeki gelişmeler makinelerin yolunu açmış, Sanayi İnkılabı’na temel olmuştur. Cevap A.
+sos-7 B: Siyasi harita ne zaman değişir? // Yeni devletler kurulunca sınırlar değişir. // Çok uluslu devletlerin yıkılması haritayı değiştirmiştir. Diğerleri hak ve eşitlikle ilgilidir. Cevap B.
+sos-8 D: Matbaa kitap basar. Kitapla ilgisi olmayan sonucu bul. // Bilginin yayılması, çok kişinin okuması ve ucuzlama matbaanın sonucudur. // Elçilik açmak dış ilişkiyle ilgilidir. Cevap D.
+sos-9 A: Gazete, banka ve elçilik hangi alanlara girer? // Gazete kültürel, banka ekonomik, elçilik siyasidir. Cevap A.
+sos-10 C: Kavşakta neler buluşur? // Yollar buluşur. // Yollar ulaşımı kolaylaştırır. Cevap C.
+sos-11 B: Piramitte yaş grupları ile kadın ve erkek sayısı var. Hangisi bundan bulunamaz? // Cinsiyet, çalışma çağındaki nüfus ve ortalama ömür hakkında fikir verir. // Dil, gelenek gibi kültürel özellikleri göstermez. Cevap B.
+sos-12 A: Ülkenin alanı aynı, insan sayısı artıyor. Ne değişir? // Kilometrekareye düşen kişi artar. // Bu, nüfus yoğunluğudur. Cevap A.
+sos-13 A: Ekonomik sebep geçimle ilgilidir. // Miras yüzünden tarla küçülünce aile geçinemez. // Sağlık sosyal, antlaşma siyasi, can güvenliği güvenlik nedenidir. Cevap A.
+sos-14 D: Hangisi yazı yazılan bir şey değil? // Kil tablet, parşömen ve papirüse yazı yazılmıştır. // Höyük, eski yerleşmelerin üst üste kalmasıyla oluşan tepedir. Cevap D.
+sos-15 B: Avrupa’da Avicenna diye bilinen hekim kim? // El-Kanun fi’t-Tıb onun eseridir. // Bu bilgin İbn-i Sînâ’dır. Cevap B.
+sos-16 C: Fabrikalardaki makineleri ilk ne çalıştırdı? // Buhar gücü makinelerde kullanılınca seri üretim başladı. // Sanayinin temeli budur. Cevap C.
+sos-17 B: Teleskopla neye bakılır? // Gezegen ve yıldızlara. // Bunları inceleyen bilim astronomidir. Cevap B.
+sos-18 A: Metinde halka toprağın nesi verilmiş: kullanımı mı, mülkiyeti mi? // Yalnızca kullanımı verilmiş, mülkiyet devlette kalmış. // Vergi toplama, üretimin sürmesi ve güvenlik metinde var. Cevap A.
+sos-19 D: Ekonomik sonuç üretimle ilgili olmalı. // Göç, insan ilişkileri ve aile yapısı sosyal sonuçlardır. // Seri üretim ekonomiktir. Cevap D.
+sos-20 C: Üç gelişmede de kararı kim veriyor? // Millî irade, meclis ve cumhuriyet: karar milletin. // Bu, millî egemenliktir. Cevap C.
+sos-21 C: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Melek sorusu: iyilik ve kötülükleri yazan melekler Kirâmen Kâtibîn’dir. // Sosyal medya sorusu: doğru bilgiye kolay ulaşmak sorun değil, yarardır. // Cevap C.
+sos-22 B: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Ahlak sorusu: sıra beklemek sabır ve adalet, işe vaktinde gelmek öz denetimdir. Birine yardım edilmiyor. // Reaya sorusu: vezir yöneticidir, reaya değildir. // Cevap B.
+sos-23 B: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Peygamber sorusu: iyi davranmak ve doğruluk güzel ahlaktır. // Göç sorusu: araştırma yapmak eğitimle ilgilidir. // Cevap B.
+sos-24 A: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Din anlayışı sorusu: metin insanların yorumunu anlatıyor, vahiy ve evrensellik dinin kendisine aittir. // Bilim sorusu: toplumları inceleyen bilim sosyolojidir. // Cevap A.
+sos-25 D: Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf. // Hac sorusu: kıyafet, sa’y, tavaf ve vakfe haccın nasıl yapıldığını anlatır. // Toprak sorusu: Selçuklu’daki ikta, Osmanlı’da tımar adını almıştır. // Cevap D.

@@ -22883,7 +22883,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Çığır, karda açılan ilk yol demektir. O yolu ilk açan kişi ne yapmış olur?",
+     "Yazar, bir türü ilk başlatanla en güzel örnek vereni birbirinden ayırıyor.",
+     "Çığır açmak, yeni bir yol ya da tarz başlatmaktır."
+    ]
    },
    {
     "id": "cikmis-2022-tur-2",
@@ -22900,7 +22905,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "70 yıllık dönemi 2011’den geriye say. Hangi yıllara kadar gider?",
+     "2011’den 70 yıl geriye gidince 1941’e varılır.",
+     "O hâlde 2000’den önceki yıllar da incelenmiş.",
+     "Hangi yılın en sıcak olduğu ve sıcaklığın hep arttığı söylenmiyor."
+    ]
    },
    {
     "id": "cikmis-2022-tur-3",
@@ -22917,7 +22928,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üç deyim “kırıcı bir söz söylemek” anlamına yakın. Farklı olanı bul.",
+     "Çam devirmek, baltayı taşa vurmak ve pot kırmak, istemeden kötü söz ya da davranıştır.",
+     "Allak bullak etmek, karmakarışık duruma getirmektir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-4",
@@ -22934,7 +22950,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "“Hangi amaçla?” sorusuna cevap veren cümleyi bul. “İçin” sözü yardım eder.",
+     "4. cümlede karışım neden püskürtülüyor? Kumaş elde etmek için.",
+     "Bu bir amaçtır."
+    ]
    },
    {
     "id": "cikmis-2022-tur-5",
@@ -22951,7 +22972,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kişi unutmuş, öteki ise unutmamış. Araya zıtlık bildiren hangi söz gelir?",
+     "Birinci boşluğa “ama” uyar.",
+     "Düşünce filizlenmiş, üstelik kök salmış. Güçlendirmek için “hatta” denir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-6",
@@ -22968,7 +22994,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Köyler neye, yollar neye benzetilmiş?",
+     "Köyler resme, yollar o resmin çerçevesine benzetilmiş.",
+     "“Gibi” sözü olmasa da benzetme vardır."
+    ]
    },
    {
     "id": "cikmis-2022-tur-7",
@@ -22985,7 +23016,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Anılarımızda yer eden bir şey unutulur mu?",
+     "Unutulmaz, aklımızda kalır.",
+     "Bu, iz bırakmak demektir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-8",
@@ -23002,7 +23038,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde 1857, 1866 ve sonrası anlatılıyor. Neyin geçmişi bu?",
+     "Kıtaların birbirine kabloyla bağlanması yıl yıl anlatılmış.",
+     "Telgrafın icadı ya da yararları değil, kıtalar arası iletişimin tarihi konu edilmiş."
+    ]
    },
    {
     "id": "cikmis-2022-tur-9",
@@ -23019,7 +23060,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metin kaskın içindeki malzemeyi anlatıyor. Hangi cümle başka bir şeyden söz ediyor?",
+     "2, 3 ve 5. cümleler dolgu malzemesi ve onun zarar görmesiyle ilgili.",
+     "4. cümle ülkelerin koyduğu kuraldan söz ederek akışı bozuyor."
+    ]
    },
    {
     "id": "cikmis-2022-tur-10",
@@ -23036,7 +23082,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yazının başında ne var?",
+     "Tarih atılmış ve o gün yaşananlar yazılmış.",
+     "Tarih atılarak günü gününe yazılan yazı günlüktür."
+    ]
    },
    {
     "id": "cikmis-2022-tur-11",
@@ -23053,7 +23104,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Seçenekleri metinle karşılaştır.",
+     "Hızlı temizlik zaman kazandırıyor (B), çocuklar bile kullanıyor (C), hafif ve kolay (D).",
+     "Cihaz geliştirilmiş, bitmiş. Hâlâ geliştirildiği söylenmiyor."
+    ]
    },
    {
     "id": "cikmis-2022-tur-12",
@@ -23070,7 +23126,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde olay mı var, görüntü mü?",
+     "Kale parçaları, evler, liman, yamaçlar... Yazar gözümüzde bir yer canlandırıyor.",
+     "Bu betimlemedir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-13",
@@ -23087,7 +23148,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde açıkça söylenen bilgiyi ara.",
+     "Flamingo, kuğu gibi birçok kuşun kışın ülkemize geldiği söyleniyor.",
+     "Sayıları ve diğer mevsimler anlatılmıyor, sulak alanların çokluğu neden olarak verilmiyor."
+    ]
    },
    {
     "id": "cikmis-2022-tur-14",
@@ -23104,7 +23170,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yer, olay, kişi ve zamandan hangisi metinde yok?",
+     "Yer bahçe ve mahalle, kişi çocuk ve onu çıkaran kişi, olay çocuğun ağlaması.",
+     "Hangi saat, gün ya da mevsim olduğu yazmıyor."
+    ]
    },
    {
     "id": "cikmis-2022-tur-15",
@@ -23121,7 +23192,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metin hedefi olan kişiden beklemesini mi, çabalamasını mı istiyor?",
+     "Çabalamak, mücadele etmek ve ilerlemek öneriliyor.",
+     "C seçeneği oturup fırsat beklemeyi söylüyor, bu metne uymaz."
+    ]
    },
    {
     "id": "cikmis-2022-tur-16",
@@ -23138,7 +23214,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kanıtlanamayan, beğeni bildiren sözleri bul.",
+     "2. cümlede “eşsiz”, 4. cümlede “güçlü bir eser” sözleri yazarın görüşüdür.",
+     "1 ve 3 kanıtlanabilir bilgidir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-17",
@@ -23155,7 +23236,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yara burada neyi anlatıyor? Şifa olmak ne demek?",
+     "Yara sorun, şifa çözüm demektir.",
+     "Yani sorunu ancak aynı sorunu yaşamış kişi çözebilir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-18",
@@ -23172,7 +23258,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hastalık denge sistemiyle ilgili ve metin “aracın neresinde” oturduğumuzun önemini söylüyor.",
+     "Oturulan yerle ilgili öneriler 3 ve 4’tür.",
+     "Ön koltukta ve üst güvertede uzak görülür, sarsıntı daha az şaşırtır. Uzanmak ya da yakına bakmak yerle ilgili değildir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-19",
@@ -23189,7 +23280,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sayılar yazıyla nasıl yazılır?",
+     "Birden çok sözcükten oluşan sayılar ayrı yazılır: yüz on bir.",
+     "“Yüzonbir” yanlıştır. “Üçer beşer” ve “beşinci” doğrudur."
+    ]
    },
    {
     "id": "cikmis-2022-tur-20",
@@ -23206,7 +23302,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "“Şunu söyleyebilirim” sözünden sonra açıklama geliyor. Hangi işaret konur?",
+     "Açıklamadan önce iki nokta gelir.",
+     "“Yapayalnız” ile “bir başıma” arasına virgül konur.",
+     "Kendi içinde virgül bulunan iki bölümü noktalı virgül ayırır, sokaklarda ile caddelerde arasına yine virgül gelir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-21",
@@ -23223,7 +23325,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Fiile önce “ne kadar”, sonra “nasıl” diye sor.",
+     "Çok beğenmek, biraz şaşırmak, epeyce ısıtmak: ne kadar sorusunun cevabı, miktar zarfı.",
+     "Dikkatlice geçmek: nasıl sorusunun cevabı, durum zarfı."
+    ]
    },
    {
     "id": "cikmis-2022-tur-22",
@@ -23240,7 +23347,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Zaman bildiren fiili ara.",
+     "Verelim istek, göstermeliyiz gereklilik, yapın emir kipidir.",
+     "“Çalışırız” geniş zamandır ve haber kipidir."
+    ]
    },
    {
     "id": "cikmis-2022-tur-23",
@@ -23257,7 +23369,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Altı çizili sözcüğün ek fiilden önceki kısmı isim mi, fiil mi?",
+     "Dönüyordu, geçmişti ve beklemeliydi fiildir, ek fiil onları birleşik zamanlı yapmış.",
+     "“Memnundu” sözünde “memnun” isim soyludur, ek fiil onu yüklem yapmış."
+    ]
    },
    {
     "id": "cikmis-2022-tur-24",
@@ -23274,7 +23391,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Tabloda pastel boyanın işaretli olduğu satırları bul, sonra aynı satırların kuru boyasına bak.",
+     "Aydın ve Deniz’de ikisi de işaretli, ama Ekin pastel seçmiş, kuru boya seçmemiş.",
+     "Bu yüzden “tümü” diyen B yanlıştır.",
+     "Bir örnek bile “tümü” sözünü bozar."
+    ]
    },
    {
     "id": "cikmis-2022-tur-25",
@@ -23291,7 +23414,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Görseldeki her kutuyu oku ve seçeneklerle eşleştir.",
+     "Gövdede üreteç var (A), pervaneyi rüzgâr çeviriyor (B), kablo elektriği trafoya iletiyor (C).",
+     "Kulenin boyu ile elektrik miktarı arasındaki ilişki anlatılmıyor."
+    ]
    },
    {
     "id": "cikmis-2022-mat-1",
@@ -23308,7 +23436,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İlk ok 0’dan başlar. Sağa gitmek artı, sola gitmek eksidir.",
+     "İlk ok 3’e: +3. İkinci ok 3’ten −4’e: −7. Üçüncü ok −4’ten −5’e: −1.",
+     "Sonuç −5’tir: 3 − 7 − 1 = −5."
+    ]
    },
    {
     "id": "cikmis-2022-mat-2",
@@ -23325,7 +23458,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her eşitliğin iki yanını hesapla.",
+     "Sağ taraf 6 − 6 = 0, üçgen −3 olmalı.",
+     "İkinci eşitlik: sağ taraf 4 − 6 + 5 = 3. Sol taraf −1 + kare, kare 4.",
+     "−3 − 4 = −7."
+    ]
    },
    {
     "id": "cikmis-2022-mat-3",
@@ -23342,7 +23481,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki çarpımın da sonucu −64.",
+     "4 × kare = −64, kare −16.",
+     "−2 × 4 = −8 ve −8 × yıldız = −64, yıldız 8.",
+     "−16 + 8 = −8."
+    ]
    },
    {
     "id": "cikmis-2022-mat-4",
@@ -23359,7 +23504,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Altı üslü sayının hepsini hesapla.",
+     "25 ile −27: ilk sayı büyük (>).",
+     "−8 ile 9: ilk sayı küçük (<).",
+     "64 ile 64: eşit (=)."
+    ]
    },
    {
     "id": "cikmis-2022-mat-5",
@@ -23376,7 +23527,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Çarpımı −12 olan çiftleri yaz: biri I. torbadan, biri II. torbadan.",
+     "−4 ile 3, 2 ile −6, −2 ile 6, 4 ile −3.",
+     "Toplamları: −1, −4, 4, 1.",
+     "En küçüğü −4."
+    ]
    },
    {
     "id": "cikmis-2022-mat-6",
@@ -23393,7 +23550,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Devirli sayıyı kesre çevir: 9’lu payda kullan.",
+     "(345 − 3)/99 = 342/99.",
+     "9 ile sadeleştir: 38/11. Daha fazla sadeleşmez.",
+     "38 + 11 = 49."
+    ]
    },
    {
     "id": "cikmis-2022-mat-7",
@@ -23410,7 +23573,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kesirleri ondalığa çevir.",
+     "14/25 = 0,56 ve 10/20 = 0,5. Eksiyle: −0,56 < −0,5.",
+     "3/7 yaklaşık 0,43, 5/9 yaklaşık 0,56: 3/7 < 5/9."
+    ]
    },
    {
     "id": "cikmis-2022-mat-8",
@@ -23427,7 +23595,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce bir aralığın uzunluğunu bul.",
+     "Şekil I: aradaki uzaklık 2, 6 parça: her biri 1/3. K, 3. çizgide: −5/3 + 1 = −2/3.",
+     "Şekil II: uzaklık 2, 8 parça: her biri 1/4. L, 4. çizgide: 1/4 + 1 = 5/4.",
+     "−8/12 + 15/12 = 7/12."
+    ]
    },
    {
     "id": "cikmis-2022-mat-9",
@@ -23444,7 +23618,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her seçenekte sol tarafı hesapla.",
+     "A: −3/2, −1/2’den küçük. B: 3/2, 3/4’ten büyük. C: 5/2 pozitif, eksiden büyük. Üçü de ters yazılmış.",
+     "D: 1/2 ÷ 1/2 = 1 ve 1 > 1/2."
+    ]
    },
    {
     "id": "cikmis-2022-mat-10",
@@ -23461,7 +23640,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Pay ve paydayı ayrı hesapla.",
+     "Pay: 1/9 − 1/8 = 8/72 − 9/72 = −1/72.",
+     "Payda: (5/6)² = 25/36.",
+     "−1/72 × 36/25 = −1/50."
+    ]
    },
    {
     "id": "cikmis-2022-mat-11",
@@ -23478,7 +23663,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bütün uzunluktan iki pembe parçayı çıkar, kalanı 2’ye böl.",
+     "İki pembe: 8 tam 2/5 = 8 tam 6/15.",
+     "Kalan: 16 tam 8/15 − 8 tam 6/15 = 8 tam 2/15.",
+     "İkiye böl: 4 tam 1/15."
+    ]
    },
    {
     "id": "cikmis-2022-mat-12",
@@ -23495,7 +23686,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "6, 11, 16 dizisi kaçar artıyor?",
+     "5’er artıyor: 5n.",
+     "n = 1 için 6 olmalı, 1 ekle: 5n + 1."
+    ]
    },
    {
     "id": "cikmis-2022-mat-13",
@@ -23512,7 +23708,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kâr, satış fiyatından alış fiyatını çıkarınca bulunur.",
+     "(4x + 1) − (3x + 2).",
+     "4x + 1 − 3x − 2 = x − 1."
+    ]
    },
    {
     "id": "cikmis-2022-mat-14",
@@ -23529,7 +23730,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Parantezleri aç. −2’nin −3 ile çarpımına dikkat et.",
+     "3x + 3 − 4x + 6 = 2x + 3.",
+     "−x + 9 = 2x + 3, 6 = 3x.",
+     "x = 2."
+    ]
    },
    {
     "id": "cikmis-2022-mat-15",
@@ -23546,7 +23753,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kitapların toplam kalınlığı ile boşluk, rafın genişliğini verir.",
+     "18 kitap: 18x.",
+     "Boşluk 1 cm: 18x + 1 = 55."
+    ]
    },
    {
     "id": "cikmis-2022-mat-16",
@@ -23563,7 +23775,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce birimi eşitle: 1,28 m = 128 cm. Kaç kare, kaç mavi parça var?",
+     "7 kare: 7 × 8 = 56 cm. 6 mavi: 128 − 56 = 72, biri 12 cm.",
+     "P ile İ arasında 3 mavi ve 2 kare var: 36 + 16 = 52 cm."
+    ]
    },
    {
     "id": "cikmis-2022-mat-17",
@@ -23580,7 +23797,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "6’dan 24’e kaçla çarparak geçilir?",
+     "6 × 4 = 24, pay da 5 × 4 = 20 olur.",
+     "Üçgen − 2 = 20, üçgen 22."
+    ]
    },
    {
     "id": "cikmis-2022-mat-18",
@@ -23597,7 +23819,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "1 litre yağ için kaç kilogram zeytin gerekir?",
+     "18 ÷ 2 = 9 kg.",
+     "7 litre için 7 × 9 = 63 kg."
+    ]
    },
    {
     "id": "cikmis-2022-mat-19",
@@ -23614,7 +23841,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Telin 4 payı bir parça, 5 payı öteki parça.",
+     "9 pay 72 cm, bir pay 8 cm. Kısa parça 4 × 8 = 32 cm.",
+     "Sarı: 32 ÷ 4 × 3 = 24 cm."
+    ]
    },
    {
     "id": "cikmis-2022-mat-20",
@@ -23631,7 +23863,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce %10’u bul.",
+     "%40’ı 48 ise %10’u 12’dir.",
+     "%30’u 3 × 12 = 36."
+    ]
    },
    {
     "id": "cikmis-2022-mat-21",
@@ -23648,7 +23885,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Büyük karenin alanından dört küçük karenin alanını çıkar.",
+     "Büyük kare: 20 × 20 = 400. Kesilen: 4 × 25 = 100.",
+     "Kalan 300. 300 ÷ 400 = %75."
+    ]
    },
    {
     "id": "cikmis-2022-mat-22",
@@ -23665,7 +23907,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "C noktasından iki doğruya paralel bir doğru çiz.",
+     "Solda oluşan açı: 180 − 136 = 44°. Sağda: 180 − 118 = 62°.",
+     "C’de düz açı 180°: 180 − 44 − 62 = 74°."
+    ]
    },
    {
     "id": "cikmis-2022-mat-23",
@@ -23682,7 +23929,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Beşgenin iç açılarının toplamı 540°. Önce A ve B’deki iç açıları bul.",
+     "A: 180 − 60 = 120°. B: 180 − 50 = 130°.",
+     "Bilinenler: 120 + 130 + 100 + 110 = 460°.",
+     "C açısı: 540 − 460 = 80°."
+    ]
    },
    {
     "id": "cikmis-2022-mat-24",
@@ -23699,7 +23952,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Köşegenlerin kesiştiği nokta E tam ortadadır. O zaman yükseklik kaçtır?",
+     "E’nin tabana uzaklığı 12 cm, eşkenar dörtgenin yüksekliği bunun 2 katı: 24 cm.",
+     "Bütün kenarlar 25 cm. Alan: 25 × 24 = 600 cm²."
+    ]
    },
    {
     "id": "cikmis-2022-mat-25",
@@ -23716,7 +23974,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üç dilimin açılarını topla. Dairenin kaçta kaçı eder?",
+     "15 + 45 + 60 = 120°, yani dairenin 1/3’ü.",
+     "Dairenin alanı: 3 × 4 × 4 = 48.",
+     "48 ÷ 3 = 16 cm²."
+    ]
    },
    {
     "id": "cikmis-2022-fen-1",
@@ -23733,7 +23997,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Uçak gibi yeryüzüne inip yeniden kullanılabilen uzay aracı hangisi?",
+     "İstasyon yörüngede kalır, sonda geri dönmez, teleskop uzayda gözlem yapar.",
+     "Uzay mekiği geri dönecek şekilde tasarlanır."
+    ]
    },
    {
     "id": "cikmis-2022-fen-2",
@@ -23750,7 +24019,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gökyüzünü iyi görmek için neler az olmalı?",
+     "Hava kirliliği, nem ve ışık kirliliği az olmalı: B, C ve D gereklidir.",
+     "Bulutlu gece fazlaysa yıldızlar görünmez."
+    ]
    },
    {
     "id": "cikmis-2022-fen-3",
@@ -23767,7 +24041,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yanlış cümleyi arıyorsun. Takımyıldızın şekli yere göre değişir mi?",
+     "Yıldızlar doğar ve ölür, sonu kütlesine, rengi sıcaklığına bağlıdır: ilk üçü doğru.",
+     "Takımyıldızın şekli Dünya’nın farklı yerlerinden aynı görünür."
+    ]
    },
    {
     "id": "cikmis-2022-fen-4",
@@ -23784,7 +24063,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Eşit kollu terazi neyi ölçer: kütleyi mi, ağırlığı mı?",
+     "Kütleyi ölçer. Kütle her yerde aynıdır ve birimi kilogramdır.",
+     "Ekvatorda ve kutuplarda aynı değer çıkar."
+    ]
    },
    {
     "id": "cikmis-2022-fen-5",
@@ -23801,7 +24085,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Buzdolabı yerinden kıpırdamazsa iş yapılmış olur mu?",
+     "İş için cismin yer değiştirmesi gerekir.",
+     "Hareket etmediği hâlde iş yapıldığını söyleyen cümle yanlıştır."
+    ]
    },
    {
     "id": "cikmis-2022-fen-6",
@@ -23818,7 +24107,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aynı top daha yüksekten düşerse çukur nasıl olur?",
+     "Yükseklik arttıkça çekim potansiyel enerjisi ve derinlik artar.",
+     "M 7 m, L 5 m, K 3 m. Sıra M, L, K."
+    ]
    },
    {
     "id": "cikmis-2022-fen-7",
@@ -23835,7 +24129,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangi araç hava direncini azaltmak değil, artırmak ister?",
+     "Gemi, hızlı tren ve uçak öne doğru sivridir, direnci azaltır.",
+     "Paraşüt geniş açılarak direnci artırır ve yavaşlatır."
+    ]
    },
    {
     "id": "cikmis-2022-fen-8",
@@ -23852,7 +24151,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Cisim hangi rengi yansıtırsa o renkte görünür.",
+     "K kırmızıyı yansıtır, soğurmaz: I yanlış. İkisi de bir renk yansıttığı için III yanlış.",
+     "L maviyi yansıtıp diğerlerini soğurur: II doğru."
+    ]
    },
    {
     "id": "cikmis-2022-fen-9",
@@ -23869,7 +24173,11 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangi ayna büyütür, hangisi aynı boyda gösterir, hangisi geniş alan gösterir?",
+     "Dişçi aynası büyütür: çukur. Periskop: düz. Otomobil yan aynası: tümsek."
+    ]
    },
    {
     "id": "cikmis-2022-fen-10",
@@ -23886,7 +24194,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Tümsek ayna görüntüyü büyütür mü, küçültür mü?",
+     "Görüntü her zaman düz ve küçüktür.",
+     "Boyu 10 cm’den küçük ve düz duran kalem 5 cm olandır."
+    ]
    },
    {
     "id": "cikmis-2022-fen-11",
@@ -23903,7 +24216,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Su havadan daha yoğun. Işık normale yaklaşır mı, uzaklaşır mı?",
+     "Yoğun ortama geçerken normale yaklaşır, ama normalin üstüne gelmez.",
+     "I normalin üstünde, III normalden uzaklaşmış. Uygun olan II."
+    ]
    },
    {
     "id": "cikmis-2022-fen-12",
@@ -23920,7 +24238,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yakınsak mercek paralel ışını nereye doğru kırar?",
+     "Işığı toplar, yani asal eksene doğru kırar.",
+     "Işının mercekten çıkıp asal ekseni kestiği çizimi seç."
+    ]
    },
    {
     "id": "cikmis-2022-fen-13",
@@ -23937,7 +24260,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Paralel bağlı bir kol eklemek K’nin parlaklığını etkiler mi?",
+     "Paralel kollarda gerilim pilin gerilimiyle aynıdır. L ve K’ye paralel eklenenler K’yi değiştirmez.",
+     "K’ye seri ampul eklenirse o koldaki direnç artar, akım azalır ve K’nin parlaklığı değişir."
+    ]
    },
    {
     "id": "cikmis-2022-fen-14",
@@ -23954,7 +24282,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Seri pil eklenince gerilim artar. Ampulün kendisi değişir mi?",
+     "Gerilim artar (II), akım da artar (I).",
+     "Ampul aynı ampul, direnci değişmez (III yanlış)."
+    ]
    },
    {
     "id": "cikmis-2022-fen-15",
@@ -23971,7 +24304,11 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Şekildeki artı ve eksi işaretlerine bak.",
+     "I artı yüklü: proton. II çekirdekte ve işaretsiz: nötron. III eksi yüklü: elektron."
+    ]
    },
    {
     "id": "cikmis-2022-fen-16",
@@ -23988,7 +24325,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Birinci modelde tek cins, ikincide iki cins atom var. Bunlar neyin modeli?",
+     "Birincisi element, ikincisi bileşik.",
+     "Element de bileşik de saf maddedir. A yalnız elemente, C yalnız bileşiğe uyar."
+    ]
    },
    {
     "id": "cikmis-2022-fen-17",
@@ -24005,7 +24347,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Çözünmenin yavaş olması isteniyor. Tanecik büyük mü, su soğuk mu olmalı?",
+     "En büyük tanecik küp şeker (III).",
+     "En soğuk su 40 °C (a)."
+    ]
    },
    {
     "id": "cikmis-2022-fen-18",
@@ -24022,7 +24369,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Alkol ve su iki sıvı, tuzlu suda ise tuz katı.",
+     "İki sıvı kaynama noktası farkıyla, damıtmayla ayrılır.",
+     "Tuzlu suda su buharlaştırılır, tuz kalır."
+    ]
    },
    {
     "id": "cikmis-2022-fen-19",
@@ -24039,7 +24391,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Karbon ve neonun sembolünü hatırla.",
+     "Karbon C, neon Ne’dir. Ca kalsiyum, N azottur.",
+     "Kükürt S ve demir Fe doğru yazılmış. Yanlışlar I ve IV."
+    ]
    },
    {
     "id": "cikmis-2022-fen-20",
@@ -24056,7 +24413,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bitki ve hayvan hücresinin ikisinde de bulunan organel hangisi?",
+     "Kloroplast ve hücre duvarı bitkide, sentriyol hayvandadır.",
+     "Mitokondri ikisinde de enerji üretir."
+    ]
    },
    {
     "id": "cikmis-2022-fen-21",
@@ -24073,7 +24435,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Mayoz kaç bölünmeden oluşur ve nerede olur?",
+     "Dört hücre oluşur (C yanlış), üreme ana hücrelerinde olur (D yanlış). Türün kromozom sayısını sabit tutar, yarıya indirmez (B yanlış).",
+     "Art arda iki bölünme gerçekleşir."
+    ]
    },
    {
     "id": "cikmis-2022-fen-22",
@@ -24090,7 +24457,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üç olayda kromozom sayısını yaz: mitoz, mayoz, döllenme.",
+     "Mitozda aynı kalır: 2n. Mayozda yarıya iner: n. Döllenmede n + n = 2n olur.",
+     "Doğru olan mayozda yarıya inmesidir."
+    ]
    },
    {
     "id": "cikmis-2022-fen-23",
@@ -24107,7 +24479,11 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Döllenen yumurtaya ne ad verilir?",
+     "İlk hücre zigottur (I). Sonra embriyo (II), en son fetüs (III) olur."
+    ]
    },
    {
     "id": "cikmis-2022-fen-24",
@@ -24124,7 +24500,11 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yapraktan yeni bir bitki oluşuyor. Tohum kullanılmış mı?",
+     "Bitkinin dal, yaprak gibi bir parçasından yeni bitki oluşması vejetatif üremedir."
+    ]
    },
    {
     "id": "cikmis-2022-fen-25",
@@ -24141,7 +24521,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki düzenekte farklı olan tek şey ne?",
+     "Su, ışık ve oksijen eşit. Biri 25 °C, diğeri 0 °C.",
+     "Araştırılan şey sıcaklıktır."
+    ]
    },
    {
     "id": "cikmis-2022-sos-1",
@@ -24158,7 +24543,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hoca neden ağaçtan düşmüş birini istiyor?",
+     "Kendisini ancak aynı şeyi yaşayan kişinin anlayacağını düşünüyor.",
+     "Bu, kendini başkasının yerine koymakla, yani empatiyle ilgilidir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-2",
@@ -24175,7 +24565,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kadınlar duygularını konuşarak mı, yazarak mı anlatıyor?",
+     "Sözcük yok, oyadaki motifler mesaj taşıyor.",
+     "Bu sözsüz iletişimdir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-3",
@@ -24192,7 +24587,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bayram ziyareti hangi alanın parçası?",
+     "Bayramlaşmak bir gelenektir.",
+     "Medya araçları kültürel alanda değişim yaratmış."
+    ]
    },
    {
     "id": "cikmis-2022-sos-4",
@@ -24209,7 +24609,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gizlice çekilen aile fotoğrafı hangi hakkı çiğner?",
+     "Tatil kişinin özel yaşamıdır, izinsiz yayımlanamaz.",
+     "Özel hayatın gizliliği ihlal edilmiş. Evine girilmediği için konut dokunulmazlığı değildir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-5",
@@ -24226,7 +24631,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Tek bir devlet yerine birçok beylik kurulmuş. Bu neyi gösterir?",
+     "Anadolu’daki Türklerin tek yönetim altında olması sona ermiş.",
+     "Yani siyasi birlik bozulmuş."
+    ]
    },
    {
     "id": "cikmis-2022-sos-6",
@@ -24243,7 +24653,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Öğüt halkın iyiliğini istiyor. Hangi seçenek halkla ilgili değil?",
+     "Adalet, hoşgörü ve hastane yapmak halka yarar.",
+     "Şehzadelerin tahta geçme hakkı ise yönetici ailesiyle ilgilidir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-7",
@@ -24260,7 +24675,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ekonomik sebep para, mal ya da ticaretle ilgili olmalı.",
+     "Dini yaymak dinî, pusula ve gemi teknik sebeptir.",
+     "Yeni ticaret yolları bulmak ekonomiktir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-8",
@@ -24277,7 +24697,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ahiler ne için tartışıyor?",
+     "Yabancı yolcuları kendi evlerinde ağırlamak için.",
+     "Bu, konukseverliktir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-9",
@@ -24294,7 +24719,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İnsanlar neden nehir boyunda toplanmış?",
+     "Yağmur olmasa da nehirden su alıp tarım yapabiliyorlar.",
+     "Belirleyici olan su kaynağıdır."
+    ]
    },
    {
     "id": "cikmis-2022-sos-10",
@@ -24311,7 +24741,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Grafik nüfusun miktarını mı, artış hızını mı gösteriyor?",
+     "Sütunlar yalnızca toplam nüfusu gösteriyor.",
+     "Artış hızı ayrı bir bilgidir, sütunların boyundan 2008’in en hızlı yıl olduğu söylenemez."
+    ]
    },
    {
     "id": "cikmis-2022-sos-11",
@@ -24328,7 +24763,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aile neden taşınmış?",
+     "Baba madende işe başlamış.",
+     "Göçün sebebi iş imkânıdır."
+    ]
    },
    {
     "id": "cikmis-2022-sos-12",
@@ -24345,7 +24785,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kuduz nedir, nasıl yayılır?",
+     "Bulaşıcı bir hastalıktır.",
+     "Giriş çıkış yasağı hastalığın yayılmasını önler."
+    ]
    },
    {
     "id": "cikmis-2022-sos-13",
@@ -24362,7 +24807,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yazıyı Anadolu’ya kim getirmiş, mesleği ne?",
+     "Asurlu tüccarlar getirmiş.",
+     "Alışveriş için geldiklerine göre etkili olan ticarettir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-14",
@@ -24379,7 +24829,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Rasathanede neye bakılır?",
+     "Gezegenlere ve yıldızlara.",
+     "Gök cisimlerini inceleyen bilim astronomidir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-15",
@@ -24396,7 +24851,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde olmayan alanı bul.",
+     "Farklı inançtan insanların birlikte çalışması hoşgörü, serbest tartışma özgür düşünce, bilim çalışması eğitimdir.",
+     "Ordudan söz edilmiyor."
+    ]
    },
    {
     "id": "cikmis-2022-sos-16",
@@ -24413,7 +24873,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Fidan, toprak ve bitki kiminle ilgili?",
+     "Hepsi çiftçinin bitki yetiştirmesine destek.",
+     "Amaç tarımı geliştirmektir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-17",
@@ -24430,7 +24895,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Teknolojinin zararlı yanını ara.",
+     "Verim, yaşam kalitesi ve hızlı ulaşım olumludur.",
+     "Fabrikaların havayı ve suyu kirletmesi olumsuzdur."
+    ]
    },
    {
     "id": "cikmis-2022-sos-18",
@@ -24447,7 +24917,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kan toplayan ve afetlerde yardım eden kuruluş hangisi?",
+     "TEMA toprak ve ağaç, Yeşilay bağımlılıkla mücadele, TEV eğitimle ilgilidir.",
+     "Kan ve afet yardımı Kızılay’ın işidir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-19",
@@ -24464,7 +24939,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hakanın eşi kurultayda ne yapıyormuş?",
+     "Bulunuyor ve görüş bildiriyormuş.",
+     "Demek ki kadınlar yönetimde söz sahibiymiş."
+    ]
    },
    {
     "id": "cikmis-2022-sos-20",
@@ -24481,7 +24961,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Teşkilatın amacı dünyada barış. Hangi söz barışı anlatıyor?",
+     "“Sulh” barış demektir.",
+     "Yurtta ve dünyada barış isteyen söz C’dedir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-21",
@@ -24498,7 +24983,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Ayet sorusu: ölülerin diriltilmesine ba’s denir.",
+     "Dinleme sorusu: etkin dinleyen kişi göz teması kurar, bundan kaçınmaz."
+    ]
    },
    {
     "id": "cikmis-2022-sos-22",
@@ -24515,7 +25005,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Hac sorusu: metin yalnızca Cahiliye Dönemi’ni anlatıyor, Hz. Muhammed’in uygulamasından söz etmiyor.",
+     "Fetih sorusu: Bizans’ın taht kavgalarına karışması siyasi nedendir. Ticaret ekonomik, mezhep ve hadis dinîdir."
+    ]
    },
    {
     "id": "cikmis-2022-sos-23",
@@ -24532,7 +25027,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Hadis sorusu: birbirini sevmek dostluk ve kardeşliktir.",
+     "Göç sorusu: beyin göçü, iyi eğitim almış kişinin başka ülkeye yerleşmesidir. Bilim insanı buna uyar."
+    ]
    },
    {
     "id": "cikmis-2022-sos-24",
@@ -24549,7 +25049,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Ayet sorusu: peygamberin kendi gücünün ve gayb bilgisinin olmadığını söyleyen ayeti ara.",
+     "Telgraf sorusu: haberleşme aracı iletişim alanındadır."
+    ]
    },
    {
     "id": "cikmis-2022-sos-25",
@@ -24566,7 +25071,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Yorum sorusu: farklı yerlerdeki insanların örf ve âdetleri, yani ortam ve kültür etkili olmuş.",
+     "Ahilik sorusu: esnaf teşkilatı Osmanlı’da lonca adını almıştır."
+    ]
    }
   ]
  },
@@ -24593,7 +25103,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Pota, madenlerin eritilip yeni biçim aldığı kaptır. Yazar aldıklarına ne yapıyor?",
+     "Halk şiirlerini ve masallarını alıp çağdaş bir şekle sokuyor.",
+     "Yani onları kendi yazış biçimine göre yeniden şekillendiriyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-2",
@@ -24610,7 +25125,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Zamana meydan okuyan yapı yıkılır mı, ayakta mı kalır?",
+     "Taş ve mermer dayanıklıdır, yapı yüzyıllarca ayakta kalır.",
+     "Bu, kalıcı demektir."
+    ]
    },
    {
     "id": "cikmis-2021-tur-3",
@@ -24627,7 +25147,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hamur gibi yoğurup yeniden şekil vermek neyi anlatır?",
+     "Coğrafyanın insanı değiştirdiği söyleniyor.",
+     "A’da da olaylar kişide değişim yaratmış."
+    ]
    },
    {
     "id": "cikmis-2021-tur-4",
@@ -24644,7 +25169,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "“Pozitif bakmak” yerine hangi söz gelebilir?",
+     "Pozitif, olumlu demektir.",
+     "Hayata olumlu bakanın mutlu olduğunu söyleyen cümle A’dır."
+    ]
    },
    {
     "id": "cikmis-2021-tur-5",
@@ -24661,7 +25191,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Uzaktan bakınca iş kolay görünüyor. Hangi atasözünde “uzak” anlamı var?",
+     "Davulun sesi yakından kulağı rahatsız eder, uzaktan güzel gelir.",
+     "Dışarıdan bakan da işin zorluğunu bilmez."
+    ]
    },
    {
     "id": "cikmis-2021-tur-6",
@@ -24678,7 +25213,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Telefon geliştirildi, ama yaygınlaşmadı. Araya zıtlık bildiren söz gerekir.",
+     "Ama, ancak ve fakat zıtlık bildirir, üçü de uyar.",
+     "“Kısaca” özet için kullanılır, anlamı bozar."
+    ]
    },
    {
     "id": "cikmis-2021-tur-7",
@@ -24695,7 +25235,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "“Örneğin, ancak, bunun sonucunda” ile başlayan cümleler ilk cümle olamaz.",
+     "İlk cümle 2: doğal malzeme kullanıldı. Örneği 1’de.",
+     "Sonra 4’te doğayla bağ koptu, 3’te bunun sonucu geldi.",
+     "Sıra 2, 1, 4, 3."
+    ]
    },
    {
     "id": "cikmis-2021-tur-8",
@@ -24712,7 +25258,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "7,5 milyon yıllık olan ne: baraj mı, fosil mi?",
+     "Fosil o kadar eskidir. A ve C bunu baraja vermiş.",
+     "B’de sıra ters, kazı fosil bulununca başlamış gibi.",
+     "Hepsi doğru yerde olan D’dir."
+    ]
    },
    {
     "id": "cikmis-2021-tur-9",
@@ -24729,7 +25281,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her dörtlükte zıt anlamlı iki sözcük ara.",
+     "1. dörtlükte iyi ile kötü, 2. dörtlükte yaşlı ile genç var.",
+     "Zıt sözcükleri birlikte kullanmak karşıtlık sanatıdır."
+    ]
    },
    {
     "id": "cikmis-2021-tur-10",
@@ -24746,7 +25303,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yazar neye üzülüyor: hayvanlara ilgi olmasına mı, dillere ilgi olmamasına mı?",
+     "Hayvanlar haber oluyor, yok olan diller olmuyor.",
+     "Yazar, dil kaybının önemsenmemesinden yakınıyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-11",
@@ -24763,7 +25325,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yazara göre para mutluluğun kendisi mi, ona giden yolda bir yardımcı mı?",
+     "Bir noktadan sonra para yetmiyor, yalnızca çabaları gerçekleştirmeye yarıyor.",
+     "Yani para araçtır, amaç değildir."
+    ]
    },
    {
     "id": "cikmis-2021-tur-12",
@@ -24780,7 +25347,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Konuşan kişi danstan şikâyet ediyor mu?",
+     "Ders almış (A), kendi fikirlerini katmış (B), kıyafetlere sevgisini yansıtmış (C).",
+     "Hayatının zorlaştığına dair bir söz yok."
+    ]
    },
    {
     "id": "cikmis-2021-tur-13",
@@ -24797,7 +25369,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Seçenekleri metinde ara.",
+     "Ortamın ruhuna sinmesi A, taklit olmaması B, sanatına sinmesi D.",
+     "Özgürlük ve başarı ilişkisi geçmiyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-14",
@@ -24814,7 +25391,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yazar geçmişe takılmıyor, vakit kaybetmiyor. O hâlde ne yapar?",
+     "“Eskiyle uğraşmak yerine” sözünden sonra yeni bir iş gelmeli.",
+     "Yeni ve daha iyi bir hikâyeye başlaması uygundur. B ve C geçmişle uğraşıyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-15",
@@ -24831,7 +25413,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde yazarın beğenisini gösteren söz var mı?",
+     "“Zengin içerik” ve “iyi bir kaynak” sözleri kişisel görüştür.",
+     "Hayal, tanım ve sayı yok."
+    ]
    },
    {
     "id": "cikmis-2021-tur-16",
@@ -24848,7 +25435,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangi cümlede “için, maksadıyla” gibi bir amaç yok?",
+     "2’de uyum sağlamak için, 3’te korunmak için, 4’te farklılaştırmak maksadıyla deniyor.",
+     "1. cümle yalnızca araştırma yapıldığını söylüyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-17",
@@ -24865,7 +25457,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "“Kesinlikle” denince abartılı ve metinde olmayan bilgiyi ele.",
+     "Önce nereyi gezdiği yazmıyor, bütün dünya denmiyor, ulaşım sınırlıymış.",
+     "Gördüklerini günü gününe yazmış, yani beklememiş."
+    ]
    },
    {
     "id": "cikmis-2021-tur-18",
@@ -24882,7 +25479,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metin malzeme seçimini mi, malzeme geliştirmeyi mi anlatıyor?",
+     "Seçimi anlatıyor: amaca uygunluk, teknolojik altyapı, kullanıcı beklentisi.",
+     "Yeni malzeme geliştirmenin teknolojiye bağlı olduğu söylenmiyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-19",
@@ -24899,7 +25501,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bir kişinin doğumundan ölümüne yaşamı anlatılıyor. Kim anlatıyor?",
+     "Başkası anlatıyor: “dünyaya geldi, gözlerini yumdu”.",
+     "Başkasının yazdığı yaşam öyküsü biyografidir. Kendi yazsaydı otobiyografi olurdu."
+    ]
    },
    {
     "id": "cikmis-2021-tur-20",
@@ -24916,7 +25523,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Olay, zaman, yer ve kişiyi ara.",
+     "Kişiler: Muzaffer Bey ve anlatan. Yer: zemin katın köşesi. Olay: sohbet.",
+     "Saat, gün ya da mevsim yok."
+    ]
    },
    {
     "id": "cikmis-2021-tur-21",
@@ -24933,7 +25545,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Birinci metin bir kitap hakkında ne yapıyor, ikincisi neyi gösteriyor?",
+     "Birincisi kitabı tanıtıyor, bilgi veriyor: açıklama.",
+     "İkincisi duvarları, kapıyı, gökyüzünü gözümüzde canlandırıyor: betimleme."
+    ]
    },
    {
     "id": "cikmis-2021-tur-22",
@@ -24950,7 +25567,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her soruya metinden yanıt vermeye çalış.",
+     "Süre yaşa göre değişir (A), dikkat önemlidir (C), oyun ve şiir gibi etkinlikler yapılabilir (D).",
+     "Neden dinlediğimiz, yani amaç anlatılmıyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-23",
@@ -24967,7 +25589,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Merak, bilmek istemek ve biraz da kaygılanmaktır.",
+     "A özlem, B heyecan, D gurur bildiriyor.",
+     "C’de kişi gelmeyen birinin nerede olduğunu merak ediyor."
+    ]
    },
    {
     "id": "cikmis-2021-tur-24",
@@ -24984,7 +25611,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce hikâye ve deneme çubuklarını, sonra masal ile şiiri karşılaştır.",
+     "Roman 30, hikâye 20, deneme 25, şiir 10 olmalı. Masal şiirden az.",
+     "A’da hikâye 15, C’de masal şiire eşit, D’de masal şiirden çok."
+    ]
    },
    {
     "id": "cikmis-2021-tur-25",
@@ -25001,7 +25633,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Görseldeki dört bilgiyi seçeneklerle eşleştir.",
+     "Kullanım yükselmiş (A), en çok giyim alınmış (C), e-devlet %51,5 yani yarıdan fazla (D).",
+     "İletişim becerisiyle ilgili bilgi yok."
+    ]
    },
    {
     "id": "cikmis-2021-mat-1",
@@ -25018,7 +25655,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Birinci işlemi hesapla, ikincisinde dağılma özelliğini kullan.",
+     "Yıldız: 2 + 7 − 2 = 7.",
+     "−4 hem 5 ile hem −3 ile çarpılmış, daire −3.",
+     "7 + (−3) = 4."
+    ]
    },
    {
     "id": "cikmis-2021-mat-2",
@@ -25035,7 +25678,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aynı sayı kaç kez yan yana çarpılmış?",
+     "−5, 5 kez çarpılmış.",
+     "Üslü yazarken negatif sayı parantez içinde olur: (−5)⁵."
+    ]
    },
    {
     "id": "cikmis-2021-mat-3",
@@ -25052,7 +25700,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce bölme ve çarpma, sonra çıkarma.",
+     "−16 ÷ 2 = −8. −2 × (−3) = 6.",
+     "−8 − 6 = −14."
+    ]
    },
    {
     "id": "cikmis-2021-mat-4",
@@ -25069,7 +25722,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Denizaltının yeri negatif sayıyla gösterilir.",
+     "Fark: 8537 − (−248).",
+     "8537 + 248 = 8785."
+    ]
    },
    {
     "id": "cikmis-2021-mat-5",
@@ -25086,7 +25744,14 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her noktada kartı −2 ile karşılaştır. Büyükse büyükten küçüğü çıkar, küçükse topla.",
+     "A: −5 küçük, −2 + (−5) = −7.",
+     "B: 2 büyük, 2 − (−2) = 4.",
+     "C: −4 küçük, −2 + (−4) = −6.",
+     "Yazılanlar −7, 4 ve −6. −4 yok."
+    ]
    },
    {
     "id": "cikmis-2021-mat-6",
@@ -25103,7 +25768,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "377’yi 90’a böl ve kalanın tekrar edip etmediğine bak.",
+     "377 ÷ 90 = 4, kalan 17. Sonra 1 gelir, ardından hep 8: 4,1888...",
+     "Yalnızca 8 tekrar ettiği için çizgi 8’in üstündedir."
+    ]
    },
    {
     "id": "cikmis-2021-mat-7",
@@ -25120,7 +25790,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Eşitliğin her parçası −2’ye eşit.",
+     "Üçgen bölü −3 eşittir −2: üçgen 6.",
+     "10 bölü kare eşittir −2: kare −5.",
+     "6 + (−5) = 1."
+    ]
    },
    {
     "id": "cikmis-2021-mat-8",
@@ -25137,7 +25813,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Eksi ile eksi yan yana gelince artı olur.",
+     "−2/3 + 3/2.",
+     "−4/6 + 9/6 = 5/6."
+    ]
    },
    {
     "id": "cikmis-2021-mat-9",
@@ -25154,7 +25835,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Dört sayıyı hesapla. Negatif olan en küçüktür.",
+     "(−1/2)² = 1/4, (1/3)² = 1/9, (1/3)³ = 1/27, (−1/2)³ = −1/8.",
+     "Büyükten küçüğe: 1/4, 1/9, 1/27, −1/8."
+    ]
    },
    {
     "id": "cikmis-2021-mat-10",
@@ -25171,7 +25857,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sıra: önce kare, sonra bölme, en son çıkarma.",
+     "(−1/2)² = 1/4. 3/4 ÷ 1/4 = 3.",
+     "1/2 − 3 = −5/2.",
+     "Negatif ve tam sayı değil, yani negatif bir rasyonel sayı."
+    ]
    },
    {
     "id": "cikmis-2021-mat-11",
@@ -25188,7 +25880,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Çekmecelerin toplam kısalması, kapakların uzamasıdır.",
+     "Başta kapak: 2 − 3/5 = 7/5 m.",
+     "İki çekmece 1/10’ar kısalır: 2/10 = 1/5 m.",
+     "7/5 + 1/5 = 8/5 = 1 tam 3/5 m."
+    ]
    },
    {
     "id": "cikmis-2021-mat-12",
@@ -25205,7 +25903,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üç borunun toplamından üst üste gelen kısımları çıkar.",
+     "Toplam: 3 × (x + 2) = 3x + 6.",
+     "İki yerde 5’er cm iç içe: 10 çıkar.",
+     "3x + 6 − 10 = 3x − 4."
+    ]
    },
    {
     "id": "cikmis-2021-mat-13",
@@ -25222,7 +25926,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "n yerine 8 yaz.",
+     "6 × 8 = 48.",
+     "48 − 3 = 45."
+    ]
    },
    {
     "id": "cikmis-2021-mat-14",
@@ -25239,7 +25948,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki kefede de olan aynı şekilleri sil.",
+     "İki yanda 3’er üçgen var, silinir. Birer kare de silinir.",
+     "Solda dikdörtgen, sağda bir kare ve bir daire kalır: 4 + 2 = 6 kg."
+    ]
    },
    {
     "id": "cikmis-2021-mat-15",
@@ -25256,7 +25970,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Parantezleri aç. −2 ile −x çarpınca 2x olur.",
+     "3x − 6 + 2x − 4 = −14x + 28.",
+     "5x − 10 = −14x + 28, 19x = 38.",
+     "x = 2."
+    ]
    },
    {
     "id": "cikmis-2021-mat-16",
@@ -25273,7 +25993,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kısa kenar 3 pay, uzun kenar 4 pay. Çevrede kaç pay var?",
+     "2 × (3 + 4) = 14 pay, 21 cm. Bir pay 1,5 cm.",
+     "Kenarlar 4,5 cm ve 6 cm. Bir fotoğraf: 4,5 × 6 = 27 cm².",
+     "8 fotoğraf: 8 × 27 = 216 cm²."
+    ]
    },
    {
     "id": "cikmis-2021-mat-17",
@@ -25290,7 +26016,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "11’den 33’e kaçla çarparak geçilir?",
+     "11 × 3 = 33.",
+     "6 × 3 = 18."
+    ]
    },
    {
     "id": "cikmis-2021-mat-18",
@@ -25307,7 +26038,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Usta artınca iş daha kısa sürer. Bu ters orantıdır.",
+     "Toplam iş: 8 × 36 = 288.",
+     "288 ÷ 12 = 24 gün."
+    ]
    },
    {
     "id": "cikmis-2021-mat-19",
@@ -25324,7 +26060,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Elma 3 pay, portakal 5 pay olsun. Fark nereden kapanmış?",
+     "Portakal elmadan 2 pay fazlaydı. 30 kg daha fazla satılınca eşitlendi.",
+     "2 pay 30 kg, 1 pay 15 kg.",
+     "Toplam 8 pay: 8 × 15 = 120 kg."
+    ]
    },
    {
     "id": "cikmis-2021-mat-20",
@@ -25341,7 +26083,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "%20 ile %8’in farkı yüzde kaç eder?",
+     "%12.",
+     "%36, 108 ise %12 bunun üçte biridir: 108 ÷ 3 = 36."
+    ]
    },
    {
     "id": "cikmis-2021-mat-21",
@@ -25358,7 +26105,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Çamaşır makinesi peşin (indirim), bulaşık makinesi taksitli (artış).",
+     "Çamaşır: 3000’in %5’i 150, 3000 − 150 = 2850 TL.",
+     "Bulaşık: 4000 + 200 = 4200, bir taksit 4200 ÷ 5 = 840 TL.",
+     "Toplam 2850 + 840 = 3690 TL."
+    ]
    },
    {
     "id": "cikmis-2021-mat-22",
@@ -25375,7 +26128,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "AB ile LC paralel. 66°’nin iç ters açısı nerede?",
+     "İç ters açı KLC açısıdır: 66°.",
+     "LM bunu ikiye böler: 33°.",
+     "KML ile MLC de iç ters açıdır: 33°."
+    ]
    },
    {
     "id": "cikmis-2021-mat-23",
@@ -25392,7 +26151,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Düzgün beşgenin bir iç açısı 108°, eşkenar üçgenin 60°.",
+     "EAF açısı: 108 − 60 = 48°.",
+     "AE ile AF eşit olduğundan üçgen ikizkenar: (180 − 48) ÷ 2 = 66°.",
+     "DEF: 108 − 66 = 42°."
+    ]
    },
    {
     "id": "cikmis-2021-mat-24",
@@ -25409,7 +26174,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Yamuğun alanı: iki taban toplanır, yükseklikle çarpılır, 2’ye bölünür.",
+     "112 × 2 ÷ 4 = 56, tabanların toplamı.",
+     "56 − 19 = 37 cm."
+    ]
    },
    {
     "id": "cikmis-2021-mat-25",
@@ -25426,7 +26196,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Tam çember 360°. ACB yayı kaç derece kalır?",
+     "360 − 252 = 108°.",
+     "Çevre: 2 × 3 × 5 = 30 cm.",
+     "30 × 108 ÷ 360 = 9 cm."
+    ]
    },
    {
     "id": "cikmis-2021-fen-1",
@@ -25443,7 +26219,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Türksat haberleşme uydusudur. Gözlem uydularından ilki hangisi?",
+     "Göktürk-2 ve Rasat 2003’ten sonra fırlatılmıştır.",
+     "2003’te fırlatılan ilk gözlem uydumuz Bilsat’tır."
+    ]
    },
    {
     "id": "cikmis-2021-fen-2",
@@ -25460,7 +26241,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kirliliğe hangi şey sebep oluyor?",
+     "Gereksiz lambalar geceyi aydınlatır, yıldızlar görünmez.",
+     "Buna ışık kirliliği denir."
+    ]
    },
    {
     "id": "cikmis-2021-fen-3",
@@ -25477,7 +26263,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gözlemevi şehir ışığına yakın mı, uzak mı olmalı?",
+     "Şehir ışığı gözlemi bozar, III yanlış.",
+     "Depremden uzak ve temiz havalı olması gerekir: I ve II."
+    ]
    },
    {
     "id": "cikmis-2021-fen-4",
@@ -25494,7 +26285,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gündüz gördüğümüz yıldız hangisi?",
+     "Çoban Yıldızı aslında Venüs gezegenidir, Halley kuyruklu yıldızdır, Kuzey Yıldızı çok uzaktır.",
+     "Dünya’ya en yakın yıldız Güneş’tir."
+    ]
    },
    {
     "id": "cikmis-2021-fen-5",
@@ -25511,7 +26307,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Newton ve dinamometre hangisine aittir?",
+     "Ağırlık: birimi newton (II), aleti dinamometre (III).",
+     "Kütle: değişmeyen madde miktarı (I), birimi kilogram (IV)."
+    ]
    },
    {
     "id": "cikmis-2021-fen-6",
@@ -25528,7 +26329,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kinetik enerji hareket enerjisidir. Yükseklik hangi enerjiyi etkiler?",
+     "Yükseklik çekim potansiyel enerjisini etkiler, III yanlış.",
+     "Kinetik enerji kütle ve sürate bağlıdır: I ve II."
+    ]
    },
    {
     "id": "cikmis-2021-fen-7",
@@ -25545,7 +26351,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kuvvetler aynı. İşi ne belirler?",
+     "Yol uzadıkça iş artar.",
+     "En uzun yol 4 m, Suna."
+    ]
    },
    {
     "id": "cikmis-2021-fen-8",
@@ -25562,7 +26373,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kütlenin etkisi araştırılıyor. Yükseklik aynı mı kalmalı?",
+     "Yükseklikleri eşit, kütleleri farklı iki bilye ara.",
+     "K: m ve 2h. M: 2m ve 2h."
+    ]
    },
    {
     "id": "cikmis-2021-fen-9",
@@ -25579,7 +26395,11 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Araç durunca hareket enerjisi nereye gitti?",
+     "Lastik ısındığına göre kinetik enerji ısıya dönüştü."
+    ]
    },
    {
     "id": "cikmis-2021-fen-10",
@@ -25596,7 +26416,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sivri ön kısım havayı ve suyu yarar. Geniş paraşüt ne yapar?",
+     "Paraşüt direnci artırır, kanat ise uçağın havada kalmasını sağlar.",
+     "Hızlı tren (II) ve sürat teknesi (IV) direnci azaltır."
+    ]
    },
    {
     "id": "cikmis-2021-fen-11",
@@ -25613,7 +26438,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kırmızı elma hangi ışığı yansıtır? Ortamda o ışık var mı?",
+     "Yalnızca kırmızıyı yansıtır, mavi ışığı soğurur.",
+     "Gözümüze ışık gelmediği için siyah görünür."
+    ]
    },
    {
     "id": "cikmis-2021-fen-12",
@@ -25630,7 +26460,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Beyaz ve siyah cisim ışığa ne yapar?",
+     "Çoğunu yansıtan K beyaz, çoğunu soğuran L siyahtır.",
+     "Bir kısmını yansıtan M yeşil gibi bir renktir."
+    ]
    },
    {
     "id": "cikmis-2021-fen-13",
@@ -25647,7 +26482,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Düz yüzeyde görüntü cisimle aynı boydadır. Geniş alan gösteren hangisi?",
+     "K düz ayna.",
+     "L geniş görüş sağladığı için tümsek ayna."
+    ]
    },
    {
     "id": "cikmis-2021-fen-14",
@@ -25664,7 +26504,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Okları dışa bakan çizim ince kenarlı mı, kalın kenarlı mı mercektir?",
+     "I ince kenarlıdır, ışığı toplar: öteki yandaki odak L’den geçer.",
+     "II kalın kenarlıdır, ışığı dağıtır: kırılan ışının uzantısı K’den geçer."
+    ]
    },
    {
     "id": "cikmis-2021-fen-15",
@@ -25681,7 +26526,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "K devresinde ampuller tek yolda, L’de ayrı kollarda.",
+     "K seri, L paralel: I doğru, III yanlış.",
+     "Paralelde her ampul pilin gerilimini tam alır, daha parlak yanar: II doğru, IV yanlış."
+    ]
    },
    {
     "id": "cikmis-2021-fen-16",
@@ -25698,7 +26548,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Katmanlarda dolanan ve çekirdekte bulunan parçacığı düşün.",
+     "Dıştakiler elektron, çekirdekteki artılar proton olmalı.",
+     "Çizimde ikisi ters yazılmış."
+    ]
    },
    {
     "id": "cikmis-2021-fen-17",
@@ -25715,7 +26570,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "I. modelde kaç renk, II. modelde kaç renk top var?",
+     "I: 1 cins, 3 atom. II: 2 cins, 3 atom.",
+     "Atom sayıları eşit ama çeşitleri eşit değil. D yanlıştır."
+    ]
    },
    {
     "id": "cikmis-2021-fen-18",
@@ -25732,7 +26592,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hem molekül hem bileşik olmalı: ayrı bir grup ve en az iki cins atom.",
+     "A ve C tek cins atomdan, element. B düzenli dizilmiş, molekül değil.",
+     "D’de bir büyük ve dört küçük farklı atom var."
+    ]
    },
    {
     "id": "cikmis-2021-fen-19",
@@ -25749,7 +26614,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gazoza kabarcık veren gaz hangisidir?",
+     "Karbondioksittir.",
+     "Formülü CO₂’dir. HCl hidrojen klorürdür."
+    ]
    },
    {
     "id": "cikmis-2021-fen-20",
@@ -25766,7 +26636,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sıcaklık için şeker türü ve miktarı aynı, sıcaklık farklı olmalı.",
+     "I ve III: ikisi de 20 g toz şeker, 25 °C ve 50 °C.",
+     "Temas yüzeyi için sıcaklık ve miktar aynı: I ve II, toz ve küp.",
+     "IV 30 g olduğu için karşılaştırmaya uymaz."
+    ]
    },
    {
     "id": "cikmis-2021-fen-21",
@@ -25783,7 +26659,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Huninin musluğu altta. Önce hangi sıvı akar?",
+     "Alttaki L daha yoğundur ve önce akar.",
+     "Yoğunluk farkı kullanılır, hunide K kalır."
+    ]
    },
    {
     "id": "cikmis-2021-fen-22",
@@ -25800,7 +26681,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Canlıda en küçük yapı birimi hangisi?",
+     "Sıra: hücre, doku, organ, sistem.",
+     "Kalp kası hücresi, kalp kası dokusu, kalp, dolaşım sistemi."
+    ]
    },
    {
     "id": "cikmis-2021-fen-23",
@@ -25817,7 +26703,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hazırlıkta çekirdek zarı duruyor mu?",
+     "Hazırlıkta çekirdek belli, kromozomlar daha görünmüyor.",
+     "B’de zar parçalanıyor, C’de kromozomlar ortada, D’de ayrılıyor."
+    ]
    },
    {
     "id": "cikmis-2021-fen-24",
@@ -25834,7 +26725,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Döllenme, türün kromozom sayısını iki katına mı çıkarır, yoksa eski hâline mi getirir?",
+     "Mayoz 2n’yi n yapar, döllenme n’yi yeniden 2n yapar.",
+     "Böylece tür içinde sayı sabit kalır. C yanlıştır."
+    ]
    },
    {
     "id": "cikmis-2021-fen-25",
@@ -25851,7 +26747,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Mayozla hangi hücreler oluşur?",
+     "Üreme hücreleri oluşur.",
+     "Farklı genetik yapı, yarı kromozom ve çeşitlilik doğrudur. Vücut hücresi olmaları yanlıştır."
+    ]
    },
    {
     "id": "cikmis-2021-sos-1",
@@ -25868,7 +26769,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sözlü iletişimde konuşma olur. Hangisinde söz söyleniyor?",
+     "Baş sallamak, el öpmek ve gülümsemek sözsüzdür.",
+     "“Geçmiş olsun” demek sözlüdür."
+    ]
    },
    {
     "id": "cikmis-2021-sos-2",
@@ -25885,7 +26791,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangi sorun dinleyenin değil, konuşanın?",
+     "Dikkatsiz dinleme, yanlış yorumlama ve soru sormama dinleyenle ilgilidir.",
+     "Hep aynı tonla konuşmak konuşanın sorunudur."
+    ]
    },
    {
     "id": "cikmis-2021-sos-3",
@@ -25902,7 +26813,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ayşe Genel Ağ ile ne hazırlamış?",
+     "Ödev hazırlamış.",
+     "Ödev eğitimle ilgilidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-4",
@@ -25919,7 +26835,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aranacak yer bir ev. Hangi hak evi korur?",
+     "Kimsenin evine izinsiz ya da karar olmadan girilemez.",
+     "Bu, konut dokunulmazlığıdır."
+    ]
    },
    {
     "id": "cikmis-2021-sos-5",
@@ -25936,7 +26857,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Osman Bey haksızlık karşısında kimin yanında durmuş?",
+     "Türk ya da Bizanslı ayırmadan hakkı yenenin yanında.",
+     "Bu adalettir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-6",
@@ -25953,7 +26879,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aydınlanma Çağı 17 ve 18. yüzyılda. Hangi olay ondan sonra?",
+     "Haçlı Seferleri, Reform ve Coğrafi Keşifler daha öncedir.",
+     "Bilimdeki gelişmeler makinelerin yolunu açmış, Sanayi İnkılabı’na temel olmuştur."
+    ]
    },
    {
     "id": "cikmis-2021-sos-7",
@@ -25970,7 +26901,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Siyasi harita ne zaman değişir?",
+     "Yeni devletler kurulunca sınırlar değişir.",
+     "Çok uluslu devletlerin yıkılması haritayı değiştirmiştir. Diğerleri hak ve eşitlikle ilgilidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-8",
@@ -25987,7 +26923,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Matbaa kitap basar. Kitapla ilgisi olmayan sonucu bul.",
+     "Bilginin yayılması, çok kişinin okuması ve ucuzlama matbaanın sonucudur.",
+     "Elçilik açmak dış ilişkiyle ilgilidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-9",
@@ -26004,7 +26945,11 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gazete, banka ve elçilik hangi alanlara girer?",
+     "Gazete kültürel, banka ekonomik, elçilik siyasidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-10",
@@ -26021,7 +26966,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kavşakta neler buluşur?",
+     "Yollar buluşur.",
+     "Yollar ulaşımı kolaylaştırır."
+    ]
    },
    {
     "id": "cikmis-2021-sos-11",
@@ -26038,7 +26988,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Piramitte yaş grupları ile kadın ve erkek sayısı var. Hangisi bundan bulunamaz?",
+     "Cinsiyet, çalışma çağındaki nüfus ve ortalama ömür hakkında fikir verir.",
+     "Dil, gelenek gibi kültürel özellikleri göstermez."
+    ]
    },
    {
     "id": "cikmis-2021-sos-12",
@@ -26055,7 +27010,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ülkenin alanı aynı, insan sayısı artıyor. Ne değişir?",
+     "Kilometrekareye düşen kişi artar.",
+     "Bu, nüfus yoğunluğudur."
+    ]
    },
    {
     "id": "cikmis-2021-sos-13",
@@ -26072,7 +27032,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ekonomik sebep geçimle ilgilidir.",
+     "Miras yüzünden tarla küçülünce aile geçinemez.",
+     "Sağlık sosyal, antlaşma siyasi, can güvenliği güvenlik nedenidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-14",
@@ -26089,7 +27054,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangisi yazı yazılan bir şey değil?",
+     "Kil tablet, parşömen ve papirüse yazı yazılmıştır.",
+     "Höyük, eski yerleşmelerin üst üste kalmasıyla oluşan tepedir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-15",
@@ -26106,7 +27076,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Avrupa’da Avicenna diye bilinen hekim kim?",
+     "El-Kanun fi’t-Tıb onun eseridir.",
+     "Bu bilgin İbn-i Sînâ’dır."
+    ]
    },
    {
     "id": "cikmis-2021-sos-16",
@@ -26123,7 +27098,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Fabrikalardaki makineleri ilk ne çalıştırdı?",
+     "Buhar gücü makinelerde kullanılınca seri üretim başladı.",
+     "Sanayinin temeli budur."
+    ]
    },
    {
     "id": "cikmis-2021-sos-17",
@@ -26140,7 +27120,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Teleskopla neye bakılır?",
+     "Gezegen ve yıldızlara.",
+     "Bunları inceleyen bilim astronomidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-18",
@@ -26157,7 +27142,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde halka toprağın nesi verilmiş: kullanımı mı, mülkiyeti mi?",
+     "Yalnızca kullanımı verilmiş, mülkiyet devlette kalmış.",
+     "Vergi toplama, üretimin sürmesi ve güvenlik metinde var."
+    ]
    },
    {
     "id": "cikmis-2021-sos-19",
@@ -26174,7 +27164,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ekonomik sonuç üretimle ilgili olmalı.",
+     "Göç, insan ilişkileri ve aile yapısı sosyal sonuçlardır.",
+     "Seri üretim ekonomiktir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-20",
@@ -26191,7 +27186,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üç gelişmede de kararı kim veriyor?",
+     "Millî irade, meclis ve cumhuriyet: karar milletin.",
+     "Bu, millî egemenliktir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-21",
@@ -26208,7 +27208,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Melek sorusu: iyilik ve kötülükleri yazan melekler Kirâmen Kâtibîn’dir.",
+     "Sosyal medya sorusu: doğru bilgiye kolay ulaşmak sorun değil, yarardır."
+    ]
    },
    {
     "id": "cikmis-2021-sos-22",
@@ -26225,7 +27230,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Ahlak sorusu: sıra beklemek sabır ve adalet, işe vaktinde gelmek öz denetimdir. Birine yardım edilmiyor.",
+     "Reaya sorusu: vezir yöneticidir, reaya değildir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-23",
@@ -26242,7 +27252,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Peygamber sorusu: iyi davranmak ve doğruluk güzel ahlaktır.",
+     "Göç sorusu: araştırma yapmak eğitimle ilgilidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-24",
@@ -26259,7 +27274,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Din anlayışı sorusu: metin insanların yorumunu anlatıyor, vahiy ve evrensellik dinin kendisine aittir.",
+     "Bilim sorusu: toplumları inceleyen bilim sosyolojidir."
+    ]
    },
    {
     "id": "cikmis-2021-sos-25",
@@ -26276,7 +27296,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Hac sorusu: kıyafet, sa’y, tavaf ve vakfe haccın nasıl yapıldığını anlatır.",
+     "Toprak sorusu: Selçuklu’daki ikta, Osmanlı’da tımar adını almıştır."
+    ]
    }
   ]
  },
@@ -26303,7 +27328,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her seçeneği metinde ara, bulamadığını işaretle.",
+     "Bilgi verip eğlendirmesi (B), vazgeçilmez olması (C), alışkanlıkları değiştirmesi (D) metinde var.",
+     "Bilim ve tekniğe katkısından söz edilmiyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-2",
@@ -26320,7 +27350,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metin eski kütüphaneleri kötülüyor mu?",
+     "Tarihten müziğe bilgi (A), üniversite ve halk kütüphaneleri (B), hızlı ve kolay erişim (C) geçiyor.",
+     "Çevrim içi olanların çağa uyduğu söyleniyor, ama eskilerin geri kaldığı söylenmiyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-3",
@@ -26337,7 +27372,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Okur neyi sevmiyor, neyi istiyor?",
+     "Basit ve sürprizsiz kitap istemiyor, hiç karşılaşılmamış ve farklı bir şey istiyor.",
+     "Başkasına benzememek özgünlüktür."
+    ]
    },
    {
     "id": "cikmis-2020-tur-4",
@@ -26354,7 +27394,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metinde açıkça söylenen bilgiyi bul.",
+     "Tek olduğu, yeri ve ziyaretçilerin memnun olduğu yazmıyor.",
+     "Birçok hayvanın orada yaşamını sürdürdüğü söyleniyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-5",
@@ -26371,7 +27416,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce ağaç kesilmeli. “Sonra” ile başlayan cümle en sona yakındır.",
+     "4: ağaç kesilir. 1: inceltilir.",
+     "3: inceltilen ağaçlar yere dizilir. 2: sonra şeritler geçirilir.",
+     "Sıra 4, 1, 3, 2."
+    ]
    },
    {
     "id": "cikmis-2020-tur-6",
@@ -26388,7 +27439,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her sorunun yanıtını metinde ara.",
+     "Birbirinden uzaklaşmamaları (A), el işaretleri (B), dalmadan önce belirledikleri şeyler (D) var.",
+     "Su altında vakitlerini nasıl geçirdikleri anlatılmıyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-7",
@@ -26405,7 +27461,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Dört yargıyı metinde kontrol et. Yanlış olanları arıyorsun.",
+     "2 doğru: “çok sevdiğim” öznel. 3 doğru: “sığındım, bindim” birinci kişi.",
+     "1 yanlış: olasılık bildiren söz yok. 4 yanlış: şikâyet yok."
+    ]
    },
    {
     "id": "cikmis-2020-tur-8",
@@ -26422,7 +27483,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Giriş cümlesi kendinden önce bir cümle varmış gibi başlamaz.",
+     "“Bu olsa gerek”, “ne var ki” ve “bundan dolayı” önceki cümleye bağlıdır.",
+     "3. cümle tek başına konuya giriş yapıyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-9",
@@ -26439,7 +27505,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Konu nerede değişiyor: halkanın sayılmasından neye geçiliyor?",
+     "1 ve 2 halkaları ve yaşın bulunmasını anlatıyor.",
+     "3. cümle ağacın bir yıl içindeki gelişimine geçiyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-10",
@@ -26456,7 +27527,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Domates önce kesilmeli. Çekirdek yıkanmadan kavanoza konur mu?",
+     "3: kesilir, çekirdek süzgece alınır. 2: süzgeçte yıkanır.",
+     "4: kavanozda bekletilir. 1: süzülüp kurutulur."
+    ]
    },
    {
     "id": "cikmis-2020-tur-11",
@@ -26473,7 +27549,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Cümle ekrana bakmanın iyi yanını mı, kötü yanını mı anlatıyor?",
+     "Kimse kimsenin yüzüne bakmıyor: yalnızlık, zayıf ilişki, araya giren teknoloji çıkar.",
+     "Hayatın kolaylaştığı söylenmiyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-12",
@@ -26490,7 +27571,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Amaç geleceğe dönüktür, neden ise geçmişte kalmıştır.",
+     "A’da eve gitmek üzere, B’de temiz kalsın diye, C’de sakinleştirmek için amaç bildiriyor.",
+     "D’de çok okumuş olması bir nedendir."
+    ]
    },
    {
     "id": "cikmis-2020-tur-13",
@@ -26507,7 +27593,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangi cümle ölçülemez, kişisel bir görüştür?",
+     "İlk üç cümledeki sayı ve yasaklar kanıtlanabilir.",
+     "“Maalesef” ve “dostça davranamıyoruz” yazarın görüşüdür."
+    ]
    },
    {
     "id": "cikmis-2020-tur-14",
@@ -26524,7 +27615,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sözcüğün yerine seçenekleri koyup cümleyi oku.",
+     "“O derece alışır ki farkına varmaz” cümlesi aynı anlamı verir.",
+     "Burada “öylesine” ne kadar çok olduğunu anlatır."
+    ]
    },
    {
     "id": "cikmis-2020-tur-15",
@@ -26541,7 +27637,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Takvim yaprağı düşünce ne geçmiş olur?",
+     "Bir gün geçer.",
+     "Fikirlerini yaşamadan geçen gün boşa gitmiş zamandır."
+    ]
    },
    {
     "id": "cikmis-2020-tur-16",
@@ -26558,7 +27659,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Herkesin aynı sonuca varması anlamını taşıyan sözü ara.",
+     "Aklı almamak inanamamak, akıl etmek düşünebilmek, aklına yatmak uygun bulmaktır.",
+     "“Aklın yolu birdir” verilen anlamı taşır."
+    ]
    },
    {
     "id": "cikmis-2020-tur-17",
@@ -26575,7 +27681,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kişi temizliği normal ölçüde mi seviyor?",
+     "Ölçüyü kaçırmış, vazgeçemiyor.",
+     "“Hastalık” burada aşırı düşkünlük demektir."
+    ]
    },
    {
     "id": "cikmis-2020-tur-18",
@@ -26592,7 +27703,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sıradan olan şey özel mi, olağan mı?",
+     "Her zaman olan, özelliği olmayan demektir.",
+     "Bunun karşılığı “bayağı” sözüdür."
+    ]
    },
    {
     "id": "cikmis-2020-tur-19",
@@ -26609,7 +27725,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Zıt sözcükleri ve büyütülmüş sözü bul.",
+     "Ağlayarak gülmek karşıtlıktır.",
+     "Dağlar kadar yük abartmadır. İnsan özelliği verilen ya da konuşturulan bir varlık yok."
+    ]
    },
    {
     "id": "cikmis-2020-tur-20",
@@ -26626,7 +27747,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kişi, zaman, olay ve yerden hangisi eksik?",
+     "Kişi Ahmet, zaman evvelki gece, olay uyuyamaması ve düşünmesi.",
+     "Nerede olduğu söylenmiyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-21",
@@ -26643,7 +27769,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Fiile “nasıl?” diye sor.",
+     "Nasıl ilerliyordu? Ağır ağır.",
+     "Diğerleri zaman, derece ya da isim özelliği bildiriyor."
+    ]
    },
    {
     "id": "cikmis-2020-tur-22",
@@ -26660,7 +27791,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Fiile “neyi, kimi” diye sor.",
+     "Neyi sarar, kimi taşır, neyi kaçırır sorularının cevabı var.",
+     "“Neyi çıkıyoruz?” sorusuna cevap yok. Bu, yer değiştirme bildiren bir harekettir."
+    ]
    },
    {
     "id": "cikmis-2020-tur-23",
@@ -26677,7 +27813,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Fiile “nereye, ne yöne?” diye sor.",
+     "Ne yöne çıktık? Yukarı doğru.",
+     "D’deki “aşağı yukarı” yaklaşık anlamındadır, yön bildirmez."
+    ]
    },
    {
     "id": "cikmis-2020-tur-24",
@@ -26694,7 +27835,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Zaman bildiren fiili bul.",
+     "Katılmamalı gereklilik, edelim istek, tamamlasın emir kipidir.",
+     "“Kavrayamaz” geniş zamanın olumsuzudur, haber kipidir."
+    ]
    },
    {
     "id": "cikmis-2020-tur-25",
@@ -26711,7 +27857,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Grafikte her ilin ocak ve ekim noktasını oku.",
+     "Ocakta A 375, B 125. Ekimde ikisi de 125.",
+     "B’nin ekimi 125, A’nın ocağından (375) azdır. D söylenemez."
+    ]
    },
    {
     "id": "cikmis-2020-mat-1",
@@ -26728,7 +27879,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce köşeli parantez. − (−7) artı 7 olur.",
+     "−4 + 7 = 3.",
+     "3 + 9 = 12."
+    ]
    },
    {
     "id": "cikmis-2020-mat-2",
@@ -26745,7 +27901,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Her çiftin çarpımını bul. En küçük, en uzak negatiftir.",
+     "5 × 0 = 0, −3 × (−1) = 3.",
+     "−3 × 5 = −15, −3 × 8 = −24.",
+     "En küçük −24."
+    ]
    },
    {
     "id": "cikmis-2020-mat-3",
@@ -26762,7 +27924,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce bölme ve çarpma.",
+     "−35 ÷ 7 = −5. −3 × 2 = −6.",
+     "−5 − (−6) = −5 + 6 = 1."
+    ]
    },
    {
     "id": "cikmis-2020-mat-4",
@@ -26779,7 +27946,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üçgeni birleşme özelliğinden hemen bul.",
+     "Üçgen −5.",
+     "−4 × (−12) = 48. Sağda 4 × (−6) = −24, −24 × kare = 48, kare −2.",
+     "−5 − (−2) = −3."
+    ]
    },
    {
     "id": "cikmis-2020-mat-5",
@@ -26796,7 +27969,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aynı sayı kaç kez çarpılmış?",
+     "−6, 4 kez çarpılmış.",
+     "Üslü yazılışı (−6)⁴."
+    ]
    },
    {
     "id": "cikmis-2020-mat-6",
@@ -26813,7 +27991,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "12’yi alan Ahmet kaybetmiş. Demek ki Emre’nin toplamı daha büyük.",
+     "Altı sayının toplamı 4. Emre kazandığına göre toplamı 2’den büyük.",
+     "Emre’nin en iyi seçimi 5, 1 ve −3: toplam 3. Ahmet: 12 − 4 − 7 = 1.",
+     "Başka seçimle Emre kazanamaz, yani −4 Ahmet’indir."
+    ]
    },
    {
     "id": "cikmis-2020-mat-7",
@@ -26830,7 +28014,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sonuç pozitif olmalı. O zaman a’nın işareti ne?",
+     "a negatif olmalı.",
+     "−96 ÷ (−16) = 6, 16’dan küçük. −96 ÷ (−2) = 48, 16’dan büyük."
+    ]
    },
    {
     "id": "cikmis-2020-mat-8",
@@ -26847,7 +28036,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İlk ifadenin doğru olup olmadığına bakarak yolu izle.",
+     "(−2)³ = −8 doğru: D yolu.",
+     "(−3)³ = −27, 27 değil: Y yolu.",
+     "Ulaşılan ifade (−2)⁴ = 16."
+    ]
    },
    {
     "id": "cikmis-2020-mat-9",
@@ -26864,7 +28059,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Birinci karenin tamamı, ikincisinin 3 parçası boyalı.",
+     "1 tam 3/9 = 1 tam 1/3.",
+     "1/3 = 0,333... Sayı 1,333..., 3 tekrar eder."
+    ]
    },
    {
     "id": "cikmis-2020-mat-10",
@@ -26881,7 +28081,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "4/5 mi büyük, 2/3 mü? Negatiflerde sıra ters döner.",
+     "12/15 ve 10/15: 4/5 > 2/3.",
+     "5, 7’den küçük ama eksiyle −5/12 > −7/12."
+    ]
    },
    {
     "id": "cikmis-2020-mat-11",
@@ -26898,7 +28103,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "907’yi 45’e böl.",
+     "45 × 20 = 900, kalan 7.",
+     "70’i 45’e böl: 1, kalan 25. 250’yi 45’e böl: 5, kalan yine 25.",
+     "20,1555... Yalnız 5 tekrar eder."
+    ]
    },
    {
     "id": "cikmis-2020-mat-12",
@@ -26915,7 +28126,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce alttaki toplamı bul.",
+     "1 + 1/3 = 4/3.",
+     "1’i 4/3’e bölmek, ters çevirmektir: 3/4."
+    ]
    },
    {
     "id": "cikmis-2020-mat-13",
@@ -26932,7 +28148,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki parantezi 11’li kesre çevir.",
+     "2 + 1 tam 3/11 = 36/11.",
+     "1 − 8/11 = 3/11.",
+     "36/11 ÷ 3/11 = 36 ÷ 3 = 12."
+    ]
    },
    {
     "id": "cikmis-2020-mat-14",
@@ -26949,7 +28171,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Adımları sırayla uygula. −1/8 ile −1/2’den hangisi büyük?",
+     "Küpü: −1/8. Bu, −1/2’den büyüktür, 3. adıma git.",
+     "Karesi 1/4. −1/8 − 1/4 = −1/8 − 2/8 = −3/8."
+    ]
    },
    {
     "id": "cikmis-2020-mat-15",
@@ -26966,7 +28193,13 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Harcanan kesirleri topla, kalan kesri bul.",
+     "1/6 + 3/5 = 5/30 + 18/30 = 23/30.",
+     "Kalan 7/30 ve bu 7 lira.",
+     "1/30’u 1 lira, tamamı 30 lira."
+    ]
    },
    {
     "id": "cikmis-2020-mat-16",
@@ -26983,7 +28216,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Rafın genişliğini bir kitabın kalınlığına böl.",
+     "1 tam 5/7 = 12/7.",
+     "35 × 7/12 = 245/12, yani 20 tam 5/12.",
+     "21. kitap sığmaz, en fazla 20."
+    ]
    },
    {
     "id": "cikmis-2020-mat-17",
@@ -27000,7 +28239,13 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "20 kişi ekmeğin yarısını, 10 kişi 1/4’ünü bırakmış.",
+     "20 × 1/2 = 10 ekmek. 10 × 1/4 = 2,5 ekmek.",
+     "Toplam 12,5 ekmek artmış.",
+     "12,5/30 = 25/60 = 5/12."
+    ]
    },
    {
     "id": "cikmis-2020-mat-18",
@@ -27017,7 +28262,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "5, 9, 13, 17 kaçar artıyor?",
+     "4’er: 4n.",
+     "n = 1 için 5 olmalı: 4n + 1."
+    ]
    },
    {
     "id": "cikmis-2020-mat-19",
@@ -27034,7 +28284,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki parantezi de aç. İkincide eksiye dikkat et.",
+     "12a + 12b − 12 − 9a + 3b + 12.",
+     "Benzerleri topla: 3a + 15b. −12 ile 12 birbirini götürür."
+    ]
    },
    {
     "id": "cikmis-2020-mat-20",
@@ -27051,7 +28306,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki kefeden de 2’şer limon al.",
+     "Solda 500 g, sağda 5 limon kalır.",
+     "500 ÷ 5 = 100 g."
+    ]
    },
    {
     "id": "cikmis-2020-mat-21",
@@ -27068,7 +28328,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Cümleyi sırayla çevir: 5 fazlası, 3 katı, 4 eksiği, yarısı.",
+     "x + 5, sonra 3 × (x + 5).",
+     "4 eksiği 3(x + 5) − 4, bunun tamamı 2’ye bölünür ve 10’a eşittir."
+    ]
    },
    {
     "id": "cikmis-2020-mat-22",
@@ -27085,7 +28350,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Önce x’li terimleri birleştir.",
+     "5x + 5 = 25.",
+     "5x = 20, x = 4."
+    ]
    },
    {
     "id": "cikmis-2020-mat-23",
@@ -27102,7 +28372,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İpin tamamına L de. Mavi parça L/4, sarı parça L/5.",
+     "L/4 − L/5 = L/20 = 6.",
+     "L = 120 cm.",
+     "Kırmızı: 120 ÷ 3 = 40 cm."
+    ]
    },
    {
     "id": "cikmis-2020-mat-24",
@@ -27119,7 +28395,13 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İlk sıraya x yaz, sonrakileri 4’er artır.",
+     "x, x + 4, x + 8, x + 12.",
+     "Toplam 4x + 24 = 40.",
+     "4x = 16, x = 4."
+    ]
    },
    {
     "id": "cikmis-2020-mat-25",
@@ -27136,7 +28418,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Parantezleri aç.",
+     "6x + 6 = −6 + 10x.",
+     "12 = 4x.",
+     "x = 3."
+    ]
    },
    {
     "id": "cikmis-2020-fen-1",
@@ -27153,7 +28441,11 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gözlemevi için iyi olan özellikleri düşün.",
+     "Az kirlilik, temiz hava ve depremden uzaklık üçü de istenir."
+    ]
    },
    {
     "id": "cikmis-2020-fen-2",
@@ -27170,7 +28462,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Uzay kirliliğini kim yapar: doğa mı, insan mı?",
+     "İnsan yapımı artıklar uzay kirliliğidir.",
+     "Kuyruklu yıldız parçası ve Ay doğaldır. Yalnız II."
+    ]
    },
    {
     "id": "cikmis-2020-fen-3",
@@ -27187,7 +28484,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gökbilimciler çok uzağı büyük teleskoplarla inceler.",
+     "Mercekli, aynalı ve radyo teleskobu gözlemevinde kullanılır.",
+     "Dürbün gözlemevi aracı değildir."
+    ]
    },
    {
     "id": "cikmis-2020-fen-4",
@@ -27204,7 +28506,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Milyarlarca yıldızın oluşturduğu sisteme ne denir?",
+     "Galaksi (gök ada).",
+     "Işığı toplayan alet teleskop, gezegenin çevresinde dolanan cisim uydudur."
+    ]
    },
    {
     "id": "cikmis-2020-fen-5",
@@ -27221,7 +28528,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Güneş gezegen midir? Samanyolu nedir?",
+     "Güneş yıldız, Samanyolu galaksidir.",
+     "Büyükayı takımyıldız, Dünya gezegen, Rasat yapay uydu, Ay doğal uydudur."
+    ]
    },
    {
     "id": "cikmis-2020-fen-6",
@@ -27238,7 +28550,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangisi yere göre değişir?",
+     "Kütle eşit kollu teraziyle ölçülür (I) ve değişmez (II).",
+     "Ağırlık dinamometreyle ölçülür (III) ve değişebilir (IV)."
+    ]
    },
    {
     "id": "cikmis-2020-fen-7",
@@ -27255,7 +28572,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "En yüksekte hangi enerji, en alçakta hangi enerji büyüktür?",
+     "En yüksek nokta L: potansiyel en fazla.",
+     "Seçeneklerdeki en alçak nokta N: kinetik en fazla."
+    ]
    },
    {
     "id": "cikmis-2020-fen-8",
@@ -27272,7 +28594,13 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kutu ısındıysa hangi kuvvet vardır?",
+     "Sürtünme vardır, I doğru.",
+     "Düz yolda yavaşlayıp durduğu için kinetik enerjisi azalmış, II doğru.",
+     "K yerde, potansiyel enerji artmaz, III yanlış."
+    ]
    },
    {
     "id": "cikmis-2020-fen-9",
@@ -27289,7 +28617,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Esnek cisim gerilince ya da sıkışınca enerji depolar.",
+     "Paket lastiği gerilmiş, esneklik potansiyel enerjisi var.",
+     "Kitap ve leylekte yükseklikten gelen enerji vardır."
+    ]
    },
    {
     "id": "cikmis-2020-fen-10",
@@ -27306,7 +28639,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İş hangi iki şeye bağlı? Bunlar değişmiş mi?",
+     "Kuvvet aynı F, yol aynı 1 m.",
+     "F kuvvetinin yaptığı iş değişmez. Yağ sürtünmeyi azaltır."
+    ]
    },
    {
     "id": "cikmis-2020-fen-11",
@@ -27323,7 +28661,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Potansiyel enerji en çok nerede olur?",
+     "En yüksek noktada.",
+     "En yüksek nokta I."
+    ]
    },
    {
     "id": "cikmis-2020-fen-12",
@@ -27340,7 +28683,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Süratler aynı. Kinetik enerjiyi ne belirler?",
+     "Kütlesi en büyük olan.",
+     "N aracı 1200 kg."
+    ]
    },
    {
     "id": "cikmis-2020-fen-13",
@@ -27357,7 +28705,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Kütleler eşit. Bilyeleri yerden yüksekliğe göre sırala.",
+     "K 4, L 3, M 2 kare yükseklikte.",
+     "K, L, M sırasıyla azalır."
+    ]
    },
    {
     "id": "cikmis-2020-fen-14",
@@ -27374,7 +28727,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Metnin son cümlesine bak: çalışmalar bitmiş mi?",
+     "Hâlâ devam ediyor.",
+     "“Her şey bulunmuştur” denemez."
+    ]
    },
    {
     "id": "cikmis-2020-fen-15",
@@ -27391,7 +28749,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Element kaç cins atomdan oluşur?",
+     "Tek cins atomdan.",
+     "Aynı renkte iki boncuk olan A’dır."
+    ]
    },
    {
     "id": "cikmis-2020-fen-16",
@@ -27408,7 +28771,11 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bakır ile Cu, Zn ile çinko eşleşir.",
+     "Cu 2 numarada, çinko 4 numarada."
+    ]
    },
    {
     "id": "cikmis-2020-fen-17",
@@ -27425,7 +28792,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sembolleri yaz: neon, sodyum, magnezyum, azot.",
+     "Ne, Na ve Mg iki harflidir.",
+     "Azot N, tek harf."
+    ]
    },
    {
     "id": "cikmis-2020-fen-18",
@@ -27442,7 +28814,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Sofra tuzu sodyum ve hangi elementten oluşur?",
+     "Sofra tuzu sodyum klorürdür.",
+     "Suyu ve havuzu mikroplardan temizleyen klordur."
+    ]
    },
    {
     "id": "cikmis-2020-fen-19",
@@ -27459,7 +28836,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İki hücrede de bulunan organel hangisi?",
+     "Hücre duvarı ve kloroplast bitkiye, sentrozom hayvana aittir.",
+     "Mitokondri ikisinde de enerji üretir."
+    ]
    },
    {
     "id": "cikmis-2020-fen-20",
@@ -27476,7 +28858,11 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Canlının en küçük yapı taşı ne?",
+     "Hücre, sonra doku, organ, sistem gelir."
+    ]
    },
    {
     "id": "cikmis-2020-fen-21",
@@ -27493,7 +28879,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Üreme hücreleri hangi bölünmeyle oluşur?",
+     "Mayozla.",
+     "Büyüme, gelişme ve yaranın onarılması mitozla olur."
+    ]
    },
    {
     "id": "cikmis-2020-fen-22",
@@ -27510,7 +28901,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Mitozda önce çekirdek mi, sitoplazma mı bölünür?",
+     "Sıra: iğ iplikleri, ortada dizilme, kromatitlerin ayrılması, sitoplazma bölünmesi.",
+     "En son sitoplazma bölünür."
+    ]
    },
    {
     "id": "cikmis-2020-fen-23",
@@ -27527,7 +28923,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "2n’den n’e inilen bölünme hangisi?",
+     "L ve M birlikte mayozu oluşturur.",
+     "K’de sayı değişmediği için mitozdur, döllenme değildir. Oluşan hücreler de aynı değildir."
+    ]
    },
    {
     "id": "cikmis-2020-fen-24",
@@ -27544,7 +28945,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ana hücre 2n, yumurta n kromozomlu.",
+     "K’de bütün kalıtsal bilgi vardır, yumurta bunun yarısını alır.",
+     "L de n kromozomludur, B yanlış. Mayozda genetik yapılar farklıdır, A ve C yanlış."
+    ]
    },
    {
     "id": "cikmis-2020-fen-25",
@@ -27561,7 +28967,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bölünmeden önce hücre neyi iki katına çıkarır?",
+     "Hem mitozda hem mayozda önce DNA eşlenir.",
+     "Aynı genetik yapı mitoza, yarıya inme ve çeşitlilik mayoza aittir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-1",
@@ -27578,7 +28989,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Konuşma olmayan seçeneği ara.",
+     "Günaydın demek, sormak ve geçmiş olsun demek sözlüdür.",
+     "Başla selam vermek sözsüzdür."
+    ]
    },
    {
     "id": "cikmis-2020-sos-2",
@@ -27595,7 +29011,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İyi bir dinleyici ne yapmaz?",
+     "Konuşanın sözünü kesmez.",
+     "Dikkat etmek, dinlediğini göstermek ve not almak doğrudur."
+    ]
    },
    {
     "id": "cikmis-2020-sos-3",
@@ -27612,7 +29033,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Empati kuran kişi önce anlamaya mı çalışır, karar mı verir?",
+     "Önce anlamaya çalışır, yargılamaz.",
+     "Gerçeği öğrenmeden karar vermek ön yargıdır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-4",
@@ -27629,7 +29055,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Hangi cümle karşısındakini suçluyor?",
+     "İlk üçü “üzülüyorum, rahatsız oluyorum, endişelendiriyor” diyerek duygu bildiriyor.",
+     "“Beceremiyorsun” sözü suçlamadır, sen dilidir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-5",
@@ -27646,7 +29077,11 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Televizyon yayınlarını denetleyen kurum hangisi?",
+     "RTÜK, yani Radyo ve Televizyon Üst Kurulu."
+    ]
    },
    {
     "id": "cikmis-2020-sos-6",
@@ -27663,7 +29098,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Başkalarına yararı olan kullanımı bul.",
+     "Zaman kaybı, yanlış haber ve bilgi paylaşmak zararlıdır.",
+     "İhtiyaç sahiplerine yardım faydalıdır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-7",
@@ -27680,7 +29120,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Devletten görev almayan kişiyi bul.",
+     "Sancak beyi idari, kadı hukuk, sipahi askerî görevlidir.",
+     "Esnaf kendi işini yapar, yönetilenlerdendir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-8",
@@ -27697,7 +29142,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Neden bölgeyle mi, devletin kendisiyle mi ilgili olmalı?",
+     "Padişah, adalet ve merkeziyetçilik devletin kendi özellikleridir.",
+     "Çevredeki Bizans ve Balkanların karışık olması bölgenin avantajıdır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-9",
@@ -27714,7 +29164,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Köyden kente göç insanların nesini değiştirir?",
+     "Yaşadıkları yeri ve yaşam biçimini.",
+     "Bu sosyal bir etkidir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-10",
@@ -27731,7 +29186,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Askerî amaç savaş ve fetihle ilgili olmalı.",
+     "Tarla ve vergi ekonomik, şehir kurmak sosyal amaçtır.",
+     "Yeni fetihlere hazırlık askerîdir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-11",
@@ -27748,7 +29208,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Dinlemek, sözü kesmemek ve büyüklerin hakkına uymak neyi gösterir?",
+     "Metinde “hürmet” geçiyor.",
+     "Hürmet saygı demektir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-12",
@@ -27765,7 +29230,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Gazete ve kitap hangi alana girer?",
+     "Bilgi ve düşünceyi yayar.",
+     "Bu kültürel alandır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-13",
@@ -27782,7 +29252,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Şanlıurfa’da, çok eski tapınakların bulunduğu yer hangisi?",
+     "Göbeklitepe.",
+     "Çatalhöyük Konya’dadır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-14",
@@ -27799,7 +29274,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Tarla ve hayvan için ilk gereken şey ne?",
+     "Su.",
+     "İlk yerleşmeler su kaynaklarının yanında kurulmuştur."
+    ]
    },
    {
     "id": "cikmis-2020-sos-15",
@@ -27816,7 +29296,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bazı yerler yaşamaya uygun, bazıları değilse insanlar nasıl dağılır?",
+     "Uygun yerler kalabalık, uygun olmayanlar tenha olur.",
+     "Nüfus düzensiz dağılır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-16",
@@ -27833,7 +29318,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Grafikteki sözcükler ne: tarım, sanayi, hizmet.",
+     "Bunlar insanların çalıştığı işlerdir.",
+     "Başlık, nüfusun ekonomik faaliyetlere dağılışıdır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-17",
@@ -27850,7 +29340,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Nüfus artarsa ev ihtiyacı artar mı, azalır mı?",
+     "Artar.",
+     "Azaldığını söyleyen seçenek yanlıştır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-18",
@@ -27867,7 +29362,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Ailenin geliri nereden geliyormuş ve ne olmuş?",
+     "Orman ürünlerinden. Orman yanınca işsiz kalmışlar.",
+     "Sebep afet yüzünden işsizliktir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-19",
@@ -27884,7 +29384,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "İnsanlar neden fabrikaların yanına yerleşir?",
+     "Çalışmak için.",
+     "Fabrikalar çok kişiye iş verir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-20",
@@ -27901,7 +29406,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Aile hep mi gidiyor, belli zamanlarda mı?",
+     "Yılın belli zamanında, hasat için.",
+     "Bu mevsimlik göçtür."
+    ]
    },
    {
     "id": "cikmis-2020-sos-21",
@@ -27918,7 +29428,12 @@
      "D"
     ],
     "dogru": 3,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Ayet sorusu: asıl hayatın ahiret olduğu söyleniyor, yani bu bilinçle yaşanmalı.",
+     "İletişim sorusu: yetersiz algılama dinleyenden kaynaklanır, diğerleri konuşandan."
+    ]
    },
    {
     "id": "cikmis-2020-sos-22",
@@ -27935,7 +29450,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Hac sorusu: Kâbe’nin çevresinde bir dönüşe şavt, yedi dönüşe tavaf denir.",
+     "Keşif sorusu: pusula bilimsel ve teknik bir gelişmedir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-23",
@@ -27952,7 +29472,12 @@
      "D"
     ],
     "dogru": 1,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Hac sorusu: ihram, tavaf, sa’y ve vakfe sırayla anlatılıyor, yani haccın nasıl yapıldığı.",
+     "Fetih sorusu: ticaret yolları ekonomik nedendir."
+    ]
    },
    {
     "id": "cikmis-2020-sos-24",
@@ -27969,7 +29494,12 @@
      "D"
     ],
     "dogru": 0,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Melek sorusu: “melek’ül-mevt” ölüm meleği demektir, bu Azrail’dir.",
+     "Savaş sorusu: Ankara Savaşı Haçlılarla değil, Timur ile yapılmıştır."
+    ]
    },
    {
     "id": "cikmis-2020-sos-25",
@@ -27986,7 +29516,12 @@
      "D"
     ],
     "dogru": 2,
-    "aciklama": ""
+    "aciklama": "",
+    "cozum": [
+     "Bu numarada iki soru var: biri Din Kültürü okuyanlar, biri okumayanlar için. Doğru şık aynı harf.",
+     "Dize sorusu: sadakat ve doğruluk dürüstlüğü anlatır.",
+     "Yerleşim sorusu: iklim doğaldır, ticaret, madencilik ve turizm insan işidir."
+    ]
    }
   ]
  },
