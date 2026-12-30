@@ -441,11 +441,19 @@ for q in prova['sorular']:
     assert sum(int(re.search(r'\((\d+)\)$', o)[1]) for o in q['olcut']) == q['puan'], q['id']
 # Çözüm botu: cozum/*.txt içinde her satır "soru kimliği: ipucu // adım // adım"
 COZUM = {}
+DOGRU = {q['id']: 'ABCD'[q['dogru']] for t in TEST for q in t['sorular'] if q.get('tip') == 'cikmis'}
 for ad in sorted(os.listdir('cozum')):
     for satir in open(f'cozum/{ad}', encoding='utf-8'):
         if satir.strip():
             kimlik, metin = satir.strip().split(': ', 1)
+            if ad.startswith('cikmis-'):
+                # Çıkmış sınav satırı "mat-1 B: ..." biçimindedir. Harf, soruyu çözünce bulunan cevaptır ve MEB'in anahtarıyla karşılaştırılır.
+                kisa, harf = kimlik.split(' ')
+                kimlik = ad[:-4] + '-' + kisa
+                assert DOGRU[kimlik] == harf, ('anahtarla uyuşmuyor', kimlik, harf, DOGRU[kimlik])
             assert kimlik in ids and kimlik not in COZUM, (ad, kimlik)
+            if ad.startswith('cikmis-'):  # doğru şıkkı bot zaten söyler
+                metin = re.sub(r'( // )?\s*Cevap [A-D]\.', '', metin)
             COZUM[kimlik] = metin.split(' // ')
             assert len(COZUM[kimlik]) >= 2 and all(COZUM[kimlik]), (ad, kimlik)
 for t in TEST:
